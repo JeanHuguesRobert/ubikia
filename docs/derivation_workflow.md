@@ -645,6 +645,14 @@ Record the assessment in the manifest: `authenticity_risk`,
 `responsible_publisher`. Preserve the respective roles of principal, Twin or
 other agent, sources, reviewers, and responsible publisher in provenance.
 
+### 17.8 Portable production provenance
+
+When the production process is itself material to understanding, evaluating or reusing a derived product, make that provenance intelligible **inside the product**, not only in its accompanying message or manifest. This applies especially to documents that may circulate independently. Apply the Principal's disclosure policy and relevant confidentiality constraints.
+
+The note should identify the source and revision (or a stable reference), the nature of the transformation and material automated or AI-assisted contributions, the purpose of recipient adaptation when relevant, the experimental or validated status, and the accountable human editorial role. Describe the actual process, not a hypothetical fully automated pipeline. The accompanying message may invite evaluation of both the product and the process; the artifact must remain intelligible when detached from that message.
+
+Reference case: [Musée Mariani des Possibles — dialogue with Elsa Olu](https://github.com/JeanHuguesRobert/barons-Mariani/issues/163), [recipient-aware projection rules #46](https://github.com/JeanHuguesRobert/ubikia/issues/46). The production note and the accompanying message are two coherent outputs of the same projection. Check that the note survives rendering and that the source remains sovereign.
+
 ---
 
 ## 18. CLI Implications
