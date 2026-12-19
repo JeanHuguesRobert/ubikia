@@ -35,7 +35,7 @@ review:
 
 # L'Opacité Inexcusable — dossier de partage
 
-État : article Substack publié par l’auteur et vérifié le 19 décembre 2026 ; autres relais sociaux préparés, non publiés à notre connaissance. Les pages sources et leurs apparitions dans les Livres Vivants sont publiques et vérifiées. La validation de la formulation et le geste de publication sociale appartiennent à l'auteur.
+État : article Substack et partage Facebook publiés par l’auteur et vérifiés le 19 décembre 2026 ; autres relais préparés, non publiés à notre connaissance. Les pages sources et leurs apparitions dans les Livres Vivants sont publiques et vérifiées. La validation de la formulation et le geste de publication sociale appartiennent à l'auteur.
 
 ## Références publiques
 
@@ -47,7 +47,11 @@ review:
 - PrivAI : https://privai.acorsica.org/ressources/presomption-opacite-fautive.html
 - Marche du Soleil : https://capable.acorsica.org/marche/
 
-## Facebook — texte préparé
+## Facebook — apparition vérifiée
+
+[Publication Facebook](https://www.facebook.com/jeanhuguesrobert/posts/pfbid02cwwqndvubvBhNAU4ifss2r8u6qY3TFp2242GSF3gKgP65VVQmPm5cAKgtooXy9xzl) : texte préparé ci-dessous, complété par l’auteur avec les hashtags #Capable et #Suvranu. Audience Public et aperçu Substack vérifiés. Texte effectivement publié et preuve dans le registre.
+
+### Texte préparé
 
 L'OPACITÉ INEXCUSABLE
 
