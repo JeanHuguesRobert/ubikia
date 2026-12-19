@@ -1,6 +1,6 @@
 {
   "schema": "ubikia.publication-ledger.v0.1",
-  "updated_at": "2026-11-22T14:58:37.295Z",
+  "updated_at": "2026-12-19T20:26:53.247Z",
   "notes": [
     "This ledger is the repository-visible memory of publication appearances.",
     "Detailed media binaries remain local under artifacts/ (gitignored).",
@@ -395,6 +395,56 @@
       "platform_as_backup": true,
       "local_artifact_directory": "artifacts/audible/marche-du-soleil-2026-11-21",
       "notes": "Lecture audio volontairement amateur, approuvée sans retouche par son auteur le 22 novembre 2026. Publication sur la chaîne YouTube de l’auteur via navigateur hébergé et CDP local. Public, vérifié par YouTube Studio, oEmbed et flux Atom. Voix synthétique Gradium signalée dans la description."
+    },
+    {
+      "id": "substack:230073045",
+      "platform": "substack",
+      "url": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
+      "canonical_url": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
+      "platform_id": "230073045",
+      "title": "L'Opacité Inexcusable",
+      "subtitle": "De la Traçabilité des Actes au Pouvoir d'Agir Citoyen",
+      "visibility": "public",
+      "status": "published",
+      "published_at": "2026-12-19T20:20:33.127Z",
+      "recorded_at": "2026-12-19T20:26:53.247Z",
+      "recorded_by": "Ubikia (publication effectuée par l’auteur)",
+      "evidence": {
+        "type": "author_public_url_and_public_api",
+        "remote_verification": "Substack API publique HTTP 200 ; is_published=true, audience=everyone, titre, ID, URL canonique, post_date et corps vérifiés.",
+        "body_html_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
+        "headings": 4,
+        "strong_elements": 6,
+        "links": [
+          "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/presomption_opacite_fautive.md",
+          "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/scripts/ops/measure-mandat-traceability.mjs",
+          "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/reviews/review_internal_presomption_opacite_fautive.md",
+          "https://capable.acorsica.org/marche/",
+          "https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/campaign/observatoire-presentations-2027.md",
+          "https://capable.acorsica.org/marche/",
+          "https://services.acorsica.org/3code/marche-du-soleil/mode-emploi",
+          "https://capable.acorsica.org/book.html",
+          "https://capable.acorsica.org/ressources/pacte-republicain-effectivite.html"
+        ],
+        "email_distribution": "not_verified"
+      },
+      "slug": "lopacite-inexcusable",
+      "source": {
+        "repository": "JeanHuguesRobert/barons-Mariani",
+        "path": "projects/capable/doctrine/presomption-opacite-fautive.md",
+        "commit": "29e38d240c34a7bdec474b5d426d2c26991f0346",
+        "blob_sha": "42f3724b411d7c97c802c785aa4ba4ddd87ecc99",
+        "source_sha256": "7843ebd0ecc57261af3ff9620202d6c7610b7f8a2a5301c50772413ec83914f6",
+        "relation": "source du brouillon, remaniée par l’auteur avant publication ; pas une identité textuelle"
+      },
+      "product": {
+        "kind": "campaign_note",
+        "form": "substack_article",
+        "platform_package": "publications/opacite-inexcusable-distribution.md"
+      },
+      "published_text": "Liberté, Égalité, Fraternité. Pour de vrai.\n\nDepuis 1789, la République reconnaît à la société le droit de demander compte aux agents publics de leur administration.\n\nMais qu'en est-il de l'effectivité de ce droit ?\n\nUne excuse qui ne tient plus\n\nÀ mon échelle, avec des moyens financiers très modestes et l'assistance d'agents IA, j'ai construit une infrastructure de traçabilité des actes, des mandats et des budgets.\n\nSon architecture est distribuée et récursive : les mêmes mécanismes se composent d'une échelle à l'autre.\n\nLes premières mesures sont publiques. Les codes et les expériences sont reproductibles.\n\nSi une personne peut les mettre en œuvre avec si peu de moyens, l'impossibilité technique générale n'est plus une excuse recevable pour des institutions disposant de ressources autrement considérables.\n\nLe mandataire n'est pas le mandant\n\nJe tiens à la protection de la vie privée des personnes. Je tiens tout autant à la transparence de l'exercice des mandats.\n\nCe sont deux exigences complémentaires.\n\nUn citoyen n'a pas à justifier chacun de ses choix privés. Un mandataire doit rendre compte du pouvoir qui lui a été confié. La possibilité de changer de mandataire en fin de mandat ne dispense pas de pouvoir vérifier ses actes pendant celui-ci.\n\nJe formule donc un principe : la Présomption d'Opacité Fautive.\n\nDès lors que la Traçabilité des Actes est matériellement accessible, son absence injustifiée dans l'exercice d'un mandat fait présumer une volonté fautive de ne pas rendre compte.\n\nCette présomption est réfutable ; elle porte sur l'exercice du mandat, non sur la culpabilité pénale des personnes.\n\nToute déclaration d'un mandataire sans effectivité garantie est désormais présumée trompeuse.\n\nJ'entends par garantie d'effectivité des procédures permettant de vérifier la mise en œuvre, de constater les résultats et les échecs, et de corriger les écarts. Les secrets légitimement protégés exigent des modalités de contrôle adaptées ; ils ne doivent pas abolir la responsabilité.\n\nUne méthode ouverte et non violente\n\nJe propose de confronter les déclarations, les procédures et le Réel. Je commence par mes propres travaux.\n\nL'article de recherche, son script de reproduction et sa revue interne sont accessibles. Je publie tôt, suivant une démarche de Design In The Open. Les objections, les résultats négatifs et les corrections ont vocation à rester visibles.\n\nLa force de cette démarche ne procède pas d'une autorité que je revendiquerais sur autrui. Elle procède de preuves que chacun peut examiner, reproduire et contredire.\n\nLes progrès rapides de l'IA rendent en outre nécessaire le réexamen des justifications techniques au fil du temps.\n\nRendre le Possible incontestable pour rendre l'Inaction inexcusable.\n\nOuverture — La Marche du Soleil\n\nLe Mouvement Capable entend éprouver concrètement l'Autonomie de Capacité.\n\nLa Marche du Soleil, pour l'obtention des 500 « parrainages » nécessaires à une candidature présidentielle, au titre du Pluralisme Démocratique, constitue un premier Test d'Effectivité d'un nouveau Pouvoir d'Agir Citoyen, incarnation de l'Autonomie de Capacité.\n\nCette épreuve est ouverte : chaque marcheur demeure libre de choisir la candidature qu'il souhaite aider, et chaque élu habilité demeure libre de sa présentation. Il s'agit de rendre des candidatures possibles, non de confondre une présentation avec un soutien politique ni de promettre un résultat électoral.\n\nLe test porte sur notre capacité collective à élargir effectivement l'offre de candidatures. Son résultat ne sera pas un discours : les contacts, les promesses et les présentations officiellement établies doivent être distingués, documentés et confrontés au Réel, selon les règles de l'Observatoire des Présentations 2027. L'objectif des 500 présentations valides reste soumis aux conditions légales de qualification.\n\nPour découvrir la démarche :\n\nLa Marche du Soleil.\n\nLe dispositif et son mode d'emploi.\n\nLe Livre Vivant Capable.\n\nLe Pacte Républicain d'Effectivité.\n\nL'Autonomie de Capacité se juge à ce qu'elle rend effectivement possible. La Marche est une épreuve à conduire, et non une réussite que nous pourrions déclarer par avance.",
+      "platform_as_backup": true,
+      "notes": "Publication manuelle par l’auteur ; texte constaté dans le corps public, distinct de la version Git initiale. Les relais sociaux restent des propositions."
     }
   ]
 }

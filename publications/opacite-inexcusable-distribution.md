@@ -16,7 +16,7 @@ visibility: public
 lifecycle_state: working
 update_policy: UP-DEFAULT-REVIEWED
 canonical_url: "https://github.com/JeanHuguesRobert/ubikia/blob/main/publications/opacite-inexcusable-distribution.md"
-publication_status: draft-not-sent
+publication_status: partially-published
 ai_assisted_by:
   - "ChatGPT — préparation de textes de partage"
 source_document: "https://github.com/JeanHuguesRobert/barons-Mariani/blob/29e38d240c34a7bdec474b5d426d2c26991f0346/projects/capable/doctrine/presomption-opacite-fautive.md"
@@ -35,7 +35,7 @@ review:
 
 # L'Opacité Inexcusable — dossier de partage
 
-État : textes préparés, non envoyés et non publiés sur les plateformes sociales. Les pages sources et leurs apparitions dans les Livres Vivants sont publiques et vérifiées. La validation de la formulation et le geste de publication sociale appartiennent à l'auteur.
+État : article Substack publié par l’auteur et vérifié le 19 décembre 2026 ; autres relais sociaux préparés, non publiés à notre connaissance. Les pages sources et leurs apparitions dans les Livres Vivants sont publiques et vérifiées. La validation de la formulation et le geste de publication sociale appartiennent à l'auteur.
 
 ## Références publiques
 
@@ -84,9 +84,9 @@ La Marche du Soleil en constitue une ouverture vers l'épreuve du Réel.
 
 Les textes et les sources sont accessibles sur capable.acorsica.org, rubrique Ressources.
 
-## Substack — préparation
+## Substack — apparition vérifiée
 
-Le texte intégral de la note de campagne au commit source indiqué peut servir de corps d'article, sous son titre et sous-titre existants. Ne pas annoncer une validation indépendante qui n'a pas encore eu lieu. Aucun brouillon distant créé à ce stade ; aucun envoi aux abonnés.
+[L’Opacité Inexcusable](https://jeanhugues.substack.com/p/lopacite-inexcusable) — publié par l’auteur le 19 décembre 2026, à 20:20:33 UTC (date de l’API publique). Brouillon initial issu de la source Git, retouché par l’auteur. Reçu et texte effectivement publié dans le [registre Ubikia](ledger/publications.json), entrée `substack:230073045`. Distribution par courriel non vérifiée.
 
 ## Vérification après publication éventuelle
 
