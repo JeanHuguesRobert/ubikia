@@ -82,3 +82,16 @@ Le paquet dérivé conserve le dépôt et chemin source, le commit et la version
 ## Traçabilité
 
 Les étapes recommandées dans `docs/derivation_workflow.md` et `docs/publication_layer.md` s'appliquent : **source → dérivé → revue → paquet → brouillon → validation humaine → publication → registre → retour au Corpus**. L'absence de canal de calcul opérationnel est un blocage d'exécution, non une inexistence du mécanisme.
+
+## Rendre un article dans un brouillon déjà ouvert
+
+Le Renderer navigateur est une projection pure de Markdown commité : `cli/substack-render.js` réemploie l'analyseur ProseMirror existant et sérialise son arbre en HTML avec échappement des caractères et contrôle des liens HTTP(S). Le titre et le sous-titre sont séparés du corps ; seul le H1 identique au titre est retiré. Le paquet `ubikia.substack-draft/v1` contient dépôt, commit, chemin et empreintes de la source et du HTML. Aucun accès réseau, création de brouillon ou publication à cette étape. Il s'agit du sous-ensemble H1–H3, paragraphes, gras, italique, code en ligne, liens, citations et listes à puces de l'analyseur existant, non d'un support CommonMark intégral.
+
+```sh
+node cli/substack-render.js --checkout /chemin/vers/corpus \
+  --repository OWNER/REPO --revision COMMIT_COMPLET --path chemin/note.md > /tmp/substack-draft.json
+```
+
+Le raccordement à l'Assistant de Navigation est décrit dans [Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/docs/substack-draft-navigation.md). Il exige le brouillon déjà ouvert, sa cible exacte et une comparaison du texte et de la structure. L'inspection est sans écriture ; une modification manuelle ultérieure doit être préservée et rapprochée du Corpus, jamais écrasée automatiquement. Aucun clic de publication ni envoi aux abonnés. Le chemin HTTP historique de création d'un nouveau brouillon reste distinct et inchangé.
+
+Chantier : [Ubikia #45](https://github.com/JeanHuguesRobert/ubikia/issues/45).
