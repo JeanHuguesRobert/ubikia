@@ -1,4 +1,6 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile, open, rename, unlink } from "node:fs/promises";
+import { randomUUID, createHash } from "node:crypto";
+import { isDeepStrictEqual } from "node:util";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -18,6 +20,7 @@ const DEFAULT_LEDGER_PATH = fileURLToPath(
  */
 export async function upsertPublicationLedgerEntry(entry, {
   ledgerPath = DEFAULT_LEDGER_PATH,
+  reconcileObserved = false,
 } = {}) {
   if (!entry || typeof entry !== "object") {
     throw new TypeError("ledger entry must be an object");
@@ -28,46 +31,73 @@ export async function upsertPublicationLedgerEntry(entry, {
   const absoluteLedger = path.resolve(ledgerPath);
   await mkdir(path.dirname(absoluteLedger), { recursive: true });
 
-  const ledger = (await readJsonIfPresent(absoluteLedger)) ?? emptyLedger();
-  if (ledger.schema !== PUBLICATION_LEDGER_SCHEMA) {
-    throw new Error(
-      `Unexpected publication ledger schema: ${ledger.schema ?? "missing"}`,
-    );
+  // Serialize cooperating writers and replace the file atomically. A busy
+  // lock is a recoverable conflict, never permission to overwrite.
+  const lockPath = absoluteLedger + ".lock";
+  let lock;
+  try { lock = await open(lockPath, "wx", 0o600); }
+  catch (error) { if (error.code === "EEXIST") throw new Error("publication_ledger_busy"); throw error; }
+  let temporary;
+  try {
+    await lock.writeFile(JSON.stringify({pid:process.pid,created_at:new Date().toISOString()}));
+    const original = await readTextIfPresent(absoluteLedger);
+    const ledger = original === null ? emptyLedger() : JSON.parse(original);
+    if (ledger.schema !== PUBLICATION_LEDGER_SCHEMA || !Array.isArray(ledger.entries)) {
+      throw new Error("Unexpected publication ledger schema");
+    }
+    const normalized = normalizeEntry(entry);
+    const entries = [...ledger.entries];
+    const index = entries.findIndex(candidate => candidate.id === normalized.id);
+    const prior = index >= 0 ? entries[index] : null;
+    if (reconcileObserved) {
+      const snapshots = [["published_html","body_html_sha256"],["published_text","published_text_sha256"]]
+        .filter(([field])=>Object.hasOwn(normalized,field));
+      if (normalized.status !== "published" || normalized.visibility !== "public" ||
+          normalized.evidence?.remote_verification !== "confirmed" ||
+          !snapshots.length || !snapshots.every(([field,digest]) =>
+            typeof normalized[field]==="string" && normalized[field].trim() &&
+            createHash("sha256").update(normalized[field]).digest("hex")===normalized.evidence[digest]))
+        throw new Error("publication_observation_required");
+      if (entries.some(e => e.id!==normalized.id &&
+          (e.canonical_url===normalized.canonical_url ||
+           (normalized.platform_id && e.platform===normalized.platform && e.platform_id===normalized.platform_id))))
+        throw new Error("publication_locator_conflict:" + normalized.id);
+      if (prior) {
+        const sameSource = ["repository", "path", "commit"].every(k => prior.source?.[k] === normalized.source?.[k]) &&
+          (!prior.source?.source_sha256 || prior.source.source_sha256 === normalized.source?.source_sha256);
+        const sameSnapshot = snapshots.every(([,digest])=>prior.evidence?.[digest]===normalized.evidence[digest]);
+        if (prior.status!=="published" || prior.visibility!=="public" ||
+            prior.platform !== normalized.platform || prior.canonical_url !== normalized.canonical_url ||
+            prior.title!==normalized.title || (prior.subtitle??"")!==(normalized.subtitle??"") ||
+            !sameSource || !sameSnapshot) {
+          throw new Error("publication_observation_conflict:" + normalized.id);
+        }
+        // Historical receipt already proves this exact public body. Do not
+        // change its original dates, text, provenance or evidence on replay.
+        return { ledgerPath: absoluteLedger, entry: prior, entry_count: entries.length, changed: false };
+      }
+    }
+    if (prior) {
+      // Unspecified optional fields must not disappear on generic upsert.
+      const merged = {...prior, ...Object.fromEntries(Object.entries(normalized).filter(([k,v]) =>
+        Object.hasOwn(entry,k) || v !== null && !Object.hasOwn(prior,k)))};
+      if (isDeepStrictEqual(merged, prior)) return {ledgerPath:absoluteLedger, entry:prior, entry_count:entries.length, changed:false};
+      entries[index] = {...merged, updated_at: new Date().toISOString()};
+    } else entries.push(normalized);
+    // Keep the existing chronological ordering of the generic registry.
+    entries.sort((a,b)=>(a.published_at??a.recorded_at??"").localeCompare(b.published_at??b.recorded_at??""));
+    const updated = {...ledger, updated_at: new Date().toISOString(), entries};
+    temporary = absoluteLedger + "." + randomUUID() + ".tmp";
+    await writeFile(temporary, JSON.stringify(updated, null, 2) + "\n", {encoding:"utf8", flag:"wx"});
+    if (await readTextIfPresent(absoluteLedger) !== original) throw new Error("publication_ledger_changed");
+    await rename(temporary, absoluteLedger);
+    temporary = undefined;
+    return { ledgerPath:absoluteLedger, entry:entries.find(e=>e.id===normalized.id), entry_count:entries.length, changed:true };
+  } finally {
+    if (temporary) await unlink(temporary).catch(()=>{});
+    await lock.close();
+    await unlink(lockPath);
   }
-
-  const normalized = normalizeEntry(entry);
-  const entries = Array.isArray(ledger.entries) ? [...ledger.entries] : [];
-  const index = entries.findIndex((candidate) => candidate.id === normalized.id);
-
-  if (index >= 0) {
-    entries[index] = {
-      ...entries[index],
-      ...normalized,
-      updated_at: new Date().toISOString(),
-    };
-  } else {
-    entries.push(normalized);
-  }
-
-  entries.sort((left, right) => {
-    const leftDate = left.published_at ?? left.recorded_at ?? "";
-    const rightDate = right.published_at ?? right.recorded_at ?? "";
-    return leftDate.localeCompare(rightDate);
-  });
-
-  const updated = {
-    schema: PUBLICATION_LEDGER_SCHEMA,
-    updated_at: new Date().toISOString(),
-    notes: ledger.notes ?? defaultNotes(),
-    entries,
-  };
-
-  await writeFile(absoluteLedger, `${JSON.stringify(updated, null, 2)}\n`, "utf8");
-  return {
-    ledgerPath: absoluteLedger,
-    entry: normalized,
-    entry_count: entries.length,
-  };
 }
 
 export function publicationEntryFromYouTubeRecord(publication, {
@@ -146,6 +176,7 @@ function normalizeEntry(entry) {
     platform_as_backup: entry.platform_as_backup !== false,
     local_artifact_directory: entry.local_artifact_directory ?? null,
     notes: entry.notes ?? null,
+    ...Object.fromEntries(["subtitle","published_at_display","published_text","published_html","appearance_trace"].filter(k=>Object.hasOwn(entry,k)).map(k=>[k,entry[k]])),
   };
 }
 
@@ -178,9 +209,9 @@ function extractIdFromUrl(url) {
   }
 }
 
-async function readJsonIfPresent(filename) {
+async function readTextIfPresent(filename) {
   try {
-    return JSON.parse(await readFile(filename, "utf8"));
+    return await readFile(filename, "utf8");
   } catch (error) {
     if (error?.code === "ENOENT") return null;
     throw error;
