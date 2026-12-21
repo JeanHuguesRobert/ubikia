@@ -1,0 +1,34 @@
+{
+  "schema": "ubikia.observed-appearance.v0.1",
+  "id": "instagram:DhNH6Dcv7Rl",
+  "platform": "instagram",
+  "kind": "original_illustrated_post",
+  "text_snapshot": "L’ÈRE DES ROBOTS\n\n21 décembre 2026 — Solstice d’hiver.\n\nDans cinq ans, il y aura sur le cours Paoli, à Corte, des robots qui marchent.\n\nRetenez cette date : le 21 décembre 2031.\n\nMais les robots n’ont pas attendu d’avoir des jambes pour entrer dans nos vies. Ce que les informaticiens appellent aujourd’hui des « agents artificiels », ce sont, en quelque sorte, des robots sans corps, pour l’instant.\n\nJe travaille déjà quotidiennement avec le mien. Il s’appelle John.\n\nJe voudrais que chacun puisse disposer de son propre robot, qui travaille pour son compte et dont il puisse maîtriser la mémoire, les actes et les mandats.\n\nLa question n’est pas seulement de savoir ce que les robots sauront faire, mais pour le compte de qui ils le feront.\n\nPlus capables. Plus libres. Plus responsables.\n\nJe développe cette réflexion et présente mes travaux dans Les Carnets du baron Mariani, sur Substack : « L’Ère des Robots ».\n\nhttps://jeanhugues.substack.com/p/lere-des-robots\n\nJean Hugues Noël Robert\n\n#Corte #Corse #Robotique #IntelligenceArtificielle #Cogentia",
+  "text_snapshot_sha256": "sha256:aa7011c52fe72673aeb1cc0f55aeaa165cf6a5ce6923a63800305eb6266e97b8",
+  "visibility": "public",
+  "observed_at": "2026-12-21T09:12:03.881Z",
+  "observed_at_precision": "second",
+  "observed_by": "agent:chatgpt via Navigation Assistant, authenticated ThinkPad",
+  "publisher": "jeanhuguesnoelrobert",
+  "locator": {
+    "canonical_url": "https://www.instagram.com/p/DhNH6Dcv7Rl/",
+    "retrieval_locator": "https://www.instagram.com/p/DhNH6Dcv7Rl/",
+    "platform_id": "DhNH6Dcv7Rl"
+  },
+  "parent_context": {
+    "linked_publication": "substack:230264359"
+  },
+  "integrity_sha256": "sha256:49857a6c2dd05f7e62f6f6a245dfcaaef951fc71009a52fbc9103d708db99a70",
+  "principal_confirmation": "https://www.instagram.com/p/DhNH6Dcv7Rl/",
+  "read_access": "authenticated_browser_not_anonymous",
+  "visibility_basis": "public publication context prepared and author permalink confirmation; anonymous access untested",
+  "displayed": {
+    "location": "Corte, Corse, France",
+    "ai_label": true,
+    "relative_time": "il y a 31 secondes"
+  },
+  "composition_request_id": "robots-instagram-1784526995-caption-v4",
+  "source_commit": "16dba0666d890b609be7d84e272c6bcd7d26f472",
+  "caption_exact": true,
+  "media_bytes_verified": false
+}
