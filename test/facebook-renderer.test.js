@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { renderFacebookPlain } from '../src/publication/facebook-renderer.js';
+import { renderFacebookPlain, renderFacebookEnriched } from '../src/publication/facebook-renderer.js';
 
 test('neutral fixture: headings, emphasis, spacing, numbers, links and accents', () => {
   const input = '# Jardin partagé\n\n## Étapes\n\n**Préparer** la terre et *arroser*.\n\n1. Semer\n2. Observer\n\n- Graines\n- Eau\n\n[Guide](https://example.org/guide)\nhttps://example.org/a/?x=1&y=2\n#Jardin';
@@ -31,5 +31,32 @@ test('raw URL punctuation and asterisks survive byte for byte', () => {
 test('ambiguous and unsupported Markdown fails instead of changing meaning', () => {
   for (const input of ['2 * 3 * 4','**fort et *fin***','[**Guide**](https://example.org/)','[Wiki](https://example.org/a_(b))','Texte ![image](https://example.org/a)','Un _mot_','> citation','---']) {
     assert.throws(() => renderFacebookPlain(input), undefined, input);
+  }
+});
+
+test('enriched headings, emphasis, accents, quotes and rules are deterministic', () => {
+  const input = '# L’Ère des Robots\n\n## 1. Le constat\n\n**Été** et *hiver*.\n\n> Une citation.\n\n---\n\n- Une liste\n1. Un nombre';
+  const result = renderFacebookEnriched(input);
+  assert.equal(result.text, '𝗟’𝗘̀𝗿𝗲 𝗱𝗲𝘀 𝗥𝗼𝗯𝗼𝘁𝘀\n\n𝟭. 𝗟𝗲 𝗰𝗼𝗻𝘀𝘁𝗮𝘁\n\n𝗘́𝘁𝗲́ et 𝘩𝘪𝘷𝘦𝘳.\n\n│ Une citation.\n\n──────────\n\n• Une liste\n1. Un nombre');
+  assert.equal(result.text.normalize('NFKC'), 'L’Ère des Robots\n\n1. Le constat\n\nÉté et hiver.\n\n│ Une citation.\n\n──────────\n\n• Une liste\n1. Un nombre');
+  assert.equal(result.profile, 'facebook.enriched');
+  assert.equal(result.publication, 'not_submitted');
+  assert.deepEqual(result, renderFacebookEnriched(input));
+});
+
+test('enriched preserves raw URLs, link destinations, hashtags, mentions, inline code and long spans', () => {
+  const url = 'https://example.org/a*b*c?x=1';
+  const input = '# Guide ' + url + '\n\n**#Robots @John 2026**\n\n## [Guide](https://example.org/abc)\n\n## `cogentia.js`\n\n**' + 'Long '.repeat(40).trim() + '**';
+  const output = renderFacebookEnriched(input).text;
+  assert.ok(output.includes(url));
+  assert.ok(output.includes('#Robots @John 𝟮𝟬𝟮𝟲'));
+  assert.ok(output.includes('Guide (https://example.org/abc)'));
+  assert.ok(output.includes('cogentia.js'));
+  assert.ok(output.endsWith('Long '.repeat(40).trim()));
+});
+
+test('enriched fails on unsupported syntax even when decorations could hide it', () => {
+  for (const input of ['# Un _mot_', '**fort et *fin***', '![image](https://example.org/a)', '> > nested', '| a | b |', '```js\nx\n```']) {
+    assert.throws(() => renderFacebookEnriched(input), undefined, input);
   }
 });

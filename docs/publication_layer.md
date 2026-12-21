@@ -795,3 +795,37 @@ Prochaine épreuve : rendre un document court non politique contenant H1/H2, gra
 Le paquet [Machine à Publier #45](https://github.com/JeanHuguesRobert/ubikia/issues/45) ajoute `src/publication/facebook-observer.js` : plan de partage source-first, reconnaissance du permalien du profil attendu, comparaison du texte préparé et du texte publié, audience et aperçu constatés, conservation du snapshot effectif (y compris les hashtags finaux ajoutés par l'auteur). Le writer commun `reconcileObserved` déduplique et refuse les conflits. Une publication nouvellement observée exige la transition de l'onglet du compositeur identifié et la destination exacte du lien ; un replay d'un permalien historiquement établi ne prétend pas disposer d'une preuve de destination lorsqu'elle reste masquée. Les différences de contenu ne sont pas automatiquement écrasées.
 
 Le [runbook Cogentia](https://github.com/JeanHuguesRobert/cogentia/blob/main/docs/substack-draft-navigation.md#relais-facebook-et-continuation-cop-20-décembre-2026) documente le CLI, le Reality Test de L'Opacité Inexcusable (registre inchangé) et la conversion du reçu vérifié en TraceObservation COP corrélée. Le moteur de continuation est éprouvé en journal isolé, sans installation d'un nouveau service ni publication sociale.
+
+### Renderer Facebook enrichi — 21 décembre 2026
+
+Le profil opt-in `facebook.enriched` prolonge le profil par défaut
+`facebook.plain` sans modifier la dérivation éditoriale. Il produit du texte
+Unicode prêt à copier, et non du HTML ni des marques natives Facebook.
+
+- Titres Markdown et courts passages en gras : caractères mathématiques sans-serif gras.
+- Italique court : caractères mathématiques sans-serif italiques.
+- Accents latins conservés par marques combinantes ; caractères non représentables conservés.
+- Listes et paragraphes préservés ; citations simples préfixées par « │ » ;
+  séparateurs horizontaux représentés par « ────────── ».
+- URL, liens, hashtags, mentions et code inline restent lisibles et non stylisés.
+- Passages emphatiques de plus de 160 points de code : texte ordinaire, sans troncature.
+- Structures non prises en charge (tableaux, images, blocs de code, etc.) :
+  échec explicite ; fournir le corps Markdown sans frontmatter.
+
+Le rendu simple reste préférable pour l'accessibilité et la recherche textuelle.
+Le profil enrichi est un choix de présentation, pas une preuve de mise en forme
+native ni de compatibilité universelle avec tous les clients Facebook.
+
+```sh
+npm run --silent facebook:render -- article.md
+npm run --silent facebook:render -- --profile facebook.enriched article.md
+npm run --silent facebook:render -- --profile facebook.enriched --json article.md
+```
+
+Entrée par fichier ou stdin, sortie texte par défaut ou JSON (profil, empreintes
+SHA-256 source/rendu, tailles en points de code et unités UTF-16, état
+`not_submitted`). Les tailles sont des mesures, pas une garantie de la limite
+de l'éditeur Facebook. Aucun accès réseau, aucune composition distante et aucune
+publication. Les tests unitaires qualifient le rendu ; la lecture réelle dans un
+brouillon Facebook non publié reste une épreuve distincte. Chantier
+[Machine à Publier #45](https://github.com/JeanHuguesRobert/ubikia/issues/45).
