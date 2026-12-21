@@ -803,7 +803,7 @@ Le profil opt-in `facebook.enriched` prolonge le profil par défaut
 Unicode prêt à copier, et non du HTML ni des marques natives Facebook.
 
 - Titres Markdown et courts passages en gras : caractères mathématiques sans-serif gras.
-- Italique court : caractères mathématiques sans-serif italiques.
+- Italique court : caractères mathématiques italiques avec empattements (h = U+210E).
 - Accents latins conservés par marques combinantes ; caractères non représentables conservés.
 - Listes et paragraphes préservés ; citations simples préfixées par « │ » ;
   séparateurs horizontaux représentés par « ────────── ».
@@ -811,6 +811,13 @@ Unicode prêt à copier, et non du HTML ni des marques natives Facebook.
 - Passages emphatiques de plus de 160 points de code : texte ordinaire, sans troncature.
 - Structures non prises en charge (tableaux, images, blocs de code, etc.) :
   échec explicite ; fournir le corps Markdown sans frontmatter.
+
+Correction FBF du 21 décembre 2026 : inventaire Fontconfig sur Fracta2,
+62/62 glyphes gras sans-serif disponibles, 0/52 italiques sans-serif,
+52/52 italiques avec empattements (dont U+210E). Le profil enrichi utilise
+donc ce dernier alphabet, sans dépendance dynamique aux polices du serveur.
+La source et les mots restent inchangés ; le rendu existant doit être régénéré
+pour bénéficier du correctif.
 
 Le rendu simple reste préférable pour l'accessibilité et la recherche textuelle.
 Le profil enrichi est un choix de présentation, pas une preuve de mise en forme

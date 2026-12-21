@@ -6,19 +6,22 @@ const sha = value => createHash('sha256').update(value, 'utf8').digest('hex');
 // A deliberately bounded Markdown-body projection. Preserve line boundaries,
 // list numbers and raw URLs; reuse the existing inline parser without changing
 // its Substack behavior. No network, editorial judgment or browser effects.
-// Mathematical sans-serif characters are a text approximation, not native
+// Mathematical characters are a text approximation, not native
 // formatting. Preserve identifiers, protected URL placeholders and accents.
 function stylize(text, style) {
   if ([...text].length > 160) return text;
   const [upper, lower, digit] = style === 'bold'
-    ? [0x1d5d4, 0x1d5ee, 0x1d7ec] : [0x1d608, 0x1d622, null];
+    ? [0x1d5d4, 0x1d5ee, 0x1d7ec] : [0x1d434, 0x1d44e, null];
   const protectedToken = /\u0001\d+\u0002|https?:\/\/[^\s]+|[#@][\p{L}\p{M}\p{N}_.-]+/giu;
   const letters = segment => segment.replace(/\p{Script=Latin}\p{M}*/gu, cluster => {
     const [base, ...marks] = [...cluster.normalize('NFD')];
     const cp = base.codePointAt(0);
     const target = cp >= 65 && cp <= 90 ? upper + cp - 65
       : cp >= 97 && cp <= 122 ? lower + cp - 97 : null;
-    return target === null ? cluster : String.fromCodePoint(target) + marks.join('');
+    // The mathematical serif italic h is U+210E, not the unassigned U+1D455.
+    // Avoid sans-serif italic: none of its 52 glyphs is installed on Fracta2.
+    const glyph = style === 'italic' && cp === 0x68 ? 0x210e : target;
+    return glyph === null ? cluster : String.fromCodePoint(glyph) + marks.join('');
   }).replace(/[0-9]/g, c => digit === null ? c : String.fromCodePoint(digit + Number(c)));
   let result = '', offset = 0;
   for (const match of text.matchAll(protectedToken)) {
