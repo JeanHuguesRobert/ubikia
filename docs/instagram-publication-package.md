@@ -81,3 +81,21 @@ records `remote_api_call_performed: false`. Packages with planned or merely
 available media also retain `media_files_must_be_verified: true`. Account
 connection, remote draft, scheduled publication, public publication,
 interaction, and paid distribution remain separate governed acts.
+
+## Observed browser routing — 2026-12-21
+
+Principal testimony: selecting an image in Instagram using the hosted
+Fracta2 browser is refused for an unknown reason. The same image was
+prepared successfully on the Principal's PC ThinkPad.
+
+Until a successful hosted-browser media-selection Reality Test changes
+this observation, prefer `thinkpad-chrome` for Instagram composition.
+This is a revisable operational routing preference, not a platform
+incompatibility or an assertion about the cause of the refusal.
+
+The Navigation Assistant subsequently observed the open Instagram
+composer on the ThinkPad, a 0/2200 caption counter and one editable
+caption field with a document-local UID. No caption insertion or
+publication was performed during that inspection.
+
+Follow-up belongs to [Machine à Publier #45](https://github.com/JeanHuguesRobert/ubikia/issues/45).

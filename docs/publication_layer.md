@@ -836,3 +836,45 @@ de l'éditeur Facebook. Aucun accès réseau, aucune composition distante et auc
 publication. Les tests unitaires qualifient le rendu ; la lecture réelle dans un
 brouillon Facebook non publié reste une épreuve distincte. Chantier
 [Machine à Publier #45](https://github.com/JeanHuguesRobert/ubikia/issues/45).
+
+### Facebook-first and reverse derivation — 21 décembre 2026
+
+Le Principal a publié « L’Ère des Robots » d'abord sur Facebook, sans
+publication Substack préalable. Il identifie ce cas comme une application
+des [produits dérivés symétriques](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/derived_products.md#61-symmetric-derived-products).
+
+Distinguer la première apparition publique, la provenance historique et
+l'autorité du document canonique. La première apparition ne détermine
+pas nécessairement la forme canonique. Une publication Facebook longue
+qui conserve la thèse, les distinctions et la structure argumentative
+peut servir à reconstruire approximativement un Markdown source, puis
+à produire un article Substack. Une légende Instagram condensée est,
+en revanche, normalement un produit asymétrique du même essai.
+
+Procédure à éprouver dans le paquet #45 :
+
+1. Préserver l'apparition Facebook, son permalien, son texte effectivement
+   observé et ses médias ; distinguer témoignage, préparation et constat distant.
+2. Si le Markdown de préparation est encore disponible, le récupérer et
+   vérifier son empreinte connue. Sinon, reconstruire une source candidate
+   depuis l'apparition, avec provenance et pertes identifiées.
+3. Inverser les caractères décoratifs émis par le Renderer seulement sur
+   les segments concernés (ne pas normaliser indistinctement URL, identifiants
+   ou véritables notations mathématiques) ; rétablir les titres, emphases,
+   citations et séparateurs lorsque leur rôle est déterminable.
+4. Comparer les retouches de l'auteur et la structure des quatre discours ;
+   soumettre le document reconstruit à sa validation comme source canonique.
+5. Générer les déclinaisons Substack et Instagram depuis cette source,
+   en conservant la généalogie de l'apparition Facebook initiale.
+
+La réversibilité sémantique n'implique pas l'identité octet par octet :
+le rendu Unicode ne distingue pas toujours un titre d'un passage en gras
+et perd certaines marques Markdown. Ne pas inventer ces distinctions.
+L'original préparé, si récupérable et vérifié par empreinte, reste une
+meilleure preuve de sa forme initiale qu'une reconstruction. Le texte
+final publié peut néanmoins comprendre des retouches souveraines du
+Principal qui doivent être réconciliées séparément.
+
+Cas de référence : [confirmation](../publications/2026-12-21-ere-des-robots.confirmation.json)
+et [registre](../publications/ledger/publications.json).
+Aucun article Substack n'est déclaré créé ou publié par cette note.
