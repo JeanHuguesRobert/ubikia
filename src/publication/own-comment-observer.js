@@ -56,10 +56,11 @@ export function prepareOwnCommentReconciliation(result,priorRecords=[]){
  if(validated.integrity_sha256!==a.integrity_sha256)throw Error('own_comment_integrity_conflict');
  const sourceRecords=priorRecords.filter(p=>p?.schema==='ubikia.observed-appearance.v0.1'&&p.kind==='comment');
  const locatorRecords=priorRecords.filter(p=>p?.schema==='ubikia.appearance-locator-observation.v0.1');
+ const sameOrigin=l=>{try{return new URL(l.canonical_url).origin===new URL(a.locator.canonical_url).origin}catch{return false}};
  const sameLocator=l=>l&&(l.canonical_url===a.locator.canonical_url||
-   (l.platform_id&&l.platform_id===a.locator.platform_id));
+   (sameOrigin(l)&&l.platform_id&&l.platform_id===a.locator.platform_id));
  const direct=sourceRecords.filter(p=>p.platform===a.platform&&
-   (p.id===a.id||sameLocator(p.locator)));
+   (p.id===a.id||p.locator?.platform_id===a.locator.platform_id||sameLocator(p.locator)));
  const linked=locatorRecords.filter(p=>sameLocator(p.locator));
  const aliases=sourceRecords.filter(p=>p.platform===a.platform&&linked.some(l=>l.appearance_ref===p.id));
  const matches=[...new Set([...direct,...aliases])];
@@ -68,7 +69,7 @@ export function prepareOwnCommentReconciliation(result,priorRecords=[]){
  if(matches.length>1)return {status:'conflict',reason:'own_comment_multiple_records'};
  if(matches.length){
   const p=matches[0];
-  const later=linked.filter(l=>l.appearance_ref===p.id);
+  const later=locatorRecords.filter(l=>l.appearance_ref===p.id&&l.locator?.canonical_url);
   if((p.locator?.canonical_url&&p.locator.canonical_url!==a.locator.canonical_url)||
      (p.locator?.platform_id&&p.locator.platform_id!==a.locator.platform_id)||
      later.some(l=>l.locator.canonical_url!==a.locator.canonical_url||l.locator.platform_id!==a.locator.platform_id)||

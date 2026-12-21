@@ -37,3 +37,11 @@ test('historical comment with a later locator observation is not duplicated',()=
  assert.deepEqual(prepareOwnCommentReconciliation(r,[historic,locator]),{status:'already_recorded',appearance_ref:historic.id});
  assert.equal(prepareOwnCommentReconciliation(r,[locator]).reason,'own_comment_orphan_locator');
 });
+
+test('numeric locator IDs on other services do not establish an alias',()=>{
+ const r=verify(observed),a=r.appearance;
+ const historic={...a,id:'other:comment:99',platform:'other',locator:{canonical_url:null,retrieval_locator:'https://other.example/post',platform_id:null}};
+ const other={schema:'ubikia.appearance-locator-observation.v0.1',appearance_ref:historic.id,
+  locator:{canonical_url:'https://other.example/post?comment_id=99',platform_id:'99'}};
+ assert.equal(prepareOwnCommentReconciliation(r,[historic,other]).status,'prepared_not_written');
+});
