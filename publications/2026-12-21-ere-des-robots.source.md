@@ -4,7 +4,7 @@ author: Jean Hugues Noël Robert
 ai_assisted_by: ChatGPT
 language: fr
 date: '2026-12-21'
-version: '0.1'
+version: '0.2'
 status: working-paper
 document_role: source
 document_kind: editorial-source-description
@@ -195,6 +195,28 @@ des références et un statut épistémique. Ceux modifiant la substance ou les
 finalités doivent revenir ici pour arbitrage ; ils ne deviennent pas
 canoniques par le seul fait d'avoir été rédigés dans un article.
 
+### Précision du Principal — Rédaction et Publication Assistées par Ordinateur
+
+La finalité d'Ubikia est de permettre au Principal de décrire un document,
+puis de faire préparer par John ses manifestations et leur diffusion vers
+les surfaces pertinentes. « Automatiquement » désigne ici l'automatisation
+des opérations et l'assistance au Judgment, non une autonomie éditoriale
+sans mandat. L'autonomie plus poussée dépend de la maturité démontrée du
+jumeau numérique et de la délégation effectivement consentie. Cette
+précision, formulée par le Principal le 21 décembre 2026, prolonge R09–R12
+et E02. Elle ne modifie pas les autorisations existantes.
+
+### Références factuelles revérifiées pour la dérivation Substack
+
+- Solstice : la [lettre de décembre du LTE, Observatoire de Paris](https://lettre-info-lte.obspm.fr/html/newsletter.html)
+  indique le 21 décembre 2026 à 20 h 50 min 14 s UTC, soit 21 h 50 en
+  temps légal français. La durée du jour et l'heure du lever ne sont pas
+  des variables identiques.
+- Robotique : [annonce Hyundai du 5 janvier 2026](https://www.hyundai.com/worldwide/en/newsroom/detail/0000001100) :
+  objectif de capacité annuelle de 30 000 robots (pas exclusivement Atlas)
+  en 2028 ; [centre de formation robotique annoncé le 21 septembre 2026](https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks).
+  Distinguer annonce industrielle, formation, déploiement et vente au public.
+
 ## 7. Contrats de dérivation
 
 ### Facebook — apparition originale et futures reprises
@@ -254,6 +276,6 @@ sa source plutôt que de prétendre contenir toute la thèse.
    révision explicite du document-source, sans modification silencieuse.
 
 Continuation propriétaire : [Ubikia #45](https://github.com/JeanHuguesRobert/ubikia/issues/45).
-À ce stade : description v0.1 proposée, source canonique à ratifier,
+À ce stade : description v0.2 proposée, source canonique à ratifier,
 article Substack à dériver, légende Instagram à finaliser après constat
 du permalien Substack. Le post Facebook historique demeure inchangé.
