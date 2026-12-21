@@ -119,3 +119,24 @@ Principal's source facts.
 
 Fixed calendar paths make locations predictable. Segments may later be sealed
 by volume or time without changing earlier records.
+
+## Verification of an own comment — 21 December 2026
+
+`src/publication/own-comment-observer.js` reuses the observed-appearance
+record for a Principal's own contribution after the human publishing
+gesture. It requires the expected parent, publisher and final text (including
+known human corrections), an independent channel observation of the published
+comment and an observed stable comment locator. Whitespace normalization
+serves only correlation; the stored snapshot retains the actual observed text.
+An authenticated observation is restricted by default, not proof of a public
+audience. Unknown direct locators, different text and uncertain attribution
+remain waiting, not automatically published.
+
+`prepareOwnCommentReconciliation` compares the result with supplied existing
+appearance records and later locator observations. It returns an immutable
+candidate, an already-recorded result or a conflict; it does not write.
+An old locatorless appearance with matching text is not silently duplicated.
+The existing Principal-owned appearance log remains the factual source.
+No new personal directory, interaction registry or automatic publisher is
+introduced. The existing COP trace adapter remains the registration boundary.
+Fixture qualification is distinct from live observation and authorized custody.
