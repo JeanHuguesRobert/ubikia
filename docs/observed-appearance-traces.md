@@ -140,3 +140,27 @@ The existing Principal-owned appearance log remains the factual source.
 No new personal directory, interaction registry or automatic publisher is
 introduced. The existing COP trace adapter remains the registration boundary.
 Fixture qualification is distinct from live observation and authorized custody.
+
+## Persistent reconciliation — 21 December 2026
+
+The reusable operator-side functions in src/publication/appearance-journal.js
+plan and reconcile an append to the existing appearance-log calendar layout.
+Both public and restricted custody snapshots are checked for duplicates,
+conflicts, record integrity and visibility. Dry-run is the default.
+The GitHub custody adapter in src/publication/github-appearance-journal.js
+verifies the configured repository visibility, reads pinned revisions,
+appends exactly one validated record, uses a non-forced ref update and
+independently reads the resulting history. An unchanged replay returns
+already_recorded. This does not grant authorization to write, promote a
+restricted record to public, or publish a social-media comment.
+
+Reality Test: authorized operator-side reconciliation of an already
+published own comment into restricted custody succeeded, with independent
+readback and an idempotent replay. No restricted content or locator is
+included here. The next increment is to connect this operator capability
+to the existing composition receipt, scoped browser-event continuation
+and COP effect admission, then prove a restart-safe end-to-end handoff.
+A click or navigation event alone is not evidence of publication.
+A changed final text requires a verified correlation, not an inference
+from a draft. Inseme #204 remains the owner of the subsequent reference-only
+interaction projection. No new scheduler or directory is introduced.
