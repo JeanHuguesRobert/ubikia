@@ -1,6 +1,6 @@
 {
   "schema": "ubikia.publication-ledger.v0.1",
-  "updated_at": "2026-12-19T20:32:21.627Z",
+  "updated_at": "2026-12-21T08:08:23.067Z",
   "notes": [
     "This ledger is the repository-visible memory of publication appearances.",
     "Detailed media binaries remain local under artifacts/ (gitignored).",
@@ -105,38 +105,6 @@
       "notes": "Published manually by the author; exact publication time and subscriber email distribution not verified. Subsequent X/Facebook/Instagram propagation tracked as separate events."
     },
     {
-      "id": "x:2117204819173851261",
-      "platform": "x",
-      "url": "https://x.com/BaronsMariani/status/2117204819173851261",
-      "canonical_url": "https://x.com/BaronsMariani/status/2117204819173851261",
-      "platform_id": "2117204819173851261",
-      "title": "Annonce de la candidature corse Capable pour 2027",
-      "visibility": "public",
-      "status": "published",
-      "published_at": "2026-11-02T10:38:00",
-      "recorded_at": "2026-11-02",
-      "recorded_by": "Jean Hugues Noël Robert (publication manuelle), contrôle Agent JHN",
-      "evidence": {
-        "type": "hosted_browser_page_observation_and_author_confirmation",
-        "remote_verification": "Page de statut ouverte dans Chromium Fracta2, URL/titre/corps vérifiés",
-        "timestamp_note": "X affiche 10:38 AM · 2 nov. 2026, fuseau de l'interface non vérifié"
-      },
-      "slug": "candidature-corse-capable-2027-x",
-      "source": {
-        "repository": "JeanHuguesRobert/barons-Mariani",
-        "path": "publications/2026-11-02-candidature-corse-capable-substack.md",
-        "substack_url": "https://jeanhugues.substack.com/p/une-candidature-corse-capable-pour"
-      },
-      "product": {
-        "kind": "campaign_note_share",
-        "form": "social_post",
-        "platform_package": "x",
-        "persona": "Barons Mariani"
-      },
-      "platform_as_backup": true,
-      "notes": "Saisie par l'assistant de navigation, envoi manuel par l'auteur; le post publié inclut les hashtags #suvranu et #Capable, absents du texte initial proposé. Procédure documentée dans docs/hosted-browser-social-composition-reality-test-2026-11-02.md."
-    },
-    {
       "id": "instagram:DfPPA47jGN5",
       "platform": "instagram",
       "url": "https://www.instagram.com/p/DfPPA47jGN5/",
@@ -206,36 +174,36 @@
       "notes": "L'assistant a inséré 482 caractères dans le compositeur Facebook de l'onglet Fracta2 inactif, puis a confirmé le brouillon. L'auteur a ajouté deux hashtags et publié manuellement, puis communiqué ce lien permanent. Le contenu final et l'accessibilité distante n'ont pas encore été vérifiés. Documenté dans docs/hosted-browser-social-composition-reality-test-2026-11-02.md."
     },
     {
-      "id": "substack:225903969",
-      "platform": "substack",
-      "url": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
-      "canonical_url": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
-      "platform_id": "225903969",
-      "title": "La Marche du Soleil : de la Corse à toute la République",
-      "subtitle": "Liberté, Égalité, Fraternité. Pour de vrai.",
+      "id": "x:2117204819173851261",
+      "platform": "x",
+      "url": "https://x.com/BaronsMariani/status/2117204819173851261",
+      "canonical_url": "https://x.com/BaronsMariani/status/2117204819173851261",
+      "platform_id": "2117204819173851261",
+      "title": "Annonce de la candidature corse Capable pour 2027",
       "visibility": "public",
       "status": "published",
-      "published_at": "2026-11-21T09:33:57.922Z",
-      "recorded_at": "2026-11-21",
-      "recorded_by": "Ubikia (publication effectuée par l'auteur)",
+      "published_at": "2026-11-02T10:38:00",
+      "recorded_at": "2026-11-02",
+      "recorded_by": "Jean Hugues Noël Robert (publication manuelle), contrôle Agent JHN",
       "evidence": {
-        "type": "author_public_url_authenticated_api_and_public_http",
-        "remote_verification": "Auteur : URL communiquée ; Substack API : is_published=true, ID 225903969, canonical_url et post_date confirmés ; page publique HTTP 200 avec titre et texte le 21 novembre 2026",
-        "email_distribution": "not_verified"
+        "type": "hosted_browser_page_observation_and_author_confirmation",
+        "remote_verification": "Page de statut ouverte dans Chromium Fracta2, URL/titre/corps vérifiés",
+        "timestamp_note": "X affiche 10:38 AM · 2 nov. 2026, fuseau de l'interface non vérifié"
       },
-      "slug": "la-marche-du-soleil-de-la-corse-a",
+      "slug": "candidature-corse-capable-2027-x",
       "source": {
         "repository": "JeanHuguesRobert/barons-Mariani",
-        "path": "publications/2026-11-21-marche-du-soleil-substack.md",
-        "commit": "ffb00c3275f344af18084c5b7d0c192fd86e7e70"
+        "path": "publications/2026-11-02-candidature-corse-capable-substack.md",
+        "substack_url": "https://jeanhugues.substack.com/p/une-candidature-corse-capable-pour"
       },
       "product": {
-        "kind": "campaign_announcement",
-        "form": "blog_essay",
-        "platform_package": "publications/2026-11-21-marche-du-soleil-distribution.md"
+        "kind": "campaign_note_share",
+        "form": "social_post",
+        "platform_package": "x",
+        "persona": "Barons Mariani"
       },
       "platform_as_backup": true,
-      "notes": "Article publié par l'auteur ; relais Facebook, X et Instagram publiés et vérifiés le 21 novembre 2026. LinkedIn et Bluesky non établis à cette date."
+      "notes": "Saisie par l'assistant de navigation, envoi manuel par l'auteur; le post publié inclut les hashtags #suvranu et #Capable, absents du texte initial proposé. Procédure documentée dans docs/hosted-browser-social-composition-reality-test-2026-11-02.md."
     },
     {
       "id": "facebook:pfbid02TacKoRpK4VgMbrbq2ibtCdUATz4YgQJdWCw2SzsoPF3EnRHeKfVwYV2bRqNcd6gal",
@@ -270,6 +238,75 @@
       },
       "notes": "Permalien exact fourni par l’auteur et vérifié dans l’onglet Facebook connecté. Texte intégral et aperçu Substack vérifiés. Publication par l’auteur.",
       "published_text": "Le 26 octobre, le Sénat a rejeté le projet d’autonomie de la Corse. Et si cet échec nous offrait l’occasion d’ouvrir un chemin pour toute la République ?\n\nJe lance la Marche du Soleil, une expérience de coopération citoyenne dont la première mission est d’aider tous les candidats potentiels à la présidentielle 2027 à recueillir des promesses de parrainage.\n\nChaque Marcheur choisit librement le candidat qu’il souhaite aider. Il n’est nécessaire ni de rejoindre un parti, ni de partager nos convictions.\n\nEt si nous commencions dès maintenant à faire vivre la République que nous appelons de nos vœux ?\n\nLiberté, Égalité, Fraternité. Pour de vrai.\n\nPour participer : https://capable.acorsica.org/marche/"
+    },
+    {
+      "id": "instagram:Df_-wUUFXmK",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/Df_-wUUFXmK/",
+      "canonical_url": "https://www.instagram.com/p/Df_-wUUFXmK/",
+      "platform_id": "Df_-wUUFXmK",
+      "media_id": "4035219790377613706_4003999066",
+      "author_username": "jeanhuguesnoelrobert",
+      "title": "La Marche du Soleil est ouverte",
+      "visibility": "public",
+      "status": "published",
+      "published_at": "2026-11-21",
+      "recorded_at": "2026-11-21",
+      "recorded_by": "Jean Hugues Noël Robert (publication manuelle et lien communiqué) ; Ubikia (vérification et enregistrement)",
+      "published_text": "LA MARCHE DU SOLEIL EST OUVERTE.\n\nLe 26 octobre 2026, le Sénat a rejeté le projet d’autonomie de la Corse.\n\nEt si cet échec nous offrait l’occasion d’ouvrir un chemin pour toute la République ?\n\nNotre idée : l’autonomie ne devrait pas être seulement un statut politique. Elle devrait être la capacité réelle des citoyens et des territoires à agir, choisir et coopérer.\n\nPassons de la parole aux actes.\n\nLa première mission de la Marche du Soleil est simple : aider TOUS les candidats potentiels à l’élection présidentielle de 2027 à recueillir des promesses de parrainage.\n\nChaque Marcheur choisit librement le candidat qu’il souhaite aider. Aucune adhésion politique n’est exigée.\n\nMarcher, c’est aller à la rencontre des autres, écouter, convaincre, transmettre et coopérer. Où que l’on soit.\n\nDe quoi sommes-nous capables, ensemble ?\n\nLiberté, Égalité, Fraternité. Pour de vrai.\n\nPour participer :\nhttps://capable.acorsica.org/marche/\n\nL'article intégral :\nhttps://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a\n\n#MarcheDuSoleil #Capable #Corse #Suvranu #Democratie #Presidentielle2027",
+      "evidence": {
+        "type": "author_link_and_official_instagram_oembed",
+        "remote_verification": "API Instagram /api/v1/oembed : media_id 4035219790377613706_4003999066, auteur jeanhuguesnoelrobert, légende intégrale, aperçu et permalien associés vérifiés le 21 novembre 2026.",
+        "source_endpoint": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FDf_-wUUFXmK%2F",
+        "author_name": "jeanhuguesnoelrobert",
+        "author_url": "https://www.instagram.com/jeanhuguesnoelrobert",
+        "exact_post_time": "not_verified",
+        "media_visual_review": "image selected by author; thumbnail_url returned by oEmbed; image itself not inspected"
+      },
+      "source": {
+        "repository": "JeanHuguesRobert/barons-Mariani",
+        "path": "publications/2026-11-21-marche-du-soleil-substack.md",
+        "commit": "ffb00c3275f344af18084c5b7d0c192fd86e7e70"
+      },
+      "product": {
+        "kind": "social_share",
+        "form": "instagram_image_post",
+        "platform_package": "publications/2026-11-21-marche-du-soleil-distribution.md",
+        "linked_publication_id": "substack:225903969"
+      },
+      "notes": "Légende publiée reproduite intégralement à partir de l'API officielle Instagram. La date a été communiquée par l'auteur via le contexte de la conversation ; l'heure exacte n'a pas été vérifiée."
+    },
+    {
+      "id": "substack:225903969",
+      "platform": "substack",
+      "url": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+      "canonical_url": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+      "platform_id": "225903969",
+      "title": "La Marche du Soleil : de la Corse à toute la République",
+      "subtitle": "Liberté, Égalité, Fraternité. Pour de vrai.",
+      "visibility": "public",
+      "status": "published",
+      "published_at": "2026-11-21T09:33:57.922Z",
+      "recorded_at": "2026-11-21",
+      "recorded_by": "Ubikia (publication effectuée par l'auteur)",
+      "evidence": {
+        "type": "author_public_url_authenticated_api_and_public_http",
+        "remote_verification": "Auteur : URL communiquée ; Substack API : is_published=true, ID 225903969, canonical_url et post_date confirmés ; page publique HTTP 200 avec titre et texte le 21 novembre 2026",
+        "email_distribution": "not_verified"
+      },
+      "slug": "la-marche-du-soleil-de-la-corse-a",
+      "source": {
+        "repository": "JeanHuguesRobert/barons-Mariani",
+        "path": "publications/2026-11-21-marche-du-soleil-substack.md",
+        "commit": "ffb00c3275f344af18084c5b7d0c192fd86e7e70"
+      },
+      "product": {
+        "kind": "campaign_announcement",
+        "form": "blog_essay",
+        "platform_package": "publications/2026-11-21-marche-du-soleil-distribution.md"
+      },
+      "platform_as_backup": true,
+      "notes": "Article publié par l'auteur ; relais Facebook, X et Instagram publiés et vérifiés le 21 novembre 2026. LinkedIn et Bluesky non établis à cette date."
     },
     {
       "id": "x:2124078342512972064",
@@ -309,43 +346,6 @@
         "linked_publication_id": "substack:225903969"
       },
       "notes": "Version finale modifiée et publiée manuellement par l’auteur ; à conserver comme preuve d’apparition, sans la remplacer par le brouillon proposé."
-    },
-    {
-      "id": "instagram:Df_-wUUFXmK",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/p/Df_-wUUFXmK/",
-      "canonical_url": "https://www.instagram.com/p/Df_-wUUFXmK/",
-      "platform_id": "Df_-wUUFXmK",
-      "media_id": "4035219790377613706_4003999066",
-      "author_username": "jeanhuguesnoelrobert",
-      "title": "La Marche du Soleil est ouverte",
-      "visibility": "public",
-      "status": "published",
-      "published_at": "2026-11-21",
-      "recorded_at": "2026-11-21",
-      "recorded_by": "Jean Hugues Noël Robert (publication manuelle et lien communiqué) ; Ubikia (vérification et enregistrement)",
-      "published_text": "LA MARCHE DU SOLEIL EST OUVERTE.\n\nLe 26 octobre 2026, le Sénat a rejeté le projet d’autonomie de la Corse.\n\nEt si cet échec nous offrait l’occasion d’ouvrir un chemin pour toute la République ?\n\nNotre idée : l’autonomie ne devrait pas être seulement un statut politique. Elle devrait être la capacité réelle des citoyens et des territoires à agir, choisir et coopérer.\n\nPassons de la parole aux actes.\n\nLa première mission de la Marche du Soleil est simple : aider TOUS les candidats potentiels à l’élection présidentielle de 2027 à recueillir des promesses de parrainage.\n\nChaque Marcheur choisit librement le candidat qu’il souhaite aider. Aucune adhésion politique n’est exigée.\n\nMarcher, c’est aller à la rencontre des autres, écouter, convaincre, transmettre et coopérer. Où que l’on soit.\n\nDe quoi sommes-nous capables, ensemble ?\n\nLiberté, Égalité, Fraternité. Pour de vrai.\n\nPour participer :\nhttps://capable.acorsica.org/marche/\n\nL'article intégral :\nhttps://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a\n\n#MarcheDuSoleil #Capable #Corse #Suvranu #Democratie #Presidentielle2027",
-      "evidence": {
-        "type": "author_link_and_official_instagram_oembed",
-        "remote_verification": "API Instagram /api/v1/oembed : media_id 4035219790377613706_4003999066, auteur jeanhuguesnoelrobert, légende intégrale, aperçu et permalien associés vérifiés le 21 novembre 2026.",
-        "source_endpoint": "https://www.instagram.com/api/v1/oembed/?url=https%3A%2F%2Fwww.instagram.com%2Fp%2FDf_-wUUFXmK%2F",
-        "author_name": "jeanhuguesnoelrobert",
-        "author_url": "https://www.instagram.com/jeanhuguesnoelrobert",
-        "exact_post_time": "not_verified",
-        "media_visual_review": "image selected by author; thumbnail_url returned by oEmbed; image itself not inspected"
-      },
-      "source": {
-        "repository": "JeanHuguesRobert/barons-Mariani",
-        "path": "publications/2026-11-21-marche-du-soleil-substack.md",
-        "commit": "ffb00c3275f344af18084c5b7d0c192fd86e7e70"
-      },
-      "product": {
-        "kind": "social_share",
-        "form": "instagram_image_post",
-        "platform_package": "publications/2026-11-21-marche-du-soleil-distribution.md",
-        "linked_publication_id": "substack:225903969"
-      },
-      "notes": "Légende publiée reproduite intégralement à partir de l'API officielle Instagram. La date a été communiquée par l'auteur via le contexte de la conversation ; l'heure exacte n'a pas été vérifiée."
     },
     {
       "id": "youtube:zWxGO7Vh1s4",
@@ -484,6 +484,62 @@
       "published_text": "L'OPACITÉ INEXCUSABLE\nJe viens de publier deux documents : une étude académique sur la Présomption d'Opacité Fautive, avec le code et les expériences permettant de vérifier les résultats, et une note de campagne du Mouvement Capable.\nJe publie tôt : les objections, les essais et les corrections doivent rester visibles. C'est le Design In The Open.\nLa note présente aussi la Marche du Soleil comme un premier Test d'Effectivité d'un Pouvoir d'Agir Citoyen, autour de l'objectif des 500 parrainages et du Pluralisme Démocratique.\n#Capable #Suvranu",
       "platform_as_backup": true,
       "notes": "Texte publié concordant avec la proposition Ubikia hors espaces de présentation ; hashtags ajoutés par l’auteur. Aucun envoi effectué par l’assistant."
+    },
+    {
+      "id": "facebook:pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+      "canonical_url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+      "platform_id": "pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+      "title": "L’Ère des Robots",
+      "visibility": "public",
+      "status": "published",
+      "published_at": null,
+      "recorded_at": "2026-12-21T08:08:23.020Z",
+      "recorded_by": "ChatGPT pour Jean Hugues Noël Robert",
+      "evidence": {
+        "type": "human_confirmation",
+        "remote_verification": "not_performed",
+        "permalink_status": "principal_confirmed",
+        "confirmation_path": "publications/2026-12-21-ere-des-robots.confirmation.json",
+        "confirmation_sha256": "sha256:e2d4391d3db9385d97a0ecd7a49136036de953dbe3d60eaf000632a8726e429d",
+        "composition_request_id": "robots-solstice-20261221-compose-v3",
+        "audience_before_submission": "public",
+        "final_media": "not_independently_verified"
+      },
+      "authenticity": null,
+      "slug": null,
+      "source": {
+        "source_sha256": "83451e599e17a09f44b4770875814c58a736bdc308a42aa2645dd4b2ead2a27c",
+        "origin": "conversation ChatGPT",
+        "prepared_text_sha256": "d3fcb486257dc22bb68147735f78a2e9f1f627a563e06e2c844872df423dc437"
+      },
+      "product": {
+        "kind": "original_illustrated_essay",
+        "form": "social_post",
+        "platform_package": "facebook.enriched",
+        "renderer_commit": "b8c6fc2181a3d1aeebf10bdf1be583f830668312"
+      },
+      "platform_as_backup": true,
+      "local_artifact_directory": null,
+      "notes": "Publication confirmée par le Principal. Le texte effectivement publié et le média final restent à relire ; les empreintes présentes sont celles de la préparation, non de la publication distante.",
+      "published_at_display": "21 décembre 2026 (confirmation du Principal, heure non constatée)",
+      "appearance_trace": {
+        "path": "publications/2026-12-21-ere-des-robots.trace-observation.json",
+        "trace_ref": {
+          "schema": "cop.trace-ref/v1",
+          "trace_id": "external:ubikia:principal-confirmation:facebook:pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+          "target_type": "external",
+          "integrity": "sha256:e2d4391d3db9385d97a0ecd7a49136036de953dbe3d60eaf000632a8726e429d",
+          "locator": "https://github.com/JeanHuguesRobert/ubikia/blob/main/publications/2026-12-21-ere-des-robots.confirmation.json",
+          "resolution_hints": {
+            "platform": "facebook",
+            "publication_url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+            "source_schema": "ubikia.principal-publication-confirmation/v1"
+          }
+        },
+        "registration_state": "prepared_not_appended_to_production_log"
+      }
     }
   ]
 }

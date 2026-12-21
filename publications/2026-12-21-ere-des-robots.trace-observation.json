@@ -1,0 +1,78 @@
+{
+  "schema": "cop.event/v1",
+  "event_id": "d353e4ee-134f-4370-80dd-31cafdc2d3b3",
+  "event_type": "TraceObservation",
+  "log_id": null,
+  "topic": {
+    "id": "github:JeanHuguesRobert/ubikia#45",
+    "seq": 0
+  },
+  "time": {
+    "occurred_at": null,
+    "observed_at": null,
+    "recorded_at": "2026-12-21T08:08:23.025Z"
+  },
+  "origin_ref": "external:ubikia:principal-confirmation:facebook:pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+  "subject_ref": "agent:chatgpt",
+  "actor_ref": "agent:chatgpt",
+  "correlation_id": "robots-solstice-20261221-compose-v3",
+  "causation_id": null,
+  "parent_event_ids": [],
+  "packet_id": null,
+  "mandate_ref": null,
+  "visibility": "open",
+  "epistemic_status": "observed",
+  "payload": {
+    "kind": "TraceObservation",
+    "trace_ref": {
+      "schema": "cop.trace-ref/v1",
+      "trace_id": "external:ubikia:principal-confirmation:facebook:pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+      "target_type": "external",
+      "integrity": "sha256:e2d4391d3db9385d97a0ecd7a49136036de953dbe3d60eaf000632a8726e429d",
+      "locator": "https://github.com/JeanHuguesRobert/ubikia/blob/main/publications/2026-12-21-ere-des-robots.confirmation.json",
+      "resolution_hints": {
+        "platform": "facebook",
+        "publication_url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+        "source_schema": "ubikia.principal-publication-confirmation/v1"
+      }
+    },
+    "descriptor": {
+      "schema": "cop.trace-descriptor/v1",
+      "trace_ref": {
+        "schema": "cop.trace-ref/v1",
+        "trace_id": "external:ubikia:principal-confirmation:facebook:pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+        "target_type": "external",
+        "integrity": "sha256:e2d4391d3db9385d97a0ecd7a49136036de953dbe3d60eaf000632a8726e429d",
+        "locator": "https://github.com/JeanHuguesRobert/ubikia/blob/main/publications/2026-12-21-ere-des-robots.confirmation.json",
+        "resolution_hints": {
+          "platform": "facebook",
+          "publication_url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+          "source_schema": "ubikia.principal-publication-confirmation/v1"
+        }
+      },
+      "kind": "principal_publication_confirmation",
+      "origin": "https://github.com/JeanHuguesRobert/ubikia/blob/main/publications/2026-12-21-ere-des-robots.confirmation.json",
+      "observed_at": "2026-12-21T08:08:23.020Z",
+      "occurred_at": null,
+      "created_at": null,
+      "integrity": "sha256:e2d4391d3db9385d97a0ecd7a49136036de953dbe3d60eaf000632a8726e429d",
+      "visibility": "open",
+      "custody": "github.com",
+      "meta": {
+        "publication_id": "facebook:pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+        "evidence_scope": "principal_testimony_not_remote_post_snapshot"
+      }
+    },
+    "observer_ref": "agent:chatgpt",
+    "principal_ref": "principal:jhn",
+    "logical_agent_ref": null,
+    "cop_originated": false
+  },
+  "payload_hash": "sha256:440ce02f07618e43deef8cb8710d868547dd6daacf498aa827b57eaee308976f",
+  "artifact_ref": null,
+  "idempotency_key": "trace-obs:external:ubikia:principal-confirmation:facebook:pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl:agent:chatgpt",
+  "meta": {
+    "publication_url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+    "registration_state": "prepared_not_appended_to_production_log"
+  }
+}

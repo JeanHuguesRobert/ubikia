@@ -1,0 +1,42 @@
+{
+  "schema": "ubikia.principal-publication-confirmation/v1",
+  "publication_id": "facebook:pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+  "title": "L’Ère des Robots",
+  "platform": "facebook",
+  "permalink": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl",
+  "principal": "Jean Hugues Noël Robert",
+  "confirmed_publication_date": "2026-12-21",
+  "recorded_at": "2026-12-21T08:08:23.020Z",
+  "testimony": {
+    "kind": "principal_supplied_permalink_after_visual_validation",
+    "literal": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl"
+  },
+  "composition": {
+    "request_id": "robots-solstice-20261221-compose-v3",
+    "renderer": "facebook.enriched",
+    "renderer_commit": "b8c6fc2181a3d1aeebf10bdf1be583f830668312",
+    "source_sha256": "83451e599e17a09f44b4770875814c58a736bdc308a42aa2645dd4b2ead2a27c",
+    "prepared_text_sha256": "d3fcb486257dc22bb68147735f78a2e9f1f627a563e06e2c844872df423dc437",
+    "code_points": 12203,
+    "utf16_units": 12846,
+    "receipt": {
+      "ok": true,
+      "submitted": false,
+      "internal_effects": 1,
+      "external_effects": 0,
+      "settled_steps": 2,
+      "mandate_ref": "mandate:jhn:form-assist"
+    },
+    "visual_validation": "principal_confirmed",
+    "audience_before_submission": "public"
+  },
+  "illustration": {
+    "description": "Affiche Bauhaus : humain et robot marchant côte à côte vers un soleil rouge, Corte stylisée ; titre et date du solstice.",
+    "generated_by": "ChatGPT image generation",
+    "final_attachment": "not_independently_verified"
+  },
+  "remote_verification": "not_performed",
+  "published_text_sha256": null,
+  "exact_published_at": null,
+  "source_materialization": "Markdown source in conversation; immutable digest known; no repository source path asserted"
+}
