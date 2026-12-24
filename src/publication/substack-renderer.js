@@ -2,8 +2,7 @@
 // Neither this module nor its CLI performs a network or browser effect.
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
-import {parse} from 'yaml';
-import {markdownToProseMirrorDoc} from '../substack-publisher.js';
+import {markdownToProseMirrorDoc,parsePublicationMarkdown} from '../substack-publisher.js';
 
 const sha = value => createHash('sha256').update(value).digest('hex');
 const escapeText = text => String(text).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -36,15 +35,7 @@ export function substackDocumentHtml(doc){
 export function renderSubstackDraft(markdown,{repository,revision,path}={}){
  if(!/^[\w.-]+\/[\w.-]+$/.test(repository||'')||!/^([a-f0-9]{40})$/.test(revision||'')||
    typeof path!=='string'||path.startsWith('/')||path.split('/').some(s=>!s||s==='..'||s==='.')||!path.endsWith('.md'))throw Error('source_identity_invalid');
- const m=String(markdown).match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
- if(!m)throw Error('frontmatter_required');
- const meta=parse(m[1]);
- const title=meta.title,subtitle=meta.subtitle??meta.description??'';
- if(typeof title!=='string'||!title.trim()||typeof subtitle!=='string')throw Error('title_invalid');
- let body=m[2].trim();
- // Only remove the redundant document title, never an unrelated first heading.
- if(body.split('\n')[0].replace(/\r$/,'')==='# '+title)body=body.replace(/^# [^\n]+\n+/,'');
- if(!body.trim())throw Error('body_empty');
+ const {title,subtitle,body}=parsePublicationMarkdown(markdown,{requireFrontmatter:true});
  const doc=markdownToProseMirrorDoc(body);
  const html=substackDocumentHtml(doc);
  return {schema:'ubikia.substack-draft/v1',source:{repository,revision,path,sha256:sha(markdown)},title,subtitle,html,html_sha256:sha(html),publication:'not_submitted'};

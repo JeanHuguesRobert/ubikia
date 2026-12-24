@@ -72,7 +72,7 @@ Le paquet dérivé conserve le dépôt et chemin source, le commit et la version
 
 ## Fiabilisation / anomalies à tester
 
-1. `parseMarkdownPublication()` utilise des expressions régulières sur le YAML, et non un vrai parseur YAML : tester les titres et sous-titres entre guillemets, les caractères `:`, les apostrophes et les chaînes multilignes. Vérifier la sortie du CLI sur un exemple contenant des citations.
+1. **Corrigé le 24 décembre 2026 :** les deux voies HTTP et navigateur utilisent le même analyseur YAML existant et la même normalisation du titre, du sous-titre (prioritaire sur description) et du H1 redondant. Tests : apostrophes YAML, deux-points, sous-titre replié, CRLF et corps vide. Le rendu HTML historique et la sérialisation HTML sûre du navigateur restent distincts ; leur convergence n'est pas revendiquée.
 2. `markdownToProseMirrorDoc()` traite chaque ligne non vide en paragraphe indépendant ; les paragraphes longs, les listes imbriquées et les liens doivent être inspectés dans le brouillon réel. L'HTML n'échappe pas systématiquement les caractères réservés : éviter d'en supposer la sûreté pour du Markdown non fiable.
 3. L'endpoint HTTP de Substack est non contractuel ; erreurs d'authentification, exigences CSRF et évolutions du schéma sont possibles.
 4. Avant chaque nouvelle tentative : vérifier si un brouillon correspondant existe déjà pour éviter les doublons. Le CLI actuel ne le fait pas.

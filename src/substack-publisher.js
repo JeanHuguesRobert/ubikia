@@ -9,33 +9,31 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import {parse as parseYaml} from "yaml";
 
-/**
- * Parse frontmatter and body from a Markdown publication file.
- */
-export function parseMarkdownPublication(filePath) {
-  const content = fs.readFileSync(filePath, "utf8");
-  const fmMatch = content.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
-  if (!fmMatch) {
-    return {
-      title: path.basename(filePath, ".md"),
-      subtitle: "",
-      body: content,
-      tags: [],
-    };
+/** Shared publication parsing for the HTTP and browser routes. */
+export function parsePublicationMarkdown(content, {fallbackTitle, requireFrontmatter = false} = {}) {
+  const match = String(content).match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+  if (!match && requireFrontmatter) throw Error("frontmatter_required");
+  if (!match && /^---(?:\r?\n|$)/.test(String(content))) throw Error("frontmatter_invalid");
+  const meta = match ? parseYaml(match[1]) : {};
+  if (!meta || typeof meta !== "object" || Array.isArray(meta)) throw Error("frontmatter_invalid");
+  const title = meta.title ?? fallbackTitle;
+  const subtitle = meta.subtitle ?? meta.description ?? "";
+  if (typeof title !== "string" || !title.trim() || typeof subtitle !== "string") throw Error("title_invalid");
+  let body = (match ? match[2] : String(content)).trim();
+  // Remove only the document's redundant title, not a different first heading.
+  if (body.split(/\r?\n/)[0] === "# " + title) {
+    body = body.replace(/^# [^\r\n]+(?:\r?\n|$)/, "").trimStart();
   }
+  if (!body.trim()) throw Error("body_empty");
+  return {title, subtitle, body};
+}
 
-  const fmText = fmMatch[1];
-  const body = fmMatch[2].trim();
-
-  const titleMatch = fmText.match(/^title:\s*["']?(.*?)["']?$/m);
-  const subtitleMatch = fmText.match(/^description:\s*["']?(.*?)["']?$/m) || fmText.match(/^subtitle:\s*["']?(.*?)["']?$/m);
-
-  return {
-    title: titleMatch ? titleMatch[1].trim() : path.basename(filePath, ".md"),
-    subtitle: subtitleMatch ? subtitleMatch[1].trim() : "",
-    body,
-  };
+export function parseMarkdownPublication(filePath) {
+  return parsePublicationMarkdown(fs.readFileSync(filePath, "utf8"), {
+    fallbackTitle: path.basename(filePath, ".md"),
+  });
 }
 
 function parseRawUrls(text) {
