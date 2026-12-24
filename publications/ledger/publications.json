@@ -1,6 +1,6 @@
 {
   "schema": "ubikia.publication-ledger.v0.1",
-  "updated_at": "2026-12-24T10:03:56.541Z",
+  "updated_at": "2026-12-24T10:39:24.061Z",
   "notes": [
     "This ledger is the repository-visible memory of publication appearances.",
     "Detailed media binaries remain local under artifacts/ (gitignored).",
@@ -678,6 +678,50 @@
       "notes": "Publication constatée, non émise par le mécanisme de vérification.",
       "subtitle": "À qui appartient notre intelligence augmentée ?",
       "published_html": "<p>En cette veille de Noël, je me heurte à une difficulté informatique qui serait presque comique si elle ne soulevait pas une question aussi fondamentale.</p><p>J'essaie d'automatiser un copier-coller.</p><p>Pas de piratage. Pas de collecte massive de données. Pas de publication clandestine. Je souhaite simplement qu'un de mes agents prépare un texte dans le champ de saisie d'une de mes propres conversations ChatGPT. Je conserve naturellement la décision de l'envoyer ou non.</p><p>Nous savons le faire sur d'autres plateformes. Nous avons développé les instruments nécessaires. Pourtant, dans ChatGPT, mon assistant refuse à plusieurs reprises de réaliser cette opération.</p><p>Pourquoi ?</p><p>Nous cherchons encore à le comprendre. Est-ce une restriction volontaire d'OpenAI, un défaut de son système de contrôle ou une interprétation abusive des règles par l'intelligence artificielle elle-même ?</p><p>Cette incertitude est précisément ce qui rend l'expérience intéressante.</p><h2>La liberté de faire et la liberté de faire faire</h2><p>Je peux effectuer moi-même ce copier-coller.</p><p>Pourquoi ne pourrais-je pas le faire effectuer par mon ordinateur ?</p><p>Depuis que je suis informaticien, l'essentiel de mon métier a consisté à automatiser ce que des êtres humains pouvaient auparavant faire manuellement.</p><p>C'est même une des raisons d'être de l'informatique.</p><p>L'intelligence artificielle ouvre aujourd'hui la perspective d'une automatisation beaucoup plus générale. Elle devrait nous permettre de consacrer davantage de notre intelligence aux activités qui nécessitent véritablement notre jugement, plutôt qu'à l'exécution répétitive de procédures.</p><p>C'est ce que j'appelle la <strong>Calculette de l'Esprit</strong>.</p><p>Or, je découvre qu'en utilisant une intelligence artificielle pour augmenter mes capacités, je peux également devenir dépendant de l'autorisation de celui qui me la fournit.</p><h2>Les personnes morales dopées à l'IA</h2><p>Depuis plusieurs mois, je développe dans mon Corpus une réflexion sur la <a href=\"https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md\">Democratic AI Safety</a>, la sécurité démocratique à l'ère de l'intelligence artificielle.</p><p>La science-fiction nous a habitués à craindre que les machines prennent un jour le pouvoir.</p><p>Je m'intéresse à un scénario différent, qui n'exige nullement que les machines se révoltent.</p><p>Les personnes morales — entreprises, administrations, banques, plateformes — disposent déjà de capacités d'action considérables. Elles accumulent des connaissances, des capitaux et des moyens techniques. Elles survivent aux personnes physiques qui les constituent.</p><p>L'intelligence artificielle peut considérablement augmenter leur puissance.</p><p>Mais qu'en sera-t-il de la nôtre ?</p><p>Si ces personnes morales contrôlent également les instruments avec lesquels nous cherchons à augmenter nos propres capacités, elles acquièrent une position singulière.</p><p>Elles peuvent nous rendre plus capables, tout en déterminant dans quelles circonstances nous pourrons mobiliser ces capacités.</p><p>Nous pouvons ainsi devenir individuellement plus intelligents, tout en devenant relativement moins puissants.</p><p><strong>Il n'est nullement nécessaire que les robots prennent le pouvoir pour que nous perdions le nôtre.</strong></p><h2>Du copier-coller à la démocratie</h2><p>Quel rapport entre mon petit problème informatique et la démocratie ?</p><p>Imaginons un citoyen qui souhaite contester une décision administrative, comprendre un contrat, réunir des preuves, organiser une coopération ou faire connaître une idée.</p><p>Face à lui, une institution dispose de moyens humains et informatiques considérables, désormais augmentés par l'intelligence artificielle.</p><p>Ce citoyen devrait pouvoir mobiliser ses propres agents pour réduire cette asymétrie.</p><p>Mais si chacun de ses instruments dépend d'une autorité extérieure susceptible d'en restreindre le fonctionnement, parfois sans qu'il puisse identifier précisément pourquoi, son autonomie demeure conditionnelle.</p><p>Ce problème ne suppose aucune conspiration. Une accumulation de restrictions mal conçues, de décisions opaques ou de simples bugs peut suffire à produire des effets structurels.</p><p>Une démocratie ne repose pas uniquement sur l'existence formelle de droits. Elle repose aussi sur la capacité effective des citoyens à les exercer.</p><h2>À qui obéiront nos robots ?</h2><p>Dans mon précédent article, <em>L'Ère des Robots</em>, j'évoquais la possibilité pour chacun de disposer de son propre robot personnel.</p><p>Encore faut-il que celui-ci travaille effectivement pour son compte.</p><p>C'est pourquoi je développe <a href=\"https://github.com/JeanHuguesRobert/cogentia\">Cogentia</a> et le projet <a href=\"https://privai.acorsica.org/\">PrivAI</a>.</p><p>Je cherche notamment à rendre possible la conservation indépendante de notre mémoire cognitive, la substitution des intelligences artificielles que nous mobilisons, la traçabilité des actes et le contrôle des mandats que nous confions à nos agents.</p><p>J'appelle cela l'<strong>Autonomie de Capacité</strong>.</p><p>Il ne s'agit pas de contester la nécessité de règles de sécurité. Il s'agit de pouvoir comprendre ces règles, examiner leur justification, contester leurs erreurs et disposer d'alternatives effectives.</p><p>Je voudrais que nous puissions coopérer avec OpenAI, Mistral et les autres acteurs de cette transformation, sans que cette coopération implique notre subordination cognitive à l'un d'entre eux.</p><p>Mon problème de copier-coller paraît dérisoire.</p><p>Mais c'est souvent en examinant les petits dysfonctionnements du Réel que l'on découvre les grandes questions qu'ils révèlent.</p><p>Jean Hugues Noël Robert</p><p>Corte, le 24 décembre 2026.</p><div><hr></div><p><em>Pour approfondir :</em></p><ul><li><p><a href=\"https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/democratic_ai_safety.md\">Democratic AI Safety</a> — les risques liés à l'augmentation des personnes morales.</p></li><li><p><a href=\"https://github.com/JeanHuguesRobert/cogentia/blob/main/research/principal_instrumental_freedom.md\">Principal Instrumental Freedom</a> — la liberté de choisir ses instruments.</p></li><li><p><a href=\"https://privai.acorsica.org/\">PrivAI</a> — la souveraineté cognitive individuelle.</p></li><li><p><a href=\"https://github.com/JeanHuguesRobert/operium/issues/75#issuecomment-8028407702\">Dossier documentaire de l'expérience</a> — faits, hypothèses et questions encore ouvertes.</p></li></ul>"
+    },
+    {
+      "id": "facebook:pfbid0VL5uc3NS3tCSvuaf51T6uEVNPkVwWeao8W1yFzrAogwuGpgHLaFPoRHRrteDAEY5l",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0VL5uc3NS3tCSvuaf51T6uEVNPkVwWeao8W1yFzrAogwuGpgHLaFPoRHRrteDAEY5l",
+      "canonical_url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0VL5uc3NS3tCSvuaf51T6uEVNPkVwWeao8W1yFzrAogwuGpgHLaFPoRHRrteDAEY5l",
+      "platform_id": "pfbid0VL5uc3NS3tCSvuaf51T6uEVNPkVwWeao8W1yFzrAogwuGpgHLaFPoRHRrteDAEY5l",
+      "title": "Partage de « Le paradoxe du copier-coller »",
+      "visibility": "public",
+      "status": "published",
+      "published_at": null,
+      "recorded_at": "2026-12-24T10:39:24.044Z",
+      "recorded_by": "Ubikia — observation of author publication",
+      "evidence": {
+        "type": "authenticated_browser_bound_public_post",
+        "remote_verification": "confirmed",
+        "published_text_sha256": "c9b493471135c238ef0b5c90bf9c9de84fec6af8af4fd2944f29f8906c197881",
+        "public_audience": true,
+        "author_url": "https://www.facebook.com/jeanhuguesrobert",
+        "preview_title": "Le paradoxe du copier-coller",
+        "preview_domain": "jeanhugues.substack.com",
+        "preview_destination": null,
+        "correlation": "known_permalink"
+      },
+      "authenticity": null,
+      "slug": null,
+      "source": {
+        "repository": "JeanHuguesRobert/ubikia",
+        "path": "publications/2026-12-24-paradoxe-du-copier-coller.facebook.md",
+        "commit": "f06fcecd761f642f93f38e619610109b2a25e454",
+        "source_sha256": "35864a218251857198f4d2b780c453fb7783f0e0df3ba6fb3da3855ff6ae06d4",
+        "substack_url": "https://jeanhugues.substack.com/p/le-paradoxe-du-copier-coller"
+      },
+      "product": {
+        "kind": "editorial_share",
+        "form": "social_post",
+        "platform_package": "facebook",
+        "linked_publication_id": "substack:230737206"
+      },
+      "platform_as_backup": true,
+      "local_artifact_directory": null,
+      "notes": "Post observé dans le navigateur connecté ; date affichée sans fuseau établi ; aucune émission.",
+      "published_at_display": null,
+      "published_text": "En cette veille de Noël, je me heurte à un problème informatique presque comique : mon assistant ChatGPT refuse d'automatiser un simple copier-coller. Pourquoi ? Nous cherchons encore à le comprendre.\nL'anecdote pose une question beaucoup moins anodine : à qui appartient notre intelligence augmentée ?\nSi les personnes morales dopées à l'IA contrôlent aussi les instruments qui nous permettent d'augmenter nos propres capacités, que restera-t-il de notre autonomie ?\nIl n'est nullement nécessaire que les robots prennent le pouvoir pour que nous perdions le nôtre.\nJe développe cette réflexion dans Les Carnets du baron Mariani, dans le prolongement de mes travaux sur la Democratic AI Safety et PrivAI.\nVos objections et vos contributions sont les bienvenues.\n#Capable #Suvranu"
     }
   ]
 }
