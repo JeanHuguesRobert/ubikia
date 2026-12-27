@@ -109,3 +109,11 @@ Reality Test : l'article 230073045 déjà publié a été retrouvé dans un nouv
 ## Tags de publication
 
 Le frontmatter canonique peut porter `publication.tags` (jusqu'à 20 tags existants). Le Renderer les transporte dans `ubikia.substack-draft/v1`; la bibliothèque Cogentia expose `selectSubstackArtifactTags()` pour appliquer directement ces tags au brouillon Substack. Ainsi, les tags ne sont plus ressaisis dans l'interface à chaque publication.
+
+## Relais Facebook direct et réconciliation du permalien (27 décembre 2026)
+
+Le partage social direct peut être effectué depuis le paquet `ubikia.substack-draft/v1`, sans passer par le bouton de partage de Substack. Cogentia ouvre `https://www.facebook.com/post/create`, identifie `facebook.post-composer` et prépare le texte de synthèse, le lien Substack et les hashtags ; le dernier clic « Publier » reste un acte du Principal.
+
+Après publication, le permalien Facebook peut être récupéré de manière fiable depuis la carte de la publication sur le profil de l'auteur : le contrôle temporel « à l'instant / X min, ... voir la publication » est un lien Facebook avec `target="_blank"` dont le `href` contient le permalien `/jeanhuguesrobert/posts/pfbid...` accompagné de paramètres temporaires `__cft` / `__tn`. Conserver uniquement l'URL canonique `/posts/pfbid...` comme identifiant durable. La publication sociale doit être enregistrée dans `publications/ledger/publications.json` avec `product.linked_publication_id` vers l'entrée Substack correspondante et la source canonique de l'article.
+
+Pour le partage direct, la chaîne désormais qualifiée est : source canonique → paquet Substack → publication Substack → paquet `publication.share.facebook/v1` → ouverture Facebook → compositeur → remplissage contrôlé → publication humaine → récupération du permalien → ledger de publication.
