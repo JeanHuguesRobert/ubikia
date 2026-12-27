@@ -35,10 +35,10 @@ export function substackDocumentHtml(doc){
 export function renderSubstackDraft(markdown,{repository,revision,path}={}){
  if(!/^[\w.-]+\/[\w.-]+$/.test(repository||'')||!/^([a-f0-9]{40})$/.test(revision||'')||
    typeof path!=='string'||path.startsWith('/')||path.split('/').some(s=>!s||s==='..'||s==='.')||!path.endsWith('.md'))throw Error('source_identity_invalid');
- const {title,subtitle,body}=parsePublicationMarkdown(markdown,{requireFrontmatter:true});
+ const {title,subtitle,body,tags}=parsePublicationMarkdown(markdown,{requireFrontmatter:true});
  const doc=markdownToProseMirrorDoc(body);
  const html=substackDocumentHtml(doc);
- return {schema:'ubikia.substack-draft/v1',source:{repository,revision,path,sha256:sha(markdown)},title,subtitle,html,html_sha256:sha(html),publication:'not_submitted'};
+ return {schema:'ubikia.substack-draft/v1',source:{repository,revision,path,sha256:sha(markdown)},title,subtitle,tags,html,html_sha256:sha(html),publication:'not_submitted'};
 }
 export function renderCommittedSubstackDraft({checkout,repository,revision,path}){
  const git=(...args)=>execFileSync('git',['-C',checkout,...args],{encoding:'utf8',maxBuffer:2**20});

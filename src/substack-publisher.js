@@ -20,14 +20,17 @@ export function parsePublicationMarkdown(content, {fallbackTitle, requireFrontma
   if (!meta || typeof meta !== "object" || Array.isArray(meta)) throw Error("frontmatter_invalid");
   const title = meta.title ?? fallbackTitle;
   const subtitle = meta.subtitle ?? meta.description ?? "";
+  const publication = meta.publication && typeof meta.publication === "object" && !Array.isArray(meta.publication) ? meta.publication : {};
+  const tags = publication.tags ?? meta.tags ?? [];
   if (typeof title !== "string" || !title.trim() || typeof subtitle !== "string") throw Error("title_invalid");
+  if (!Array.isArray(tags) || tags.length > 20 || tags.some(tag => typeof tag !== "string" || !tag.trim() || tag !== tag.trim() || tag.length > 120) || new Set(tags).size !== tags.length) throw Error("tags_invalid");
   let body = (match ? match[2] : String(content)).trim();
   // Remove only the document's redundant title, not a different first heading.
   if (body.split(/\r?\n/)[0] === "# " + title) {
     body = body.replace(/^# [^\r\n]+(?:\r?\n|$)/, "").trimStart();
   }
   if (!body.trim()) throw Error("body_empty");
-  return {title, subtitle, body};
+  return {title, subtitle, body, tags};
 }
 
 export function parseMarkdownPublication(filePath) {

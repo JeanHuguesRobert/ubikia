@@ -22,6 +22,23 @@ Voici le corps de l'article.`
   assert.equal(parsed.title, "Mon Titre Substack");
   assert.equal(parsed.subtitle, "Mon Sous-titre Substack");
   assert.equal(parsed.body, "Voici le corps de l'article.");
+  assert.deepEqual(parsed.tags, []);
+});
+
+test("parseMarkdownPublication extracts publication tags", () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "ubikia-test-tags-"));
+  const tmpFile = path.join(tmpDir, "test.md");
+  fs.writeFileSync(tmpFile, `---
+title: "Titre"
+publication:
+  tags:
+    - autonomie
+    - corse
+---
+
+Corps.`);
+  const parsed = parseMarkdownPublication(tmpFile);
+  assert.deepEqual(parsed.tags, ["autonomie", "corse"]);
 });
 
 test("markdownToSubstackHtml converts markdown formatting", () => {

@@ -10,6 +10,12 @@ test('browser renderer reuses AST, preserves hierarchy and escapes text',()=>{
  assert.equal(r.html,'<h2>H2</h2>\n<p><strong>Gras</strong> &amp; &lt;script&gt;</p>\n<blockquote><p>citation</p></blockquote>\n<ul><li><p><a href="https://example.org/a?x=1&amp;y=2">Lien</a></p></li><li><p><em>italique</em></p></li></ul>');
  assert.equal(r.publication,'not_submitted');assert.match(r.html_sha256,/^[a-f0-9]{64}$/);
 });
+test('renderer carries publication tags into the Substack draft package',()=>{
+ const markdown='---\ntitle: "Titre"\nsubtitle: "Sous-titre"\npublication:\n  tags:\n    - autonomie\n    - corse\n---\nCorps';
+ const r=renderSubstackDraft(markdown,source);
+ assert.deepEqual(r.tags,['autonomie','corse']);
+});
+
 test('preserves a nonredundant H1, refuses unsafe URLs and invalid source references',()=>{
  assert.match(make('# Different').html,/<h1>Different<\/h1>/);
  assert.throws(()=>make('[bad](javascript:alert)'),/substack_link_unsupported/);
