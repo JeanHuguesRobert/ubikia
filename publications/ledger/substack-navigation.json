@@ -10,9 +10,18 @@
       "published_at": "2026-06-06T04:24:18.216Z",
       "body_sha256": "a536fd76b869f57c9310bfbcb0e21d1327536ce960bd915bea4d381d5ad599e9",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
-      "coverage": "observed_in_latest_scan"
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan",
+      "source_candidates": [
+        {
+          "repository": "JeanHuguesRobert/barons-Mariani",
+          "path": "research/autonomia/theatre_pays_imaginaires_corse_beauvau_blogpost.md",
+          "commit": "0a61ce1ffa18a82f4f70c8a1c7f09dd7ffede230",
+          "status": "candidate_not_historical_source_verified",
+          "basis": "publication URL or title and editorial metadata; historical identity not asserted"
+        }
+      ]
     },
     {
       "id": "substack:200076733",
@@ -21,9 +30,18 @@
       "published_at": "2026-06-01T05:31:35.557Z",
       "body_sha256": "a897bf3aaee658574279ee2f01c6effd1cdfc0985665baf834456bfc9c7b839f",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
-      "coverage": "observed_in_latest_scan"
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan",
+      "source_candidates": [
+        {
+          "repository": "JeanHuguesRobert/barons-Mariani",
+          "path": "research/autonomia/impunite_par_obscurite_blogpost.md",
+          "commit": "0a61ce1ffa18a82f4f70c8a1c7f09dd7ffede230",
+          "status": "candidate_not_historical_source_verified",
+          "basis": "publication URL or title and editorial metadata; historical identity not asserted"
+        }
+      ]
     },
     {
       "id": "substack:200502226",
@@ -32,9 +50,18 @@
       "published_at": "2026-06-03T18:53:43.432Z",
       "body_sha256": "43ad6efd6c59b03d68d5037e5c6394a09491519fab75fad0b835b81d0762c905",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
-      "coverage": "observed_in_latest_scan"
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan",
+      "source_candidates": [
+        {
+          "repository": "JeanHuguesRobert/barons-Mariani",
+          "path": "research/exces_de_vitesse_administrative_blocpost.md",
+          "commit": "0a61ce1ffa18a82f4f70c8a1c7f09dd7ffede230",
+          "status": "candidate_not_historical_source_verified",
+          "basis": "publication URL or title and editorial metadata; historical identity not asserted"
+        }
+      ]
     },
     {
       "id": "substack:200519604",
@@ -43,8 +70,8 @@
       "published_at": "2026-06-03T20:55:13.145Z",
       "body_sha256": "4691015b711882d85a47cd9c1e1c85bba48018feb9a0908ba8f366319a71e1d0",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -54,8 +81,8 @@
       "published_at": "2026-06-16T05:54:37.825Z",
       "body_sha256": "78ca47c2888f7c8e5fa08acfba9c5313174a5295986058a74f6c8922c9ffad22",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -65,8 +92,8 @@
       "published_at": "2026-06-17T05:12:55.833Z",
       "body_sha256": "7b01506e150de36b9423a0b82b8bc7f9310f74db1a555e054896625aa361cff3",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -76,8 +103,8 @@
       "published_at": "2026-06-17T10:40:03.977Z",
       "body_sha256": "619e72f0c4acb63a6bfcb3a2c26dacd652c3a047b7aa52ff36c60b040cebe181",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -87,9 +114,18 @@
       "published_at": "2026-06-18T18:15:10.605Z",
       "body_sha256": "61b75be6d5295da86c77effa094f8d2d97b96ef363e00adc6892b2a379f75231",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
-      "coverage": "observed_in_latest_scan"
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan",
+      "source_candidates": [
+        {
+          "repository": "JeanHuguesRobert/barons-Mariani",
+          "path": "research/cas_edf_blogpost.md",
+          "commit": "0a61ce1ffa18a82f4f70c8a1c7f09dd7ffede230",
+          "status": "candidate_not_historical_source_verified",
+          "basis": "publication URL or title and editorial metadata; historical identity not asserted"
+        }
+      ]
     },
     {
       "id": "substack:202741221",
@@ -98,8 +134,8 @@
       "published_at": "2026-06-19T16:30:26.987Z",
       "body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -109,9 +145,18 @@
       "published_at": "2026-06-26T05:29:39.238Z",
       "body_sha256": "905bb7ec82e68c70bb8270c28031547abc56d419bca4968ac98c6d02dcd982e8",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
-      "coverage": "observed_in_latest_scan"
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan",
+      "source_candidates": [
+        {
+          "repository": "JeanHuguesRobert/barons-Mariani",
+          "path": "research/theorie_des_jeux_corpus_blogpost.md",
+          "commit": "0a61ce1ffa18a82f4f70c8a1c7f09dd7ffede230",
+          "status": "candidate_not_historical_source_verified",
+          "basis": "publication URL or title and editorial metadata; historical identity not asserted"
+        }
+      ]
     },
     {
       "id": "substack:206586431",
@@ -120,9 +165,18 @@
       "published_at": "2026-07-11T14:58:51.364Z",
       "body_sha256": "0fb90f608403de59d6137bbaa956242935938ad55cd9687b349123c3b8c67838",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
-      "coverage": "observed_in_latest_scan"
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan",
+      "source_candidates": [
+        {
+          "repository": "JeanHuguesRobert/barons-Mariani",
+          "path": "research/se_demultiplier_pour_explorer_le_possible_blogpost.md",
+          "commit": "0a61ce1ffa18a82f4f70c8a1c7f09dd7ffede230",
+          "status": "candidate_not_historical_source_verified",
+          "basis": "publication URL or title and editorial metadata; historical identity not asserted"
+        }
+      ]
     },
     {
       "id": "substack:207570774",
@@ -131,9 +185,18 @@
       "published_at": "2026-07-18T16:44:31.965Z",
       "body_sha256": "6ddd47fa0a00c975949d3ea6917e6470e1650ef8effe70b479bba4d72a7eb09b",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
-      "coverage": "observed_in_latest_scan"
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan",
+      "source_candidates": [
+        {
+          "repository": "JeanHuguesRobert/barons-Mariani",
+          "path": "research/le-pere-noel-revient.md",
+          "commit": "0a61ce1ffa18a82f4f70c8a1c7f09dd7ffede230",
+          "status": "candidate_not_historical_source_verified",
+          "basis": "publication URL or title and editorial metadata; historical identity not asserted"
+        }
+      ]
     },
     {
       "id": "substack:219294904",
@@ -142,9 +205,18 @@
       "published_at": "2026-10-07T16:36:34.546Z",
       "body_sha256": "0cf410383de1b1acff2c00d67d02703a3bff0de122e6458a089aaf5ca5c493c0",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
-      "coverage": "observed_in_latest_scan"
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan",
+      "source_candidates": [
+        {
+          "repository": "JeanHuguesRobert/barons-Mariani",
+          "path": "research/senatoriales-2026/prediction-ledger-reponse-du-reel-2026-10-07.md",
+          "commit": "0a61ce1ffa18a82f4f70c8a1c7f09dd7ffede230",
+          "status": "candidate_not_historical_source_verified",
+          "basis": "publication URL or title and editorial metadata; historical identity not asserted"
+        }
+      ]
     },
     {
       "id": "substack:222027576",
@@ -153,8 +225,8 @@
       "published_at": "2026-10-25T12:11:17.682Z",
       "body_sha256": "b15d5210735eeb48e75a94ee9d91c81f16a3d24a96ed2ecbfd6230019e3cf670",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -164,9 +236,18 @@
       "published_at": "2026-10-27T11:48:49.965Z",
       "body_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
-      "coverage": "observed_in_latest_scan"
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan",
+      "source_candidates": [
+        {
+          "repository": "JeanHuguesRobert/barons-Mariani",
+          "path": "publications/2026-10-27-corse-selon-macron-substack.md",
+          "commit": "0a61ce1ffa18a82f4f70c8a1c7f09dd7ffede230",
+          "status": "candidate_not_historical_source_verified",
+          "basis": "publication URL or title and editorial metadata; historical identity not asserted"
+        }
+      ]
     },
     {
       "id": "substack:223144948",
@@ -175,8 +256,8 @@
       "published_at": "2026-11-02T10:22:26.674Z",
       "body_sha256": "5173a6fb07706de400108119276edbbecbf09a91bf54d4ca90ff86f86ccfd779",
       "outgoing_urls": [],
-      "custody": "appearance_only",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -186,8 +267,8 @@
       "published_at": "2026-11-11T21:24:49.721Z",
       "body_sha256": "c32fa8a3e4ca43e89e03765a43ac67c3a5b1920891d92ae1ea24cb9223ba8ee9",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -197,8 +278,8 @@
       "published_at": "2026-11-21T09:33:57.922Z",
       "body_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
       "outgoing_urls": [],
-      "custody": "appearance_only",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -208,8 +289,8 @@
       "published_at": "2026-12-19T20:20:33.127Z",
       "body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
       "outgoing_urls": [],
-      "custody": "appearance_only",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -232,9 +313,18 @@
       "published_at": "2026-12-23T21:52:27.292Z",
       "body_sha256": "5e30c840b9bd9f00083202860d0a069fbb466d836512383a6f32e43e88fd87de",
       "outgoing_urls": [],
-      "custody": "not_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
-      "coverage": "observed_in_latest_scan"
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan",
+      "source_candidates": [
+        {
+          "repository": "JeanHuguesRobert/barons-Mariani",
+          "path": "projects/une-vie-parmi-les-possibles/manuscript/n1/05-convictions.md",
+          "commit": "0a61ce1ffa18a82f4f70c8a1c7f09dd7ffede230",
+          "status": "candidate_not_historical_source_verified",
+          "basis": "publication URL or title and editorial metadata; historical identity not asserted"
+        }
+      ]
     },
     {
       "id": "substack:230737206",
@@ -661,5 +751,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-28T03:38:04.288Z"
+  "updated_at": "2026-12-28T03:52:50.728Z"
 }

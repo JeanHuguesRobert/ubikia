@@ -22,6 +22,7 @@ export async function upsertPublicationLedgerEntry(entry, {
   ledgerPath = DEFAULT_LEDGER_PATH,
   reconcileObserved = false,
   reconcileRevision = null,
+  recoverPublicSnapshot = false,
 } = {}) {
   if (!entry || typeof entry !== "object") {
     throw new TypeError("ledger entry must be an object");
@@ -50,7 +51,16 @@ export async function upsertPublicationLedgerEntry(entry, {
     const entries = [...ledger.entries];
     const index = entries.findIndex(candidate => candidate.id === normalized.id);
     const prior = index >= 0 ? entries[index] : null;
-    if (reconcileRevision !== null) {
+    if (recoverPublicSnapshot) {
+      if (reconcileObserved || reconcileRevision !== null) throw Error("publication_recovery_mode_conflict");
+      if (entries.some(e => e.id!==normalized.id &&
+          (e.canonical_url===normalized.canonical_url ||
+           (normalized.platform_id && e.platform===normalized.platform && e.platform_id===normalized.platform_id))))
+        throw Error("publication_locator_conflict:"+normalized.id);
+      const next = recoverSubstackSnapshot(prior, normalized);
+      if (next === prior) return {ledgerPath:absoluteLedger, entry:prior, entry_count:entries.length, changed:false};
+      if (prior) entries[index]=next; else entries.push(next);
+    } else if (reconcileRevision !== null) {
       if (reconcileObserved) throw Error("publication_revision_mode_conflict");
       const next = appendObservedRevision(prior, normalized, reconcileRevision);
       if (next === prior) return {ledgerPath:absoluteLedger, entry:prior, entry_count:entries.length, changed:false};
@@ -83,7 +93,9 @@ export async function upsertPublicationLedgerEntry(entry, {
         return { ledgerPath: absoluteLedger, entry: prior, entry_count: entries.length, changed: false };
       }
     }
-    if (reconcileRevision !== null) {
+    if (recoverPublicSnapshot) {
+      // The public recovery mode has already admitted the exact snapshot.
+    } else if (reconcileRevision !== null) {
       // Existing appearance and initial snapshot stay immutable. Only the
       // validated revision history was extended under this same lock.
     } else if (prior) {
@@ -196,6 +208,41 @@ const sha256 = s => createHash("sha256").update(s).digest("hex");
 export function latestPublicationSnapshot(entry) {
   const last = entry?.revisions?.at(-1);
   return last ? {...entry, ...last, published_at:entry.published_at} : entry;
+}
+
+// Retrospective observation is not a recreated publication receipt.
+ // Preserve earlier metadata and provenance; never substitute a different body
+ // for a known snapshot, or infer the original version from a later capture.
+function recoverSubstackSnapshot(prior, next) {
+  const valid=next.platform==="substack" && /^substack:[1-9][0-9]*$/.test(next.id) &&
+    next.id==="substack:"+next.platform_id && next.url===next.canonical_url &&
+    /^https:\/\/[a-z0-9-]+\.substack\.com\/p\/[a-zA-Z0-9_-]+$/.test(next.url) &&
+    next.status==="published" && next.visibility==="public" &&
+    typeof next.title==="string" && next.title.trim() && typeof next.subtitle==="string" &&
+    typeof next.published_at==="string" && Number.isFinite(Date.parse(next.published_at)) &&
+    next.evidence?.type==="public_substack_api_retrospective" &&
+    next.evidence.remote_verification==="confirmed" && next.evidence.post_id===next.platform_id &&
+    typeof next.published_html==="string" && next.published_html.trim() &&
+    sha256(next.published_html)===next.evidence.body_html_sha256 && next.source===null;
+  if(!valid)throw Error("publication_recovery_invalid");
+  if(!prior)return next;
+  if(prior.id!==next.id||prior.platform!==next.platform||prior.platform_id!==next.platform_id||
+     prior.url!==next.url||prior.canonical_url!==next.canonical_url||prior.status!==next.status||
+     prior.visibility!==next.visibility||prior.title!==next.title||
+     (prior.subtitle!=null&&prior.subtitle!==next.subtitle)||
+     (prior.published_at!=null&&new Date(prior.published_at).toISOString()!==next.published_at))
+    throw Error("publication_recovery_identity_conflict:"+next.id);
+  const latest=latestPublicationSnapshot(prior);
+  if(typeof latest.published_html==="string"){
+    if(sha256(latest.published_html)!==next.evidence.body_html_sha256)
+      throw Error("publication_recovery_snapshot_conflict:"+next.id);
+    return prior;
+  }
+  if(prior.evidence?.body_html_sha256&&prior.evidence.body_html_sha256!==next.evidence.body_html_sha256)
+    throw Error("publication_recovery_snapshot_conflict:"+next.id);
+  return {...prior,subtitle:prior.subtitle??next.subtitle,published_at:prior.published_at??next.published_at,
+    published_html:next.published_html,
+    evidence:{...next.evidence,prior_receipt:prior.evidence??null,observed_at:next.recorded_at}};
 }
 
 function appendObservedRevision(prior, next, plan) {

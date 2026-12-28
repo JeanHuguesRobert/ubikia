@@ -75,6 +75,8 @@ def build_audit(snapshot, ledger, proposals=(), previous=None):
                         else "appearance_only" if entry else "not_registered"),
         }
         old_post = posts.get(pid)
+        if old_post and "source_candidates" in old_post:
+            current[pid]["source_candidates"] = old_post["source_candidates"]
         same_observation = old_post and all(old_post.get(k) == v for k,v in current[pid].items())
         current[pid]["observed_at"] = old_post["observed_at"] if same_observation else stamp
         current[pid]["coverage"] = "observed_in_latest_scan"
