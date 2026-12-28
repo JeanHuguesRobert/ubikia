@@ -325,3 +325,5 @@ Corte, le 21 décembre 2026, solstice d'hiver.
 Pour approfondir : [la Grille des Quatre Discours](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/grille_quatre_discours.md), [Notre Corpus](https://corpus.fractavolta.com/), [PrivAI](https://privai.acorsica.org/) et [la première apparition Facebook](https://www.facebook.com/jeanhuguesrobert/posts/pfbid0TXMMByfGE1JBG1c3bWDQ1Yu3eGrtCn4zpgXekwvw7bRd7nozHCMtCB4k1cnKEYzNl).
 
 La date et l'heure du solstice sont indiquées dans la [lettre d'information du LTE, Observatoire de Paris](https://lettre-info-lte.obspm.fr/html/newsletter.html).
+
+**Suite de cette réflexion (28 décembre 2026) :** [Le double paradoxe de la délégation à l'ère de l'intelligence artificielle](https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation) — du robot personnel empêché à la question de la souveraineté des mandants politiques.
