@@ -90,10 +90,12 @@
       "url": "https://jeanhugues.substack.com/p/probite-des-elus",
       "title": "Probité des élus",
       "published_at": "2026-06-17T05:12:55.833Z",
-      "body_sha256": "7b01506e150de36b9423a0b82b8bc7f9310f74db1a555e054896625aa361cff3",
-      "outgoing_urls": [],
+      "body_sha256": "46feed4e03ef32eba549a5be3be0a5d4ff37c368692f2b074f8fefad819f74c5",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/lopacite-inexcusable"
+      ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:02:57.178Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -132,10 +134,12 @@
       "url": "https://jeanhugues.substack.com/p/contre-acqua-in-bocca-une-autonomie",
       "title": "Contre acqua in bocca, une autonomie des traces",
       "published_at": "2026-06-19T16:30:26.987Z",
-      "body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
-      "outgoing_urls": [],
+      "body_sha256": "5404f20384142ccd0795296033a994185a70e4fcb8992d868bd45dae74b136f8",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/lopacite-inexcusable"
+      ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:02:57.178Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -287,10 +291,12 @@
       "url": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
       "title": "L'Opacité Inexcusable",
       "published_at": "2026-12-19T20:20:33.127Z",
-      "body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
-      "outgoing_urls": [],
+      "body_sha256": "508d8ba8e8a6c8123fae6604ecba1890ddd995ec07515aeedc3d5a7ae55709e9",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui"
+      ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:02:57.178Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -398,7 +404,7 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": true
     },
     {
       "id": "substack:200502226->substack:225903969",
@@ -457,10 +463,9 @@
         "target_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/202385659",
@@ -492,7 +497,17 @@
         "trace": "hct_98e7371d-3b09-43b9-a886-149e278a6796",
         "target_review_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "46feed4e03ef32eba549a5be3be0a5d4ff37c368692f2b074f8fefad819f74c5",
+          "remote_updated_at": "2026-12-28T05:01:37.182Z",
+          "observed_at": "2026-12-28T05:02:57.069Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "46feed4e03ef32eba549a5be3be0a5d4ff37c368692f2b074f8fefad819f74c5",
+        "target_url": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
+        "observed_at": "2026-12-28T05:02:57.178Z"
       }
     },
     {
@@ -537,10 +552,9 @@
         "target_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/202741221",
@@ -572,7 +586,17 @@
         "trace": "hct_98e7371d-3b09-43b9-a886-149e278a6796",
         "target_review_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "5404f20384142ccd0795296033a994185a70e4fcb8992d868bd45dae74b136f8",
+          "remote_updated_at": "2026-12-28T05:01:11.115Z",
+          "observed_at": "2026-12-28T05:02:57.085Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "5404f20384142ccd0795296033a994185a70e4fcb8992d868bd45dae74b136f8",
+        "target_url": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
+        "observed_at": "2026-12-28T05:02:57.178Z"
       }
     },
     {
@@ -588,7 +612,7 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": true
     },
     {
       "id": "substack:206586431->substack:230264359",
@@ -678,7 +702,7 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": true
     },
     {
       "id": "substack:230073045->substack:231107094",
@@ -692,10 +716,9 @@
         "target_body_sha256": "c1b42d1efcc2d160935d7d3b7d49ad9d4d638e05925df78e0822fa6890970b0d",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": true,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/230073045",
@@ -727,7 +750,17 @@
         "trace": "hct_98e7371d-3b09-43b9-a886-149e278a6796",
         "target_review_sha256": "848d2714765b598e86d9d6317ef61d8e083d100a7c7061a7c1a8f9f759481881",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "508d8ba8e8a6c8123fae6604ecba1890ddd995ec07515aeedc3d5a7ae55709e9",
+          "remote_updated_at": "2026-12-28T04:54:36.150Z",
+          "observed_at": "2026-12-28T05:02:57.100Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "508d8ba8e8a6c8123fae6604ecba1890ddd995ec07515aeedc3d5a7ae55709e9",
+        "target_url": "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui",
+        "observed_at": "2026-12-28T05:02:57.178Z"
       }
     },
     {
@@ -860,7 +893,7 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": true
     },
     {
       "id": "substack:231162851->substack:230264359",
@@ -896,5 +929,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-28T04:48:46.305Z"
+  "updated_at": "2026-12-28T05:02:57.178Z"
 }
