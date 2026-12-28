@@ -68,10 +68,12 @@
       "url": "https://jeanhugues.substack.com/p/ia-dignite-humaine-et-pouvoir-reel",
       "title": "IA, dignité humaine et pouvoir réel",
       "published_at": "2026-06-03T20:55:13.145Z",
-      "body_sha256": "4691015b711882d85a47cd9c1e1c85bba48018feb9a0908ba8f366319a71e1d0",
-      "outgoing_urls": [],
+      "body_sha256": "7fd970a6366c30f2dd20a2c7483c2355d741565c6ef5b5de7664a145bdb5a274",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation"
+      ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:15:49.274Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -167,8 +169,10 @@
       "url": "https://jeanhugues.substack.com/p/on-nest-jamais-si-bien-servi-que",
       "title": "On n’est jamais si bien servi que par soi-même ; demain, cela fera beaucoup de monde",
       "published_at": "2026-07-11T14:58:51.364Z",
-      "body_sha256": "0fb90f608403de59d6137bbaa956242935938ad55cd9687b349123c3b8c67838",
-      "outgoing_urls": [],
+      "body_sha256": "da4befbfc068816834b205d7fe28373af7cb3b056340828aa8de8be8cd9bbeb4",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/lere-des-robots"
+      ],
       "custody": "snapshot_registered",
       "source_candidates": [
         {
@@ -179,7 +183,7 @@
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
       ],
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:15:49.274Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -187,8 +191,10 @@
       "url": "https://jeanhugues.substack.com/p/le-pere-noel-revient-et-cette-fois",
       "title": "Le Père Noël revient — et cette fois, il aide les adultes",
       "published_at": "2026-07-18T16:44:31.965Z",
-      "body_sha256": "6ddd47fa0a00c975949d3ea6917e6470e1650ef8effe70b479bba4d72a7eb09b",
-      "outgoing_urls": [],
+      "body_sha256": "5177bac27b444a311f8ac593430b924caf3cb196695b658ab9482ba182f95b6e",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/lere-des-robots"
+      ],
       "custody": "snapshot_registered",
       "source_candidates": [
         {
@@ -199,7 +205,7 @@
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
       ],
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:15:49.274Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -304,12 +310,13 @@
       "url": "https://jeanhugues.substack.com/p/lere-des-robots",
       "title": "L’Ère des Robots",
       "published_at": "2026-12-21T08:49:44.789Z",
-      "body_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
+      "body_sha256": "1ee7dda43823ef8ad1c6c06142476fa053a06bdaeaec1ed1a0d288025fa6aad0",
       "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/ia-dignite-humaine-et-pouvoir-reel",
         "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation"
       ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "observed_at": "2026-12-28T05:15:49.274Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -433,10 +440,9 @@
         "target_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/200519604",
@@ -468,7 +474,17 @@
         "trace": "hct_fed97c7f-7b82-4b13-8654-51f4d496ad69",
         "target_review_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "7fd970a6366c30f2dd20a2c7483c2355d741565c6ef5b5de7664a145bdb5a274",
+          "remote_updated_at": "2026-12-28T05:13:03.770Z",
+          "observed_at": "2026-12-28T05:15:49.109Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "7fd970a6366c30f2dd20a2c7483c2355d741565c6ef5b5de7664a145bdb5a274",
+        "target_url": "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
+        "observed_at": "2026-12-28T05:15:49.274Z"
       }
     },
     {
@@ -661,10 +677,9 @@
         "target_body_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/206586431",
@@ -696,7 +711,17 @@
         "trace": "hct_fed97c7f-7b82-4b13-8654-51f4d496ad69",
         "target_review_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "da4befbfc068816834b205d7fe28373af7cb3b056340828aa8de8be8cd9bbeb4",
+          "remote_updated_at": "2026-12-28T05:12:52.457Z",
+          "observed_at": "2026-12-28T05:15:49.126Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "da4befbfc068816834b205d7fe28373af7cb3b056340828aa8de8be8cd9bbeb4",
+        "target_url": "https://jeanhugues.substack.com/p/lere-des-robots",
+        "observed_at": "2026-12-28T05:15:49.274Z"
       }
     },
     {
@@ -711,10 +736,9 @@
         "target_body_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/207570774",
@@ -746,7 +770,17 @@
         "trace": "hct_fed97c7f-7b82-4b13-8654-51f4d496ad69",
         "target_review_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "5177bac27b444a311f8ac593430b924caf3cb196695b658ab9482ba182f95b6e",
+          "remote_updated_at": "2026-12-28T05:12:45.045Z",
+          "observed_at": "2026-12-28T05:15:49.141Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "5177bac27b444a311f8ac593430b924caf3cb196695b658ab9482ba182f95b6e",
+        "target_url": "https://jeanhugues.substack.com/p/lere-des-robots",
+        "observed_at": "2026-12-28T05:15:49.274Z"
       }
     },
     {
@@ -880,10 +914,9 @@
         "target_body_sha256": "4691015b711882d85a47cd9c1e1c85bba48018feb9a0908ba8f366319a71e1d0",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/230264359",
@@ -913,7 +946,17 @@
         "trace": "hct_fed97c7f-7b82-4b13-8654-51f4d496ad69",
         "target_review_sha256": "4691015b711882d85a47cd9c1e1c85bba48018feb9a0908ba8f366319a71e1d0",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "1ee7dda43823ef8ad1c6c06142476fa053a06bdaeaec1ed1a0d288025fa6aad0",
+          "remote_updated_at": "2026-12-28T05:14:09.187Z",
+          "observed_at": "2026-12-28T05:15:49.157Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "1ee7dda43823ef8ad1c6c06142476fa053a06bdaeaec1ed1a0d288025fa6aad0",
+        "target_url": "https://jeanhugues.substack.com/p/ia-dignite-humaine-et-pouvoir-reel",
+        "observed_at": "2026-12-28T05:15:49.274Z"
       }
     },
     {
@@ -922,9 +965,9 @@
       "to": "substack:231162851",
       "status": "observed_public",
       "last_present": {
-        "source_body_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
+        "source_body_sha256": "1ee7dda43823ef8ad1c6c06142476fa053a06bdaeaec1ed1a0d288025fa6aad0",
         "target_url": "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
-        "observed_at": "2026-12-28T03:38:04.288Z"
+        "observed_at": "2026-12-28T05:15:49.274Z"
       }
     },
     {
@@ -1067,5 +1110,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-28T05:02:57.178Z"
+  "updated_at": "2026-12-28T05:15:49.274Z"
 }
