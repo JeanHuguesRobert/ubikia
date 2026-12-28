@@ -434,7 +434,42 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/200519604",
+          "public_url": "https://jeanhugues.substack.com/p/ia-dignite-humaine-et-pouvoir-reel",
+          "title": "IA, dignité humaine et pouvoir réel",
+          "subtitle": "ce que l’encyclique du pape ne dit pas",
+          "published_at": "2026-06-03T20:55:13.145Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-liberte-instrumentale-complements.md",
+            "commit": "05e61ebb00767e0def47a952fb9828f04ca2f37a",
+            "source_sha256": "4c69111b96cf05faac996178436a7987d43bdeeb42bdceb5504e01ce65450cfe"
+          },
+          "addition": {
+            "kind": "section",
+            "href": "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
+            "label": "Le double paradoxe de la délégation à l'ère de l'intelligence artificielle",
+            "prefix": "",
+            "suffix": "— prolonger cette réflexion sur les moyens réels de la souveraineté humaine par la question du contrôle des mandataires et de la liberté d'agir par leur intermédiaire.",
+            "heading": "Pour aller plus loin — 28 décembre 2026"
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "4691015b711882d85a47cd9c1e1c85bba48018feb9a0908ba8f366319a71e1d0",
+          "expected_body_html_sha256": "7fd970a6366c30f2dd20a2c7483c2355d741565c6ef5b5de7664a145bdb5a274"
+        },
+        "editor_snapshot_sha256": "5ae6e52f64794485f2154de83b573e8226accf626886163c5a4045f687c56084",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_fed97c7f-7b82-4b13-8654-51f4d496ad69",
+        "target_review_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:202239246->substack:222323343",
@@ -627,7 +662,42 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/206586431",
+          "public_url": "https://jeanhugues.substack.com/p/on-nest-jamais-si-bien-servi-que",
+          "title": "On n’est jamais si bien servi que par soi-même ; demain, cela fera beaucoup de monde",
+          "subtitle": "Comment je me démultipie dans l’espace des idées pour explorer rationnellement le Possible",
+          "published_at": "2026-07-11T14:58:51.364Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-liberte-instrumentale-complements.md",
+            "commit": "05e61ebb00767e0def47a952fb9828f04ca2f37a",
+            "source_sha256": "4c69111b96cf05faac996178436a7987d43bdeeb42bdceb5504e01ce65450cfe"
+          },
+          "addition": {
+            "kind": "section",
+            "href": "https://jeanhugues.substack.com/p/lere-des-robots",
+            "label": "L’Ère des Robots",
+            "prefix": "",
+            "suffix": "— de la démultiplication des capacités d'un même mandant aux robots personnels, à leur autonomie et aux conditions de leur maîtrise.",
+            "heading": "Pour aller plus loin — 28 décembre 2026"
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "0fb90f608403de59d6137bbaa956242935938ad55cd9687b349123c3b8c67838",
+          "expected_body_html_sha256": "da4befbfc068816834b205d7fe28373af7cb3b056340828aa8de8be8cd9bbeb4"
+        },
+        "editor_snapshot_sha256": "56adc354bc163257db46e2db6efd080608a7a2ac10d2a5ee1d42da5865b42189",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_fed97c7f-7b82-4b13-8654-51f4d496ad69",
+        "target_review_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:207570774->substack:230264359",
@@ -642,7 +712,42 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/207570774",
+          "public_url": "https://jeanhugues.substack.com/p/le-pere-noel-revient-et-cette-fois",
+          "title": "Le Père Noël revient — et cette fois, il aide les adultes",
+          "subtitle": "Babbu Natale et ses lutins : quand l’IA devient compagnon de capacité",
+          "published_at": "2026-07-18T16:44:31.965Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-liberte-instrumentale-complements.md",
+            "commit": "05e61ebb00767e0def47a952fb9828f04ca2f37a",
+            "source_sha256": "4c69111b96cf05faac996178436a7987d43bdeeb42bdceb5504e01ce65450cfe"
+          },
+          "addition": {
+            "kind": "section",
+            "href": "https://jeanhugues.substack.com/p/lere-des-robots",
+            "label": "L’Ère des Robots",
+            "prefix": "",
+            "suffix": "— retrouver, au-delà de la métaphore des lutins, les conditions concrètes d'une capacité d'agir augmentée par des agents personnels.",
+            "heading": "Pour aller plus loin — 28 décembre 2026"
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "6ddd47fa0a00c975949d3ea6917e6470e1650ef8effe70b479bba4d72a7eb09b",
+          "expected_body_html_sha256": "5177bac27b444a311f8ac593430b924caf3cb196695b658ab9482ba182f95b6e"
+        },
+        "editor_snapshot_sha256": "0600fa73ae6a4fc43119f1dc1ddc9ff09c5dd54c7cacd05c03e9a5ec74643aa9",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_fed97c7f-7b82-4b13-8654-51f4d496ad69",
+        "target_review_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:222027576->substack:230671783",
@@ -776,7 +881,40 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/230264359",
+          "public_url": "https://jeanhugues.substack.com/p/lere-des-robots",
+          "title": "L’Ère des Robots",
+          "subtitle": "Du solstice d’hiver à l’Autonomie de Capacité : à qui obéiront nos robots personnels ?",
+          "published_at": "2026-12-21T08:49:44.789Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-21-ere-des-robots.substack.md",
+            "commit": "05e61ebb00767e0def47a952fb9828f04ca2f37a",
+            "source_sha256": "c04a80480a8129e7824896d1788175feca14e1a42f49ab756c37a7128682ce6d"
+          },
+          "addition": {
+            "kind": "paragraph",
+            "href": "https://jeanhugues.substack.com/p/ia-dignite-humaine-et-pouvoir-reel",
+            "label": "IA, dignité humaine et pouvoir réel",
+            "prefix": "Retour aux fondements (28 décembre 2026) :",
+            "suffix": "— une réflexion du 3 juin sur les moyens concrets de la souveraineté humaine face aux systèmes qui prétendent la servir."
+          },
+          "expected_previous_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
+          "expected_body_html_sha256": "1ee7dda43823ef8ad1c6c06142476fa053a06bdaeaec1ed1a0d288025fa6aad0"
+        },
+        "editor_snapshot_sha256": "1b9fddfdd0ec82bc9c877b2c55c5502e7611103f13051951ed6076ce0c1c836a",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_fed97c7f-7b82-4b13-8654-51f4d496ad69",
+        "target_review_sha256": "4691015b711882d85a47cd9c1e1c85bba48018feb9a0908ba8f366319a71e1d0",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:230264359->substack:231162851",
