@@ -466,7 +466,49 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": true
+      "review_required": true,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/200076733",
+          "public_url": "https://jeanhugues.substack.com/p/lautonomie-ne-doit-pas-devenir-un",
+          "title": "L’autonomie ne doit pas devenir un transfert d’opacité",
+          "subtitle": "À propos de l’impunité par obscurité, de la Corse, des agences publiques et de l’Autonomie de Capacité",
+          "published_at": "2026-06-01T05:31:35.557Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-parcours-complements.md",
+            "commit": "56d3ea1813b23c245682edae56d7027c7d37e79b",
+            "source_sha256": "c633aee5a25381a755627fa23aee02faa27ff01a9e93582803851a0c2999b326"
+          },
+          "addition": {
+            "kind": "section",
+            "href": "https://jeanhugues.substack.com/p/contre-acqua-in-bocca-une-autonomie",
+            "label": "Contre acqua in bocca, une autonomie des traces",
+            "prefix": "",
+            "suffix": "— le développement du 19 juin sur la traçabilité comme condition d'une autonomie qui ne déplace pas simplement l'opacité.",
+            "heading": "Pour aller plus loin — 28 décembre 2026"
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "a897bf3aaee658574279ee2f01c6effd1cdfc0985665baf834456bfc9c7b839f",
+          "expected_body_html_sha256": "643053be5984ced1028295611acd41e18f6a1a6644b2e02e193f566605ce1faa"
+        },
+        "editor_snapshot_sha256": "e839a30183ba2d6e42b347318a1b3f19cf19fc0334a62024fca935c2e6de9b9d",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
+        "target_review_sha256": "5404f20384142ccd0795296033a994185a70e4fcb8992d868bd45dae74b136f8",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false,
+        "requalification": {
+          "previous_source_body_sha256": "a897bf3aaee658574279ee2f01c6effd1cdfc0985665baf834456bfc9c7b839f",
+          "current_source_body_sha256": "a897bf3aaee658574279ee2f01c6effd1cdfc0985665baf834456bfc9c7b839f",
+          "previous_target_body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
+          "current_target_body_sha256": "5404f20384142ccd0795296033a994185a70e4fcb8992d868bd45dae74b136f8",
+          "reason": "Les révisions intermédiaires sont additives et les textes relus conservent le développement pertinent ; la relation reste justifiée."
+        }
+      }
     },
     {
       "id": "substack:200502226->substack:225903969",
@@ -717,7 +759,42 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/202413710",
+          "public_url": "https://jeanhugues.substack.com/p/energie-corse-de-la-dependance-compensee",
+          "title": "Énergie corse : de la dépendance compensée à l’autonomie inférentielle",
+          "subtitle": "Le soleil corse ne doit pas seulement produire des kilowattheures. Il doit produire de la capacité, des revenus, de la souveraineté.\n\nLes Carnets du Baron Mariani — Tribune",
+          "published_at": "2026-06-17T10:40:03.977Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-parcours-complements.md",
+            "commit": "56d3ea1813b23c245682edae56d7027c7d37e79b",
+            "source_sha256": "c633aee5a25381a755627fa23aee02faa27ff01a9e93582803851a0c2999b326"
+          },
+          "addition": {
+            "kind": "section",
+            "href": "https://jeanhugues.substack.com/p/note-de-campagne-numero-3-le-cas",
+            "label": "Note de Campagne numéro 3 : le cas EDF expliqué",
+            "prefix": "",
+            "suffix": "— une application de cette réflexion au stockage de l'électricité solaire et à la maîtrise locale de sa valeur.",
+            "heading": "Pour aller plus loin — 28 décembre 2026"
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "619e72f0c4acb63a6bfcb3a2c26dacd652c3a047b7aa52ff36c60b040cebe181",
+          "expected_body_html_sha256": "65ac28cc30878a4fb95a1fcccdea2dabb5398d7de166fb45ad0fa0ee8415d927"
+        },
+        "editor_snapshot_sha256": "2dfe96bc5f10241a3ff7b8b0bc661d7822ba344c7a782b37cad0ddb5669cecb9",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
+        "target_review_sha256": "61b75be6d5295da86c77effa094f8d2d97b96ef363e00adc6892b2a379f75231",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:202618638->substack:202413710",
@@ -732,7 +809,42 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/202618638",
+          "public_url": "https://jeanhugues.substack.com/p/note-de-campagne-numero-3-le-cas",
+          "title": "Note de Campagne numéro 3 : le cas EDF expliqué",
+          "subtitle": "Pourquoi EDF appelle “fatale” une manne du ciel",
+          "published_at": "2026-06-18T18:15:10.605Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-parcours-complements.md",
+            "commit": "56d3ea1813b23c245682edae56d7027c7d37e79b",
+            "source_sha256": "c633aee5a25381a755627fa23aee02faa27ff01a9e93582803851a0c2999b326"
+          },
+          "addition": {
+            "kind": "section",
+            "href": "https://jeanhugues.substack.com/p/energie-corse-de-la-dependance-compensee",
+            "label": "Énergie corse : de la dépendance compensée à l’autonomie inférentielle",
+            "prefix": "",
+            "suffix": "— replacer le problème du stockage dans une réflexion plus générale sur la capacité productive, le calcul et la souveraineté énergétique.",
+            "heading": "Pour aller plus loin — 28 décembre 2026"
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "61b75be6d5295da86c77effa094f8d2d97b96ef363e00adc6892b2a379f75231",
+          "expected_body_html_sha256": "7c8e190fab7e9aaee6d62af34f2cfbe87aeed03352f8565466ea556b6b546d2c"
+        },
+        "editor_snapshot_sha256": "0e1cd735fb05eec3df1d418a4a6e4db3948fee9e65406d73f674e85de37681b6",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
+        "target_review_sha256": "619e72f0c4acb63a6bfcb3a2c26dacd652c3a047b7aa52ff36c60b040cebe181",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:202741221->substack:230073045",
@@ -806,7 +918,48 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": true
+      "review_required": true,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/203655332",
+          "public_url": "https://jeanhugues.substack.com/p/les-regles-du-jeu-sont-cassees",
+          "title": "Les règles du jeu sont cassées",
+          "subtitle": "Autonomie, logement, énergie : pourquoi la Corse doit apprendre à lire les jeux de pouvoir",
+          "published_at": "2026-06-26T05:29:39.238Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-parcours-complements.md",
+            "commit": "56d3ea1813b23c245682edae56d7027c7d37e79b",
+            "source_sha256": "c633aee5a25381a755627fa23aee02faa27ff01a9e93582803851a0c2999b326"
+          },
+          "addition": {
+            "kind": "list_tail",
+            "href": "https://jeanhugues.substack.com/p/contre-acqua-in-bocca-une-autonomie",
+            "label": "Contre acqua in bocca, une autonomie des traces",
+            "prefix": "",
+            "suffix": "— une application de la lecture des jeux de pouvoir à la traçabilité des décisions et au contrôle des mandats."
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "905bb7ec82e68c70bb8270c28031547abc56d419bca4968ac98c6d02dcd982e8",
+          "expected_body_html_sha256": "235f2aabf4a00a2c3b9cffcdbe1f70d1ad93bb387f60661ae41a1a4c9cd9344b"
+        },
+        "editor_snapshot_sha256": "b80de7141584553455efd00dfe52fa5ec5b828904a0f8b166b4a2ef08d643d3d",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
+        "target_review_sha256": "5404f20384142ccd0795296033a994185a70e4fcb8992d868bd45dae74b136f8",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false,
+        "requalification": {
+          "previous_source_body_sha256": "905bb7ec82e68c70bb8270c28031547abc56d419bca4968ac98c6d02dcd982e8",
+          "current_source_body_sha256": "905bb7ec82e68c70bb8270c28031547abc56d419bca4968ac98c6d02dcd982e8",
+          "previous_target_body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
+          "current_target_body_sha256": "5404f20384142ccd0795296033a994185a70e4fcb8992d868bd45dae74b136f8",
+          "reason": "Les révisions intermédiaires sont additives et les textes relus conservent le développement pertinent ; la relation reste justifiée."
+        }
+      }
     },
     {
       "id": "substack:206586431->substack:230264359",
@@ -939,7 +1092,41 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/222027576",
+          "public_url": "https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit",
+          "title": "Contre l'Académie — L'indépendance d'esprit d'abord",
+          "subtitle": "Manifeste possibiliste",
+          "published_at": "2026-10-25T12:11:17.682Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-parcours-complements.md",
+            "commit": "56d3ea1813b23c245682edae56d7027c7d37e79b",
+            "source_sha256": "c633aee5a25381a755627fa23aee02faa27ff01a9e93582803851a0c2999b326"
+          },
+          "addition": {
+            "kind": "paragraph",
+            "href": "https://jeanhugues.substack.com/p/ce-que-je-crois",
+            "label": "Ce que je crois",
+            "prefix": "Prolongement personnel (28 décembre 2026) :",
+            "suffix": "— les convictions personnelles qui éclairent cette invitation à explorer le Possible, à accueillir la contradiction et à transmettre."
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "b15d5210735eeb48e75a94ee9d91c81f16a3d24a96ed2ecbfd6230019e3cf670",
+          "expected_body_html_sha256": "27bef99648dfb9bdf5b007243c4eaf62cd8257692b01dcb3356d6ad696c93481"
+        },
+        "editor_snapshot_sha256": "fe774e3ba53d853f7b3b92a81c14450ce00fe56b476fffa0d6a6e13e9e5ab8ff",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
+        "target_review_sha256": "5e30c840b9bd9f00083202860d0a069fbb466d836512383a6f32e43e88fd87de",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:222323343->substack:225903969",
@@ -1260,7 +1447,41 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/230671783",
+          "public_url": "https://jeanhugues.substack.com/p/ce-que-je-crois",
+          "title": "Ce que je crois",
+          "subtitle": "Du Possible, de la Liberté, de la Joie et de la Transmission",
+          "published_at": "2026-12-23T21:52:27.292Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-parcours-complements.md",
+            "commit": "56d3ea1813b23c245682edae56d7027c7d37e79b",
+            "source_sha256": "c633aee5a25381a755627fa23aee02faa27ff01a9e93582803851a0c2999b326"
+          },
+          "addition": {
+            "kind": "paragraph",
+            "href": "https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit",
+            "label": "Contre l'Académie — L'indépendance d'esprit d'abord",
+            "prefix": "Pour aller plus loin (28 décembre 2026) :",
+            "suffix": "— le manifeste possibiliste expose la discipline de recherche et de confrontation au Réel qui accompagne ces convictions."
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "5e30c840b9bd9f00083202860d0a069fbb466d836512383a6f32e43e88fd87de",
+          "expected_body_html_sha256": "cab8c1cb62b4d6f0f21b2deabb452ed91c42266c72f8aaf5f35e9a0704444c84"
+        },
+        "editor_snapshot_sha256": "8e40984d8ac29803d910feb99bbcc9affd66a234ccf51f189c9e0b66435c4038",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
+        "target_review_sha256": "b15d5210735eeb48e75a94ee9d91c81f16a3d24a96ed2ecbfd6230019e3cf670",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:230737206->substack:231162851",
@@ -1351,7 +1572,47 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": true
+      "review_required": true,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/231162851",
+          "public_url": "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
+          "title": "Le double paradoxe de la délégation à l'ère de l'intelligence artificielle",
+          "subtitle": "Déléguer ne devrait jamais signifier abdiquer",
+          "published_at": "2026-12-27T20:10:06.778Z",
+          "source": {
+            "repository": "JeanHuguesRobert/barons-Mariani",
+            "path": "research/double_paradoxe_delegation_blogpost.md",
+            "commit": "870bfbc092d22016f7ff3f1a7c187bcb50ee6999",
+            "source_sha256": "8b52dbac5122adc9901a0981422b7d365c94218635b325f0d24d064bc425a3d0"
+          },
+          "addition": {
+            "kind": "paragraph",
+            "href": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
+            "label": "L'Opacité Inexcusable",
+            "prefix": "Pour approfondir le contrôle des mandats (28 décembre 2026) :",
+            "suffix": "— les fondements de la responsabilité effective des mandataires publics et une démonstration de la faisabilité technique de la traçabilité."
+          },
+          "expected_previous_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+          "expected_body_html_sha256": "1840069258d1ad746a0286e297cfc4f286c2df3d663e02ad52b629a24f479476"
+        },
+        "editor_snapshot_sha256": "127cc8df19d93bf92f7f62c445c73cca23897d8f333621b3c0301b61e74a06ef",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
+        "target_review_sha256": "8def5a24be7a5f0c312628242503e6ae36fc28f1590f9e87f69c8e0aca4151d1",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false,
+        "requalification": {
+          "previous_source_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+          "current_source_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+          "previous_target_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
+          "current_target_body_sha256": "8def5a24be7a5f0c312628242503e6ae36fc28f1590f9e87f69c8e0aca4151d1",
+          "reason": "Les révisions intermédiaires sont additives et les textes relus conservent le développement pertinent ; la relation reste justifiée."
+        }
+      }
     },
     {
       "id": "substack:231162851->substack:230264359",
