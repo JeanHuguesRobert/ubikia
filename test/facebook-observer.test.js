@@ -32,3 +32,17 @@ test('reconciliation preserves author hashtags, refuses conflict, replay byte-id
  await assert.rejects(()=>reconcileFacebookObservation(classifyFacebookObservation(p,url,{...o,text:o.text+' #Autre'}),{ledgerPath}),/observation_conflict/);
  }finally{await rm(dir,{recursive:true,force:true})}
 });
+
+test('direct share expands only the independently observed anchor at a known permalink; never confuses the preview',async()=>{
+ const full=plan.preview_url,label='https://demo.substack.com/.../essay...';
+ const p={...plan,known_permalink:url,prepared_text:'Un exemple.\n\n'+full+'\n\n#Exemple'};
+ const direct={...o,text:'Un exemple.\n'+label+'\n#Exemple',body_links:[{label,url:full}],preview_domain:'unrelated.example',preview_title:'Other',preview_url:null};
+ const v=classifyFacebookObservation(p,url,direct);
+ assert.equal(v.status,'verified');assert.equal(v.entry.evidence.type,'authenticated_browser_bound_public_post_direct_link');
+ assert.equal(v.entry.evidence.preview_verified,false);assert.equal(v.entry.evidence.substack_url,full);assert.equal(v.entry.published_text,direct.text);
+ for(const a of [{...direct,body_links:[]},{...direct,body_links:[{label,url:full+'-other'}]},{...direct,text:direct.text+' '+label},{...direct,body_links:[...direct.body_links,...direct.body_links]}])assert.equal(classifyFacebookObservation(p,url,a).status,'waiting');
+ assert.equal(classifyFacebookObservation({...p,known_permalink:undefined},url,direct,{boundTransition:true}).status,'waiting');
+ assert.equal(classifyFacebookObservation(p,url,{...direct,preview_url:full+'-other'}).reason,'facebook_destination_conflict');
+ const dir=await mkdtemp(join(tmpdir(),'fb-direct-')),ledgerPath=join(dir,'ledger.json');
+ try{assert.equal((await reconcileFacebookObservation(v,{ledgerPath})).changed,true);assert.equal((await reconcileFacebookObservation(v,{ledgerPath})).changed,false)}finally{await rm(dir,{recursive:true,force:true})}
+});
