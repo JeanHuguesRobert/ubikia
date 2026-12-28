@@ -8,8 +8,10 @@
       "url": "https://jeanhugues.substack.com/p/le-theatre-des-pays-imaginaires-de",
       "title": "Le théâtre des pays imaginaires de Corse",
       "published_at": "2026-06-06T04:24:18.216Z",
-      "body_sha256": "a536fd76b869f57c9310bfbcb0e21d1327536ce960bd915bea4d381d5ad599e9",
-      "outgoing_urls": [],
+      "body_sha256": "6b5a4d83c6026b89ed7b18e62d5720b73dea2c347b663d45ed2e3eafa0be2dc5",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie"
+      ],
       "custody": "snapshot_registered",
       "source_candidates": [
         {
@@ -20,7 +22,7 @@
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
       ],
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:35:39.544Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -48,8 +50,10 @@
       "url": "https://jeanhugues.substack.com/p/simplifier-ou-rendre-capable",
       "title": "Simplifier ou rendre capable ?",
       "published_at": "2026-06-03T18:53:43.432Z",
-      "body_sha256": "43ad6efd6c59b03d68d5037e5c6394a09491519fab75fad0b835b81d0762c905",
-      "outgoing_urls": [],
+      "body_sha256": "36251b4eaced443ba48bd4edf6b3e057647adaa18cefeb3f7d44eef85502326b",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a"
+      ],
       "custody": "snapshot_registered",
       "source_candidates": [
         {
@@ -60,7 +64,7 @@
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
       ],
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:35:39.544Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -81,10 +85,12 @@
       "url": "https://jeanhugues.substack.com/p/referendum-dautonomie-corse-deux",
       "title": "Référendum d’autonomie corse : deux questions, deux destins",
       "published_at": "2026-06-16T05:54:37.825Z",
-      "body_sha256": "78ca47c2888f7c8e5fa08acfba9c5313174a5295986058a74f6c8922c9ffad22",
-      "outgoing_urls": [],
+      "body_sha256": "3c832732390c4e09c6207055b5541e8989954fcfd2a2a83b593362833e9a8e3f",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie"
+      ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:35:39.544Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -244,8 +250,10 @@
       "url": "https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie",
       "title": "La Corse selon E. Macron : autopsie d'une manœuvre avortée",
       "published_at": "2026-10-27T11:48:49.965Z",
-      "body_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
-      "outgoing_urls": [],
+      "body_sha256": "d323a7e1e55e0f8db44ff90b5d729d3045e9195d85ddabece670cf29df9b027b",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a"
+      ],
       "custody": "snapshot_registered",
       "source_candidates": [
         {
@@ -256,7 +264,7 @@
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
       ],
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:35:39.544Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -264,10 +272,12 @@
       "url": "https://jeanhugues.substack.com/p/une-candidature-corse-capable-pour",
       "title": "Une candidature corse Capable pour 2027",
       "published_at": "2026-11-02T10:22:26.674Z",
-      "body_sha256": "5173a6fb07706de400108119276edbbecbf09a91bf54d4ca90ff86f86ccfd779",
-      "outgoing_urls": [],
+      "body_sha256": "e28babbbcb089f74830815bff4dac7429bd17563a9e21e9973054cb70e7c33cd",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a"
+      ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:35:39.544Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -297,12 +307,13 @@
       "url": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
       "title": "L'Opacité Inexcusable",
       "published_at": "2026-12-19T20:20:33.127Z",
-      "body_sha256": "508d8ba8e8a6c8123fae6604ecba1890ddd995ec07515aeedc3d5a7ae55709e9",
+      "body_sha256": "8def5a24be7a5f0c312628242503e6ae36fc28f1590f9e87f69c8e0aca4151d1",
       "outgoing_urls": [
-        "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui"
+        "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui",
+        "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a"
       ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T05:02:57.178Z",
+      "observed_at": "2026-12-28T05:35:39.544Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -395,10 +406,9 @@
         "target_body_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/199549021",
@@ -430,7 +440,17 @@
         "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
         "target_review_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "6b5a4d83c6026b89ed7b18e62d5720b73dea2c347b663d45ed2e3eafa0be2dc5",
+          "remote_updated_at": "2026-12-28T05:34:32.956Z",
+          "observed_at": "2026-12-28T05:35:39.279Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "6b5a4d83c6026b89ed7b18e62d5720b73dea2c347b663d45ed2e3eafa0be2dc5",
+        "target_url": "https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie",
+        "observed_at": "2026-12-28T05:35:39.544Z"
       }
     },
     {
@@ -460,10 +480,9 @@
         "target_body_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/200502226",
@@ -495,7 +514,17 @@
         "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
         "target_review_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "36251b4eaced443ba48bd4edf6b3e057647adaa18cefeb3f7d44eef85502326b",
+          "remote_updated_at": "2026-12-28T05:34:03.261Z",
+          "observed_at": "2026-12-28T05:35:39.299Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "36251b4eaced443ba48bd4edf6b3e057647adaa18cefeb3f7d44eef85502326b",
+        "target_url": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+        "observed_at": "2026-12-28T05:35:39.544Z"
       }
     },
     {
@@ -569,10 +598,9 @@
         "target_body_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/202239246",
@@ -604,7 +632,17 @@
         "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
         "target_review_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "3c832732390c4e09c6207055b5541e8989954fcfd2a2a83b593362833e9a8e3f",
+          "remote_updated_at": "2026-12-28T05:33:39.551Z",
+          "observed_at": "2026-12-28T05:35:39.314Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "3c832732390c4e09c6207055b5541e8989954fcfd2a2a83b593362833e9a8e3f",
+        "target_url": "https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie",
+        "observed_at": "2026-12-28T05:35:39.544Z"
       }
     },
     {
@@ -915,10 +953,9 @@
         "target_body_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/222323343",
@@ -949,7 +986,17 @@
         "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
         "target_review_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "d323a7e1e55e0f8db44ff90b5d729d3045e9195d85ddabece670cf29df9b027b",
+          "remote_updated_at": "2026-12-28T05:33:26.527Z",
+          "observed_at": "2026-12-28T05:35:39.337Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "d323a7e1e55e0f8db44ff90b5d729d3045e9195d85ddabece670cf29df9b027b",
+        "target_url": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+        "observed_at": "2026-12-28T05:35:39.544Z"
       }
     },
     {
@@ -964,10 +1011,9 @@
         "target_body_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/223144948",
@@ -998,7 +1044,17 @@
         "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
         "target_review_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "e28babbbcb089f74830815bff4dac7429bd17563a9e21e9973054cb70e7c33cd",
+          "remote_updated_at": "2026-12-28T05:33:12.011Z",
+          "observed_at": "2026-12-28T05:35:39.359Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "e28babbbcb089f74830815bff4dac7429bd17563a9e21e9973054cb70e7c33cd",
+        "target_url": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+        "observed_at": "2026-12-28T05:35:39.544Z"
       }
     },
     {
@@ -1013,10 +1069,9 @@
         "target_body_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": true,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/230073045",
@@ -1052,7 +1107,17 @@
           "previous_source_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
           "current_source_body_sha256": "508d8ba8e8a6c8123fae6604ecba1890ddd995ec07515aeedc3d5a7ae55709e9",
           "reason": "La précédente révision ajoutait le lien vers les comportements passifs agressifs ; le passage sur la Marche du Soleil reste présent et le complément conserve sa pertinence."
+        },
+        "public_observation": {
+          "body_html_sha256": "8def5a24be7a5f0c312628242503e6ae36fc28f1590f9e87f69c8e0aca4151d1",
+          "remote_updated_at": "2026-12-28T05:33:00.358Z",
+          "observed_at": "2026-12-28T05:35:39.373Z"
         }
+      },
+      "last_present": {
+        "source_body_sha256": "8def5a24be7a5f0c312628242503e6ae36fc28f1590f9e87f69c8e0aca4151d1",
+        "target_url": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+        "observed_at": "2026-12-28T05:35:39.544Z"
       }
     },
     {
@@ -1109,9 +1174,9 @@
         }
       },
       "last_present": {
-        "source_body_sha256": "508d8ba8e8a6c8123fae6604ecba1890ddd995ec07515aeedc3d5a7ae55709e9",
+        "source_body_sha256": "8def5a24be7a5f0c312628242503e6ae36fc28f1590f9e87f69c8e0aca4151d1",
         "target_url": "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui",
-        "observed_at": "2026-12-28T05:02:57.178Z"
+        "observed_at": "2026-12-28T05:35:39.544Z"
       }
     },
     {
@@ -1322,5 +1387,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-28T05:15:49.274Z"
+  "updated_at": "2026-12-28T05:35:39.544Z"
 }
