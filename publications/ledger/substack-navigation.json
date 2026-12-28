@@ -30,8 +30,10 @@
       "url": "https://jeanhugues.substack.com/p/lautonomie-ne-doit-pas-devenir-un",
       "title": "L’autonomie ne doit pas devenir un transfert d’opacité",
       "published_at": "2026-06-01T05:31:35.557Z",
-      "body_sha256": "a897bf3aaee658574279ee2f01c6effd1cdfc0985665baf834456bfc9c7b839f",
-      "outgoing_urls": [],
+      "body_sha256": "643053be5984ced1028295611acd41e18f6a1a6644b2e02e193f566605ce1faa",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/contre-acqua-in-bocca-une-autonomie"
+      ],
       "custody": "snapshot_registered",
       "source_candidates": [
         {
@@ -42,7 +44,7 @@
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
       ],
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:41:41.771Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -111,10 +113,12 @@
       "url": "https://jeanhugues.substack.com/p/energie-corse-de-la-dependance-compensee",
       "title": "Énergie corse : de la dépendance compensée à l’autonomie inférentielle",
       "published_at": "2026-06-17T10:40:03.977Z",
-      "body_sha256": "619e72f0c4acb63a6bfcb3a2c26dacd652c3a047b7aa52ff36c60b040cebe181",
-      "outgoing_urls": [],
+      "body_sha256": "65ac28cc30878a4fb95a1fcccdea2dabb5398d7de166fb45ad0fa0ee8415d927",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/note-de-campagne-numero-3-le-cas"
+      ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:41:41.771Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -122,8 +126,10 @@
       "url": "https://jeanhugues.substack.com/p/note-de-campagne-numero-3-le-cas",
       "title": "Note de Campagne numéro 3 : le cas EDF expliqué",
       "published_at": "2026-06-18T18:15:10.605Z",
-      "body_sha256": "61b75be6d5295da86c77effa094f8d2d97b96ef363e00adc6892b2a379f75231",
-      "outgoing_urls": [],
+      "body_sha256": "7c8e190fab7e9aaee6d62af34f2cfbe87aeed03352f8565466ea556b6b546d2c",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/energie-corse-de-la-dependance-compensee"
+      ],
       "custody": "snapshot_registered",
       "source_candidates": [
         {
@@ -134,7 +140,7 @@
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
       ],
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:41:41.771Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -155,8 +161,10 @@
       "url": "https://jeanhugues.substack.com/p/les-regles-du-jeu-sont-cassees",
       "title": "Les règles du jeu sont cassées",
       "published_at": "2026-06-26T05:29:39.238Z",
-      "body_sha256": "905bb7ec82e68c70bb8270c28031547abc56d419bca4968ac98c6d02dcd982e8",
-      "outgoing_urls": [],
+      "body_sha256": "235f2aabf4a00a2c3b9cffcdbe1f70d1ad93bb387f60661ae41a1a4c9cd9344b",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/contre-acqua-in-bocca-une-autonomie"
+      ],
       "custody": "snapshot_registered",
       "source_candidates": [
         {
@@ -167,7 +175,7 @@
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
       ],
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:41:41.771Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -239,10 +247,12 @@
       "url": "https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit",
       "title": "Contre l'Académie — L'indépendance d'esprit d'abord",
       "published_at": "2026-10-25T12:11:17.682Z",
-      "body_sha256": "b15d5210735eeb48e75a94ee9d91c81f16a3d24a96ed2ecbfd6230019e3cf670",
-      "outgoing_urls": [],
+      "body_sha256": "27bef99648dfb9bdf5b007243c4eaf62cd8257692b01dcb3356d6ad696c93481",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/ce-que-je-crois"
+      ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:41:41.771Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -335,8 +345,10 @@
       "url": "https://jeanhugues.substack.com/p/ce-que-je-crois",
       "title": "Ce que je crois",
       "published_at": "2026-12-23T21:52:27.292Z",
-      "body_sha256": "5e30c840b9bd9f00083202860d0a069fbb466d836512383a6f32e43e88fd87de",
-      "outgoing_urls": [],
+      "body_sha256": "cab8c1cb62b4d6f0f21b2deabb452ed91c42266c72f8aaf5f35e9a0704444c84",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit"
+      ],
       "custody": "snapshot_registered",
       "source_candidates": [
         {
@@ -347,7 +359,7 @@
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
       ],
-      "observed_at": "2026-12-28T03:52:50.728Z",
+      "observed_at": "2026-12-28T05:41:41.771Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -382,14 +394,15 @@
       "url": "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
       "title": "Le double paradoxe de la délégation à l'ère de l'intelligence artificielle",
       "published_at": "2026-12-27T20:10:06.778Z",
-      "body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+      "body_sha256": "1840069258d1ad746a0286e297cfc4f286c2df3d663e02ad52b629a24f479476",
       "outgoing_urls": [
         "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui",
         "https://jeanhugues.substack.com/p/le-paradoxe-du-copier-coller",
-        "https://jeanhugues.substack.com/p/lere-des-robots"
+        "https://jeanhugues.substack.com/p/lere-des-robots",
+        "https://jeanhugues.substack.com/p/lopacite-inexcusable"
       ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "observed_at": "2026-12-28T05:41:41.771Z",
       "coverage": "observed_in_latest_scan"
     }
   ],
@@ -465,10 +478,9 @@
         "target_body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": true,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/200076733",
@@ -507,7 +519,17 @@
           "previous_target_body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
           "current_target_body_sha256": "5404f20384142ccd0795296033a994185a70e4fcb8992d868bd45dae74b136f8",
           "reason": "Les révisions intermédiaires sont additives et les textes relus conservent le développement pertinent ; la relation reste justifiée."
+        },
+        "public_observation": {
+          "body_html_sha256": "643053be5984ced1028295611acd41e18f6a1a6644b2e02e193f566605ce1faa",
+          "remote_updated_at": "2026-12-28T05:39:38.385Z",
+          "observed_at": "2026-12-28T05:41:41.438Z"
         }
+      },
+      "last_present": {
+        "source_body_sha256": "643053be5984ced1028295611acd41e18f6a1a6644b2e02e193f566605ce1faa",
+        "target_url": "https://jeanhugues.substack.com/p/contre-acqua-in-bocca-une-autonomie",
+        "observed_at": "2026-12-28T05:41:41.771Z"
       }
     },
     {
@@ -758,10 +780,9 @@
         "target_body_sha256": "61b75be6d5295da86c77effa094f8d2d97b96ef363e00adc6892b2a379f75231",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/202413710",
@@ -793,7 +814,17 @@
         "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
         "target_review_sha256": "61b75be6d5295da86c77effa094f8d2d97b96ef363e00adc6892b2a379f75231",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "65ac28cc30878a4fb95a1fcccdea2dabb5398d7de166fb45ad0fa0ee8415d927",
+          "remote_updated_at": "2026-12-28T05:39:23.160Z",
+          "observed_at": "2026-12-28T05:41:41.459Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "65ac28cc30878a4fb95a1fcccdea2dabb5398d7de166fb45ad0fa0ee8415d927",
+        "target_url": "https://jeanhugues.substack.com/p/note-de-campagne-numero-3-le-cas",
+        "observed_at": "2026-12-28T05:41:41.771Z"
       }
     },
     {
@@ -808,10 +839,9 @@
         "target_body_sha256": "619e72f0c4acb63a6bfcb3a2c26dacd652c3a047b7aa52ff36c60b040cebe181",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/202618638",
@@ -843,7 +873,17 @@
         "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
         "target_review_sha256": "619e72f0c4acb63a6bfcb3a2c26dacd652c3a047b7aa52ff36c60b040cebe181",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "7c8e190fab7e9aaee6d62af34f2cfbe87aeed03352f8565466ea556b6b546d2c",
+          "remote_updated_at": "2026-12-28T05:39:06.554Z",
+          "observed_at": "2026-12-28T05:41:41.479Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "7c8e190fab7e9aaee6d62af34f2cfbe87aeed03352f8565466ea556b6b546d2c",
+        "target_url": "https://jeanhugues.substack.com/p/energie-corse-de-la-dependance-compensee",
+        "observed_at": "2026-12-28T05:41:41.771Z"
       }
     },
     {
@@ -917,10 +957,9 @@
         "target_body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": true,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/203655332",
@@ -958,7 +997,17 @@
           "previous_target_body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
           "current_target_body_sha256": "5404f20384142ccd0795296033a994185a70e4fcb8992d868bd45dae74b136f8",
           "reason": "Les révisions intermédiaires sont additives et les textes relus conservent le développement pertinent ; la relation reste justifiée."
+        },
+        "public_observation": {
+          "body_html_sha256": "235f2aabf4a00a2c3b9cffcdbe1f70d1ad93bb387f60661ae41a1a4c9cd9344b",
+          "remote_updated_at": "2026-12-28T05:38:51.120Z",
+          "observed_at": "2026-12-28T05:41:41.495Z"
         }
+      },
+      "last_present": {
+        "source_body_sha256": "235f2aabf4a00a2c3b9cffcdbe1f70d1ad93bb387f60661ae41a1a4c9cd9344b",
+        "target_url": "https://jeanhugues.substack.com/p/contre-acqua-in-bocca-une-autonomie",
+        "observed_at": "2026-12-28T05:41:41.771Z"
       }
     },
     {
@@ -1091,10 +1140,9 @@
         "target_body_sha256": "5e30c840b9bd9f00083202860d0a069fbb466d836512383a6f32e43e88fd87de",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/222027576",
@@ -1125,7 +1173,17 @@
         "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
         "target_review_sha256": "5e30c840b9bd9f00083202860d0a069fbb466d836512383a6f32e43e88fd87de",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "27bef99648dfb9bdf5b007243c4eaf62cd8257692b01dcb3356d6ad696c93481",
+          "remote_updated_at": "2026-12-28T05:38:41.804Z",
+          "observed_at": "2026-12-28T05:41:41.514Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "27bef99648dfb9bdf5b007243c4eaf62cd8257692b01dcb3356d6ad696c93481",
+        "target_url": "https://jeanhugues.substack.com/p/ce-que-je-crois",
+        "observed_at": "2026-12-28T05:41:41.771Z"
       }
     },
     {
@@ -1446,10 +1504,9 @@
         "target_body_sha256": "b15d5210735eeb48e75a94ee9d91c81f16a3d24a96ed2ecbfd6230019e3cf670",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/230671783",
@@ -1480,7 +1537,17 @@
         "trace": "hct_0dcd1f1a-44fc-46d0-a4be-080f8ebaf948",
         "target_review_sha256": "b15d5210735eeb48e75a94ee9d91c81f16a3d24a96ed2ecbfd6230019e3cf670",
         "target_review": "destination publique relue ; pertinence du complément confirmée",
-        "replay_changed": false
+        "replay_changed": false,
+        "public_observation": {
+          "body_html_sha256": "cab8c1cb62b4d6f0f21b2deabb452ed91c42266c72f8aaf5f35e9a0704444c84",
+          "remote_updated_at": "2026-12-28T05:38:33.745Z",
+          "observed_at": "2026-12-28T05:41:41.533Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "cab8c1cb62b4d6f0f21b2deabb452ed91c42266c72f8aaf5f35e9a0704444c84",
+        "target_url": "https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit",
+        "observed_at": "2026-12-28T05:41:41.771Z"
       }
     },
     {
@@ -1571,10 +1638,9 @@
         "target_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": true,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/231162851",
@@ -1611,7 +1677,17 @@
           "previous_target_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
           "current_target_body_sha256": "8def5a24be7a5f0c312628242503e6ae36fc28f1590f9e87f69c8e0aca4151d1",
           "reason": "Les révisions intermédiaires sont additives et les textes relus conservent le développement pertinent ; la relation reste justifiée."
+        },
+        "public_observation": {
+          "body_html_sha256": "1840069258d1ad746a0286e297cfc4f286c2df3d663e02ad52b629a24f479476",
+          "remote_updated_at": "2026-12-28T05:38:16.742Z",
+          "observed_at": "2026-12-28T05:41:41.547Z"
         }
+      },
+      "last_present": {
+        "source_body_sha256": "1840069258d1ad746a0286e297cfc4f286c2df3d663e02ad52b629a24f479476",
+        "target_url": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
+        "observed_at": "2026-12-28T05:41:41.771Z"
       }
     },
     {
@@ -1620,9 +1696,9 @@
       "to": "substack:230264359",
       "status": "observed_public",
       "last_present": {
-        "source_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+        "source_body_sha256": "1840069258d1ad746a0286e297cfc4f286c2df3d663e02ad52b629a24f479476",
         "target_url": "https://jeanhugues.substack.com/p/lere-des-robots",
-        "observed_at": "2026-12-28T03:38:04.288Z"
+        "observed_at": "2026-12-28T05:41:41.771Z"
       }
     },
     {
@@ -1631,9 +1707,9 @@
       "to": "substack:230737206",
       "status": "observed_public",
       "last_present": {
-        "source_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+        "source_body_sha256": "1840069258d1ad746a0286e297cfc4f286c2df3d663e02ad52b629a24f479476",
         "target_url": "https://jeanhugues.substack.com/p/le-paradoxe-du-copier-coller",
-        "observed_at": "2026-12-28T03:38:04.288Z"
+        "observed_at": "2026-12-28T05:41:41.771Z"
       }
     },
     {
@@ -1642,11 +1718,11 @@
       "to": "substack:231107094",
       "status": "observed_public",
       "last_present": {
-        "source_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+        "source_body_sha256": "1840069258d1ad746a0286e297cfc4f286c2df3d663e02ad52b629a24f479476",
         "target_url": "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui",
-        "observed_at": "2026-12-28T03:38:04.288Z"
+        "observed_at": "2026-12-28T05:41:41.771Z"
       }
     }
   ],
-  "updated_at": "2026-12-28T05:35:39.544Z"
+  "updated_at": "2026-12-28T05:41:41.771Z"
 }
