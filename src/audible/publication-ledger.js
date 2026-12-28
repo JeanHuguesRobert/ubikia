@@ -21,6 +21,7 @@ const DEFAULT_LEDGER_PATH = fileURLToPath(
 export async function upsertPublicationLedgerEntry(entry, {
   ledgerPath = DEFAULT_LEDGER_PATH,
   reconcileObserved = false,
+  reconcileRevision = null,
 } = {}) {
   if (!entry || typeof entry !== "object") {
     throw new TypeError("ledger entry must be an object");
@@ -49,7 +50,12 @@ export async function upsertPublicationLedgerEntry(entry, {
     const entries = [...ledger.entries];
     const index = entries.findIndex(candidate => candidate.id === normalized.id);
     const prior = index >= 0 ? entries[index] : null;
-    if (reconcileObserved) {
+    if (reconcileRevision !== null) {
+      if (reconcileObserved) throw Error("publication_revision_mode_conflict");
+      const next = appendObservedRevision(prior, normalized, reconcileRevision);
+      if (next === prior) return {ledgerPath:absoluteLedger, entry:prior, entry_count:entries.length, changed:false};
+      entries[index] = next;
+    } else if (reconcileObserved) {
       const snapshots = [["published_html","body_html_sha256"],["published_text","published_text_sha256"]]
         .filter(([field])=>Object.hasOwn(normalized,field));
       if (normalized.status !== "published" || normalized.visibility !== "public" ||
@@ -77,7 +83,10 @@ export async function upsertPublicationLedgerEntry(entry, {
         return { ledgerPath: absoluteLedger, entry: prior, entry_count: entries.length, changed: false };
       }
     }
-    if (prior) {
+    if (reconcileRevision !== null) {
+      // Existing appearance and initial snapshot stay immutable. Only the
+      // validated revision history was extended under this same lock.
+    } else if (prior) {
       // Unspecified optional fields must not disappear on generic upsert.
       const merged = {...prior, ...Object.fromEntries(Object.entries(normalized).filter(([k,v]) =>
         Object.hasOwn(entry,k) || v !== null && !Object.hasOwn(prior,k)))};
@@ -178,6 +187,49 @@ function normalizeEntry(entry) {
     notes: entry.notes ?? null,
     ...Object.fromEntries(["subtitle","published_at_display","published_text","published_html","appearance_trace"].filter(k=>Object.hasOwn(entry,k)).map(k=>[k,entry[k]])),
   };
+}
+
+const sha256 = s => createHash("sha256").update(s).digest("hex");
+
+// Old consumers retain the initial appearance. Consumers needing the
+// current observed revision use this projection, not a second appearance.
+export function latestPublicationSnapshot(entry) {
+  const last = entry?.revisions?.at(-1);
+  return last ? {...entry, ...last, published_at:entry.published_at} : entry;
+}
+
+function appendObservedRevision(prior, next, plan) {
+  const previous = plan?.expected_previous_sha256, expected = plan?.expected_body_html_sha256;
+  const digest = /^[a-f0-9]{64}$/;
+  if (!prior || !digest.test(previous||"") || !digest.test(expected||"") || previous===expected ||
+      prior.platform!=="substack" || next.platform!=="substack" ||
+      prior.id!==next.id || prior.platform_id!==next.platform_id ||
+      prior.url!==next.url || prior.canonical_url!==next.canonical_url ||
+      prior.status!=="published" || prior.visibility!=="public" ||
+      next.status!=="published" || next.visibility!=="public" ||
+      prior.published_at!==next.published_at || prior.title!==next.title ||
+      (prior.subtitle??"")!==(next.subtitle??"") ||
+      prior.source?.repository!==next.source?.repository || prior.source?.path!==next.source?.path ||
+      !/^[a-f0-9]{40}$/.test(next.source?.commit||"") || !digest.test(next.source?.source_sha256||"") ||
+      next.evidence?.type!=="public_substack_api_and_bound_draft_id" ||
+      next.evidence?.remote_verification!=="confirmed" ||
+      typeof next.published_html!=="string" || sha256(next.published_html)!==expected ||
+      next.evidence.body_html_sha256!==expected)
+    throw Error("publication_revision_invalid");
+  const history=prior.revisions??[];
+  if(!Array.isArray(history))throw Error("publication_revision_history_invalid");
+  const latest=latestPublicationSnapshot(prior);
+  if(typeof latest.published_html!=="string"||sha256(latest.published_html)!==latest.evidence?.body_html_sha256)
+    throw Error("publication_revision_baseline_invalid");
+  const last=history.at(-1);
+  if(last?.previous_body_html_sha256===previous && latest.evidence.body_html_sha256===expected &&
+     isDeepStrictEqual(last.source,next.source))return prior;
+  if(latest.evidence.body_html_sha256!==previous)throw Error("publication_revision_conflict:"+prior.id);
+  return {...prior,revisions:[...history,{
+    previous_body_html_sha256:previous,published_html:next.published_html,source:next.source,
+    recorded_at:next.recorded_at,recorded_by:next.recorded_by,evidence:next.evidence,
+    remote_updated_at:next.evidence.remote_updated_at??null
+  }]};
 }
 
 function emptyLedger() {

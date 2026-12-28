@@ -1,0 +1,665 @@
+{
+  "schema": "ubikia.substack-navigation-audit/v1",
+  "archive_url": "https://jeanhugues.substack.com/archive",
+  "coverage": "loaded_archive_links_only_not_certified_exhaustive",
+  "posts": [
+    {
+      "id": "substack:199549021",
+      "url": "https://jeanhugues.substack.com/p/le-theatre-des-pays-imaginaires-de",
+      "title": "Le théâtre des pays imaginaires de Corse",
+      "published_at": "2026-06-06T04:24:18.216Z",
+      "body_sha256": "a536fd76b869f57c9310bfbcb0e21d1327536ce960bd915bea4d381d5ad599e9",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:200076733",
+      "url": "https://jeanhugues.substack.com/p/lautonomie-ne-doit-pas-devenir-un",
+      "title": "L’autonomie ne doit pas devenir un transfert d’opacité",
+      "published_at": "2026-06-01T05:31:35.557Z",
+      "body_sha256": "a897bf3aaee658574279ee2f01c6effd1cdfc0985665baf834456bfc9c7b839f",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:200502226",
+      "url": "https://jeanhugues.substack.com/p/simplifier-ou-rendre-capable",
+      "title": "Simplifier ou rendre capable ?",
+      "published_at": "2026-06-03T18:53:43.432Z",
+      "body_sha256": "43ad6efd6c59b03d68d5037e5c6394a09491519fab75fad0b835b81d0762c905",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:200519604",
+      "url": "https://jeanhugues.substack.com/p/ia-dignite-humaine-et-pouvoir-reel",
+      "title": "IA, dignité humaine et pouvoir réel",
+      "published_at": "2026-06-03T20:55:13.145Z",
+      "body_sha256": "4691015b711882d85a47cd9c1e1c85bba48018feb9a0908ba8f366319a71e1d0",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:202239246",
+      "url": "https://jeanhugues.substack.com/p/referendum-dautonomie-corse-deux",
+      "title": "Référendum d’autonomie corse : deux questions, deux destins",
+      "published_at": "2026-06-16T05:54:37.825Z",
+      "body_sha256": "78ca47c2888f7c8e5fa08acfba9c5313174a5295986058a74f6c8922c9ffad22",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:202385659",
+      "url": "https://jeanhugues.substack.com/p/probite-des-elus",
+      "title": "Probité des élus",
+      "published_at": "2026-06-17T05:12:55.833Z",
+      "body_sha256": "7b01506e150de36b9423a0b82b8bc7f9310f74db1a555e054896625aa361cff3",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:202413710",
+      "url": "https://jeanhugues.substack.com/p/energie-corse-de-la-dependance-compensee",
+      "title": "Énergie corse : de la dépendance compensée à l’autonomie inférentielle",
+      "published_at": "2026-06-17T10:40:03.977Z",
+      "body_sha256": "619e72f0c4acb63a6bfcb3a2c26dacd652c3a047b7aa52ff36c60b040cebe181",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:202618638",
+      "url": "https://jeanhugues.substack.com/p/note-de-campagne-numero-3-le-cas",
+      "title": "Note de Campagne numéro 3 : le cas EDF expliqué",
+      "published_at": "2026-06-18T18:15:10.605Z",
+      "body_sha256": "61b75be6d5295da86c77effa094f8d2d97b96ef363e00adc6892b2a379f75231",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:202741221",
+      "url": "https://jeanhugues.substack.com/p/contre-acqua-in-bocca-une-autonomie",
+      "title": "Contre acqua in bocca, une autonomie des traces",
+      "published_at": "2026-06-19T16:30:26.987Z",
+      "body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:203655332",
+      "url": "https://jeanhugues.substack.com/p/les-regles-du-jeu-sont-cassees",
+      "title": "Les règles du jeu sont cassées",
+      "published_at": "2026-06-26T05:29:39.238Z",
+      "body_sha256": "905bb7ec82e68c70bb8270c28031547abc56d419bca4968ac98c6d02dcd982e8",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:206586431",
+      "url": "https://jeanhugues.substack.com/p/on-nest-jamais-si-bien-servi-que",
+      "title": "On n’est jamais si bien servi que par soi-même ; demain, cela fera beaucoup de monde",
+      "published_at": "2026-07-11T14:58:51.364Z",
+      "body_sha256": "0fb90f608403de59d6137bbaa956242935938ad55cd9687b349123c3b8c67838",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:207570774",
+      "url": "https://jeanhugues.substack.com/p/le-pere-noel-revient-et-cette-fois",
+      "title": "Le Père Noël revient — et cette fois, il aide les adultes",
+      "published_at": "2026-07-18T16:44:31.965Z",
+      "body_sha256": "6ddd47fa0a00c975949d3ea6917e6470e1650ef8effe70b479bba4d72a7eb09b",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:219294904",
+      "url": "https://jeanhugues.substack.com/p/avant-que-le-reel-reponde-mes-probabilites",
+      "title": "Avant que le Réel réponde : mes probabilités sur la requête au Conseil constitutionnel",
+      "published_at": "2026-10-07T16:36:34.546Z",
+      "body_sha256": "0cf410383de1b1acff2c00d67d02703a3bff0de122e6458a089aaf5ca5c493c0",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:222027576",
+      "url": "https://jeanhugues.substack.com/p/contre-lacademie-lindependance-desprit",
+      "title": "Contre l'Académie — L'indépendance d'esprit d'abord",
+      "published_at": "2026-10-25T12:11:17.682Z",
+      "body_sha256": "b15d5210735eeb48e75a94ee9d91c81f16a3d24a96ed2ecbfd6230019e3cf670",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:222323343",
+      "url": "https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie",
+      "title": "La Corse selon E. Macron : autopsie d'une manœuvre avortée",
+      "published_at": "2026-10-27T11:48:49.965Z",
+      "body_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:223144948",
+      "url": "https://jeanhugues.substack.com/p/une-candidature-corse-capable-pour",
+      "title": "Une candidature corse Capable pour 2027",
+      "published_at": "2026-11-02T10:22:26.674Z",
+      "body_sha256": "5173a6fb07706de400108119276edbbecbf09a91bf54d4ca90ff86f86ccfd779",
+      "outgoing_urls": [],
+      "custody": "appearance_only",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:224515758",
+      "url": "https://jeanhugues.substack.com/p/je-venge-ma-fille",
+      "title": "Je venge ma fille.",
+      "published_at": "2026-11-11T21:24:49.721Z",
+      "body_sha256": "c32fa8a3e4ca43e89e03765a43ac67c3a5b1920891d92ae1ea24cb9223ba8ee9",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:225903969",
+      "url": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+      "title": "La Marche du Soleil : de la Corse à toute la République",
+      "published_at": "2026-11-21T09:33:57.922Z",
+      "body_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
+      "outgoing_urls": [],
+      "custody": "appearance_only",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:230073045",
+      "url": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
+      "title": "L'Opacité Inexcusable",
+      "published_at": "2026-12-19T20:20:33.127Z",
+      "body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
+      "outgoing_urls": [],
+      "custody": "appearance_only",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:230264359",
+      "url": "https://jeanhugues.substack.com/p/lere-des-robots",
+      "title": "L’Ère des Robots",
+      "published_at": "2026-12-21T08:49:44.789Z",
+      "body_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation"
+      ],
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:230671783",
+      "url": "https://jeanhugues.substack.com/p/ce-que-je-crois",
+      "title": "Ce que je crois",
+      "published_at": "2026-12-23T21:52:27.292Z",
+      "body_sha256": "5e30c840b9bd9f00083202860d0a069fbb466d836512383a6f32e43e88fd87de",
+      "outgoing_urls": [],
+      "custody": "not_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:230737206",
+      "url": "https://jeanhugues.substack.com/p/le-paradoxe-du-copier-coller",
+      "title": "Le paradoxe du copier-coller",
+      "published_at": "2026-12-24T10:02:24.100Z",
+      "body_sha256": "cb57d0f2379256d7827fd6a5ebe2711488b1e8e0b149f520b11fd1dcd131ac73",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation"
+      ],
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:231107094",
+      "url": "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui",
+      "title": "Comportements passif agressif qui entravent la traçabilité des actes",
+      "published_at": "2026-12-27T15:04:47.793Z",
+      "body_sha256": "c1b42d1efcc2d160935d7d3b7d49ad9d4d638e05925df78e0822fa6890970b0d",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation"
+      ],
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    },
+    {
+      "id": "substack:231162851",
+      "url": "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
+      "title": "Le double paradoxe de la délégation à l'ère de l'intelligence artificielle",
+      "published_at": "2026-12-27T20:10:06.778Z",
+      "body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+      "outgoing_urls": [
+        "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui",
+        "https://jeanhugues.substack.com/p/le-paradoxe-du-copier-coller",
+        "https://jeanhugues.substack.com/p/lere-des-robots"
+      ],
+      "custody": "snapshot_registered",
+      "observed_at": "2026-12-28T03:38:04.288Z",
+      "coverage": "observed_in_latest_scan"
+    }
+  ],
+  "relations": [
+    {
+      "id": "substack:199549021->substack:222323343",
+      "from": "substack:199549021",
+      "to": "substack:222323343",
+      "proposal": {
+        "reason": "Prolonger les fables politiques de juin par la lecture du résultat du processus de Beauvau en octobre.",
+        "priority": "later",
+        "theme": "Capacité et institutions",
+        "source_body_sha256": "a536fd76b869f57c9310bfbcb0e21d1327536ce960bd915bea4d381d5ad599e9",
+        "target_body_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:200076733->substack:202741221",
+      "from": "substack:200076733",
+      "to": "substack:202741221",
+      "proposal": {
+        "reason": "Approfondir le transfert d'opacité par la notion d'autonomie des traces.",
+        "priority": "later",
+        "theme": "Traçabilité",
+        "source_body_sha256": "a897bf3aaee658574279ee2f01c6effd1cdfc0985665baf834456bfc9c7b839f",
+        "target_body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:200502226->substack:225903969",
+      "from": "substack:200502226",
+      "to": "substack:225903969",
+      "proposal": {
+        "reason": "Relier le cas de simplification territoriale à la proposition de Pacte d'effectivité et à son expérimentation.",
+        "priority": "later",
+        "theme": "Capacité et institutions",
+        "source_body_sha256": "43ad6efd6c59b03d68d5037e5c6394a09491519fab75fad0b835b81d0762c905",
+        "target_body_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:200519604->substack:231162851",
+      "from": "substack:200519604",
+      "to": "substack:231162851",
+      "proposal": {
+        "reason": "Prolonger la critique d'une dignité seulement déclarative par le double problème de l'empêchement des agents et du contrôle des mandataires.",
+        "priority": "first",
+        "theme": "IA et liberté",
+        "source_body_sha256": "4691015b711882d85a47cd9c1e1c85bba48018feb9a0908ba8f366319a71e1d0",
+        "target_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:202239246->substack:222323343",
+      "from": "substack:202239246",
+      "to": "substack:222323343",
+      "proposal": {
+        "reason": "Relier une intervention datée de juin sur le référendum à l'analyse rétrospective du rejet sénatorial en octobre, sans réécrire les prévisions.",
+        "priority": "later",
+        "theme": "Capacité et institutions",
+        "source_body_sha256": "78ca47c2888f7c8e5fa08acfba9c5313174a5295986058a74f6c8922c9ffad22",
+        "target_body_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:202385659->substack:230073045",
+      "from": "substack:202385659",
+      "to": "substack:230073045",
+      "proposal": {
+        "reason": "Relier la probité vérifiable des élus aux instruments de traçabilité effectivement construits.",
+        "priority": "first",
+        "theme": "Traçabilité",
+        "source_body_sha256": "7b01506e150de36b9423a0b82b8bc7f9310f74db1a555e054896625aa361cff3",
+        "target_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:202413710->substack:202618638",
+      "from": "substack:202413710",
+      "to": "substack:202618638",
+      "proposal": {
+        "reason": "Passer de la vision d'autonomie énergétique à l'étude concrète du stockage et de l'énergie dite fatale.",
+        "priority": "later",
+        "theme": "Énergie",
+        "source_body_sha256": "619e72f0c4acb63a6bfcb3a2c26dacd652c3a047b7aa52ff36c60b040cebe181",
+        "target_body_sha256": "61b75be6d5295da86c77effa094f8d2d97b96ef363e00adc6892b2a379f75231",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:202618638->substack:202413710",
+      "from": "substack:202618638",
+      "to": "substack:202413710",
+      "proposal": {
+        "reason": "Replacer le cas EDF dans la vision d'autonomie énergétique et inférentielle.",
+        "priority": "later",
+        "theme": "Énergie",
+        "source_body_sha256": "61b75be6d5295da86c77effa094f8d2d97b96ef363e00adc6892b2a379f75231",
+        "target_body_sha256": "619e72f0c4acb63a6bfcb3a2c26dacd652c3a047b7aa52ff36c60b040cebe181",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:202741221->substack:230073045",
+      "from": "substack:202741221",
+      "to": "substack:230073045",
+      "proposal": {
+        "reason": "Passer de l'autonomie des traces en Corse à la démonstration de l'accessibilité matérielle du contrôle des mandats.",
+        "priority": "first",
+        "theme": "Traçabilité",
+        "source_body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
+        "target_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:203655332->substack:202741221",
+      "from": "substack:203655332",
+      "to": "substack:202741221",
+      "proposal": {
+        "reason": "Relier la lecture des règles et du contrôle du pouvoir à la traçabilité des décisions.",
+        "priority": "later",
+        "theme": "Traçabilité",
+        "source_body_sha256": "905bb7ec82e68c70bb8270c28031547abc56d419bca4968ac98c6d02dcd982e8",
+        "target_body_sha256": "f039dcf6f3febb64dcf506256ac5f1d0cba29f2889c91e9d36fe2e011f79e370",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:206586431->substack:230264359",
+      "from": "substack:206586431",
+      "to": "substack:230264359",
+      "proposal": {
+        "reason": "Passer de la démultiplication intellectuelle individuelle aux robots personnels et aux conditions de leur autonomie.",
+        "priority": "first",
+        "theme": "IA et liberté",
+        "source_body_sha256": "0fb90f608403de59d6137bbaa956242935938ad55cd9687b349123c3b8c67838",
+        "target_body_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:207570774->substack:230264359",
+      "from": "substack:207570774",
+      "to": "substack:230264359",
+      "proposal": {
+        "reason": "Relier la métaphore des lutins à l'exercice concret d'une capacité assistée par des agents.",
+        "priority": "later",
+        "theme": "IA et liberté",
+        "source_body_sha256": "6ddd47fa0a00c975949d3ea6917e6470e1650ef8effe70b479bba4d72a7eb09b",
+        "target_body_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:222027576->substack:230671783",
+      "from": "substack:222027576",
+      "to": "substack:230671783",
+      "proposal": {
+        "reason": "Prolonger le manifeste de l'indépendance d'esprit par une formulation personnelle du Possible et de la transmission.",
+        "priority": "later",
+        "theme": "Possibilisme",
+        "source_body_sha256": "b15d5210735eeb48e75a94ee9d91c81f16a3d24a96ed2ecbfd6230019e3cf670",
+        "target_body_sha256": "5e30c840b9bd9f00083202860d0a069fbb466d836512383a6f32e43e88fd87de",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:222323343->substack:225903969",
+      "from": "substack:222323343",
+      "to": "substack:225903969",
+      "proposal": {
+        "reason": "Donner accès au développement ultérieur proposant de dépasser le processus de Beauvau par une solution nationale.",
+        "priority": "later",
+        "theme": "Capacité et institutions",
+        "source_body_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
+        "target_body_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:223144948->substack:225903969",
+      "from": "substack:223144948",
+      "to": "substack:225903969",
+      "proposal": {
+        "reason": "Relier l'annonce de candidature à la description détaillée de la Marche du Soleil déjà annoncée dans le texte.",
+        "priority": "first",
+        "theme": "Capacité et institutions",
+        "source_body_sha256": "5173a6fb07706de400108119276edbbecbf09a91bf54d4ca90ff86f86ccfd779",
+        "target_body_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:230073045->substack:225903969",
+      "from": "substack:230073045",
+      "to": "substack:225903969",
+      "proposal": {
+        "reason": "Accéder à la présentation complète de l'expérience de coopération mentionnée en conclusion.",
+        "priority": "later",
+        "theme": "Capacité et institutions",
+        "source_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
+        "target_body_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:230073045->substack:231107094",
+      "from": "substack:230073045",
+      "to": "substack:231107094",
+      "proposal": {
+        "reason": "Prolonger l'exigence de rendre compte par la traçabilité des non-actes et la distinction entre autonomie et impunité.",
+        "priority": "first",
+        "theme": "Traçabilité",
+        "source_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
+        "target_body_sha256": "c1b42d1efcc2d160935d7d3b7d49ad9d4d638e05925df78e0822fa6890970b0d",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:230264359->substack:200519604",
+      "from": "substack:230264359",
+      "to": "substack:200519604",
+      "proposal": {
+        "reason": "Présenter l'analyse de juin sur la dignité, les moyens techniques et la souveraineté comme antécédent conceptuel.",
+        "priority": "later",
+        "theme": "IA et liberté",
+        "source_body_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
+        "target_body_sha256": "4691015b711882d85a47cd9c1e1c85bba48018feb9a0908ba8f366319a71e1d0",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:230264359->substack:231162851",
+      "from": "substack:230264359",
+      "to": "substack:231162851",
+      "status": "observed_public",
+      "last_present": {
+        "source_body_sha256": "c461f21309eeb01f89622181007bcb7c9063c242c8fbb5579343c2eeaaa24197",
+        "target_url": "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
+        "observed_at": "2026-12-28T03:38:04.288Z"
+      }
+    },
+    {
+      "id": "substack:230671783->substack:222027576",
+      "from": "substack:230671783",
+      "to": "substack:222027576",
+      "proposal": {
+        "reason": "Donner au lecteur des convictions personnelles un accès au manifeste méthodologique.",
+        "priority": "later",
+        "theme": "Possibilisme",
+        "source_body_sha256": "5e30c840b9bd9f00083202860d0a069fbb466d836512383a6f32e43e88fd87de",
+        "target_body_sha256": "b15d5210735eeb48e75a94ee9d91c81f16a3d24a96ed2ecbfd6230019e3cf670",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:230737206->substack:231162851",
+      "from": "substack:230737206",
+      "to": "substack:231162851",
+      "status": "observed_public",
+      "last_present": {
+        "source_body_sha256": "cb57d0f2379256d7827fd6a5ebe2711488b1e8e0b149f520b11fd1dcd131ac73",
+        "target_url": "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
+        "observed_at": "2026-12-28T03:38:04.288Z"
+      }
+    },
+    {
+      "id": "substack:231107094->substack:230073045",
+      "from": "substack:231107094",
+      "to": "substack:230073045",
+      "proposal": {
+        "reason": "Retrouver le fondement de l'obligation de rendre compte et la présomption d'opacité fautive.",
+        "priority": "first",
+        "theme": "Traçabilité",
+        "source_body_sha256": "c1b42d1efcc2d160935d7d3b7d49ad9d4d638e05925df78e0822fa6890970b0d",
+        "target_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:231107094->substack:231162851",
+      "from": "substack:231107094",
+      "to": "substack:231162851",
+      "status": "observed_public",
+      "last_present": {
+        "source_body_sha256": "c1b42d1efcc2d160935d7d3b7d49ad9d4d638e05925df78e0822fa6890970b0d",
+        "target_url": "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
+        "observed_at": "2026-12-28T03:38:04.288Z"
+      }
+    },
+    {
+      "id": "substack:231162851->substack:230073045",
+      "from": "substack:231162851",
+      "to": "substack:230073045",
+      "proposal": {
+        "reason": "Donner un développement autonome au lecteur intéressé par le contrôle effectif des mandats publics.",
+        "priority": "later",
+        "theme": "Traçabilité",
+        "source_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+        "target_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
+        "proposed_at": "2026-12-28T03:38:04.288Z"
+      },
+      "status": "proposed_missing",
+      "review_required": false
+    },
+    {
+      "id": "substack:231162851->substack:230264359",
+      "from": "substack:231162851",
+      "to": "substack:230264359",
+      "status": "observed_public",
+      "last_present": {
+        "source_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+        "target_url": "https://jeanhugues.substack.com/p/lere-des-robots",
+        "observed_at": "2026-12-28T03:38:04.288Z"
+      }
+    },
+    {
+      "id": "substack:231162851->substack:230737206",
+      "from": "substack:231162851",
+      "to": "substack:230737206",
+      "status": "observed_public",
+      "last_present": {
+        "source_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+        "target_url": "https://jeanhugues.substack.com/p/le-paradoxe-du-copier-coller",
+        "observed_at": "2026-12-28T03:38:04.288Z"
+      }
+    },
+    {
+      "id": "substack:231162851->substack:231107094",
+      "from": "substack:231162851",
+      "to": "substack:231107094",
+      "status": "observed_public",
+      "last_present": {
+        "source_body_sha256": "b39f7c315011937e55863e5aa97c7dafd5174c6bac0e830ec43fe119e418649d",
+        "target_url": "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui",
+        "observed_at": "2026-12-28T03:38:04.288Z"
+      }
+    }
+  ],
+  "updated_at": "2026-12-28T03:38:04.288Z"
+}

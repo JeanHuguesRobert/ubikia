@@ -74,3 +74,30 @@ test('generic updates return the correct entry even after chronological reorderi
  assert.equal(updated.entry.id,a.id);assert.equal(JSON.parse(await readFile(ledgerPath,'utf8')).entries[1].id,a.id);
  }finally{await rm(dir,{recursive:true,force:true})}
 });
+
+test('explicit revisions append to the same appearance, preserve the original, and reject stale or unplanned edits',async()=>{
+ const {observeSubstackRevision,reconcileSubstackRevision}=await import('../src/publication/substack-observer.js');
+ const {latestPublicationSnapshot}=await import('../src/audible/publication-ledger.js');
+ const dir=await mkdtemp(join(tmpdir(),'ubikia-revise-')),ledgerPath=join(dir,'ledger.json');
+ try{
+  const initial=await observe();await reconcileSubstackObservation(initial,{ledgerPath});
+  const updated=data.body_html+'<p>New link</p>',source2={...source,commit:'c'.repeat(40),source_sha256:'d'.repeat(64)};
+  const p={...plan,public_url:url,source:source2,subtitle:data.subtitle,published_at:data.post_date,expected_previous_sha256:sha(data.body_html),expected_body_html_sha256:sha(updated)};
+  const get=(changes,p2=p)=>observeSubstackRevision(p2,url,{fetchImpl:fake(changes),now:()=> '2026-12-28T04:00:00.000Z'});
+  assert.equal((await get({})).reason,'revision_not_public');
+  assert.equal((await get({body_html:'changed'})).reason,'revision_unexpected_content');
+  assert.equal((await get({body_html:updated,title:'Other'})).reason,'revision_identity_changed');
+  const v=await get({body_html:updated,updated_at:'2026-12-28T03:00:00Z'});assert.equal(v.status,'verified');
+  assert.equal((await reconcileSubstackRevision(v,{ledgerPath})).changed,true);
+  const bytes=await readFile(ledgerPath,'utf8'),l=JSON.parse(bytes);assert.equal(l.entries.length,1);
+  const e=l.entries[0];assert.equal(e.published_html,data.body_html);assert.deepEqual(e.source,initial.entry.source);assert.deepEqual(e.evidence,initial.entry.evidence);assert.equal(e.revisions.length,1);
+  assert.equal(latestPublicationSnapshot(e).published_html,updated);assert.equal(latestPublicationSnapshot(e).published_at,initial.entry.published_at);
+  assert.equal((await reconcileSubstackRevision(v,{ledgerPath})).changed,false);assert.equal(await readFile(ledgerPath,'utf8'),bytes);
+  const other=updated+'<p>Second</p>',p2={...p,expected_body_html_sha256:sha(other)};
+  const stale=await get({body_html:other},p2);await assert.rejects(()=>reconcileSubstackRevision(stale,{ledgerPath}),/revision_conflict/);
+  await assert.rejects(()=>reconcileSubstackObservation(v,{ledgerPath}),/observation_conflict/);
+  assert.equal(await readFile(ledgerPath,'utf8'),bytes);
+  const next=await get({body_html:other},{...p2,expected_previous_sha256:sha(updated)});assert.equal((await reconcileSubstackRevision(next,{ledgerPath})).changed,true);
+  assert.equal(JSON.parse(await readFile(ledgerPath,'utf8')).entries[0].revisions.length,2);
+ }finally{await rm(dir,{recursive:true,force:true})}
+});

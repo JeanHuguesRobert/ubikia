@@ -48,10 +48,38 @@ export async function observeSubstackPublication(plan,candidate,{fetchImpl=fetch
    source:{...plan.source,relation:'source du brouillon identifié par le même ID ; identité textuelle non présumée'},
    product:{kind:'editorial_article',form:'substack_article',platform_package:'substack'},
    published_html:d.body_html,
-   evidence:{type:'public_substack_api_and_bound_draft_id',remote_verification:'confirmed',body_html_sha256:sha(d.body_html),draft_id:id,endpoint:origin+'/api/v1/posts/'+slug,email_distribution:'not_verified'},
+   evidence:{type:'public_substack_api_and_bound_draft_id',remote_verification:'confirmed',body_html_sha256:sha(d.body_html),draft_id:id,endpoint:origin+'/api/v1/posts/'+slug,email_distribution:'not_verified',
+     ...(typeof d.updated_at==='string'&&Number.isFinite(Date.parse(d.updated_at))?{remote_updated_at:new Date(d.updated_at).toISOString()}: {})},
    platform_as_backup:true,notes:'Publication constatée, non émise par le mécanisme de vérification.'
  }};
 }
+// Explicit update of an existing appearance. Observation alone is not
+// permission to replace a prior snapshot or to claim an unplanned edit.
+export async function observeSubstackRevision(plan,candidate,options={}){
+ const previous=plan.expected_previous_sha256,expected=plan.expected_body_html_sha256;
+ if(!hash.test(previous||'')||!hash.test(expected||'')||previous===expected||
+    typeof plan.public_url!=='string'||substackCandidate(plan,plan.public_url)!==plan.public_url||
+    substackCandidate(plan,candidate)!==plan.public_url||
+    typeof plan.subtitle!=='string'||typeof plan.published_at!=='string'||
+    !Number.isFinite(Date.parse(plan.published_at)))throw Error('revision_plan_invalid');
+ const observed=await observeSubstackPublication(plan,candidate,options);
+ if(observed.status!=='verified')return observed;
+ const e=observed.entry;
+ if(e.title!==plan.title||e.subtitle!==plan.subtitle||e.published_at!==plan.published_at)
+  return {status:'waiting',reason:'revision_identity_changed'};
+ if(e.evidence.body_html_sha256===previous)return {status:'waiting',reason:'revision_not_public'};
+ if(e.evidence.body_html_sha256!==expected)return {status:'waiting',reason:'revision_unexpected_content'};
+ return {...observed,entry:{...e,source:{...e.source,relation:'source du complément éditorial attendu ; révision publique vérifiée par empreinte exacte'}},revision:{expected_previous_sha256:previous,expected_body_html_sha256:expected}};
+}
+
+export async function reconcileSubstackRevision(observation,{ledgerPath}={}){
+ if(observation?.status!=='verified'||!observation.revision)throw Error('verified_revision_required');
+ const e=observation.entry;
+ if(e?.platform!=='substack'||e?.evidence?.type!=='public_substack_api_and_bound_draft_id'||
+    sha(e.published_html)!==e.evidence.body_html_sha256)throw Error('observation_integrity_invalid');
+ return upsertPublicationLedgerEntry(e,{...(ledgerPath?{ledgerPath}:{}),reconcileRevision:observation.revision});
+}
+
 export async function reconcileSubstackObservation(observation,{ledgerPath}={}){
  if(observation?.status!=='verified')throw Error('verified_observation_required');
  const e=observation.entry;

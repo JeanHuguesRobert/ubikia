@@ -69,6 +69,7 @@ Ubikia therefore keeps:
 | Path | Role |
 |------|------|
 | `ledger/publications.json` | Machine-readable ledger of known public appearances |
+| `ledger/substack-navigation.json` | Observed inter-article links and version-bound editorial proposals; not a second appearance ledger |
 | `README.md` | This note |
 | [`2026-10-25-manifeste-possibiliste.md`](2026-10-25-manifeste-possibiliste.md) | Local Substack package for review; no remote draft or publication is recorded |
 | [`2026-10-25-manifeste-possibiliste-review.md`](2026-10-25-manifeste-possibiliste-review.md) | Review checklist and separately mandated handoff |
