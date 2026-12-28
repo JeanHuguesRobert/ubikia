@@ -396,7 +396,42 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/199549021",
+          "public_url": "https://jeanhugues.substack.com/p/le-theatre-des-pays-imaginaires-de",
+          "title": "Le théâtre des pays imaginaires de Corse",
+          "subtitle": "Fables sérieuses autour du processus de Beauvau",
+          "published_at": "2026-06-06T04:24:18.216Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-capacite-institutions-complements.md",
+            "commit": "4e08b7fd1918db222f1cd734604773848ce33a8e",
+            "source_sha256": "0a57d71884a96cf0059bd33387a89eabad6686cf6410fe0850a6bd46fca0b63a"
+          },
+          "addition": {
+            "kind": "section",
+            "href": "https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie",
+            "label": "La Corse selon E. Macron : autopsie d'une manœuvre avortée",
+            "prefix": "",
+            "suffix": "— une lecture rétrospective, publiée le 27 octobre, de l'issue parlementaire du processus de Beauvau évoqué ici en juin.",
+            "heading": "Pour aller plus loin — 28 décembre 2026"
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "a536fd76b869f57c9310bfbcb0e21d1327536ce960bd915bea4d381d5ad599e9",
+          "expected_body_html_sha256": "6b5a4d83c6026b89ed7b18e62d5720b73dea2c347b663d45ed2e3eafa0be2dc5"
+        },
+        "editor_snapshot_sha256": "49cb9887ce6a5646981476e6bc22d42ca32cf5b30a3afc5deafb6cf554c50631",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
+        "target_review_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:200076733->substack:202741221",
@@ -426,7 +461,42 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/200502226",
+          "public_url": "https://jeanhugues.substack.com/p/simplifier-ou-rendre-capable",
+          "title": "Simplifier ou rendre capable ?",
+          "subtitle": "Loi de simplification, amendement Ceccoli, et méthode des terrains féconds appliquée au cas corse",
+          "published_at": "2026-06-03T18:53:43.432Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-capacite-institutions-complements.md",
+            "commit": "4e08b7fd1918db222f1cd734604773848ce33a8e",
+            "source_sha256": "0a57d71884a96cf0059bd33387a89eabad6686cf6410fe0850a6bd46fca0b63a"
+          },
+          "addition": {
+            "kind": "section",
+            "href": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+            "label": "La Marche du Soleil : de la Corse à toute la République",
+            "prefix": "",
+            "suffix": "— un prolongement de la réflexion sur les empêchements administratifs, par une proposition d'effectivité des droits et une expérience de coopération.",
+            "heading": "Pour aller plus loin — 28 décembre 2026"
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "43ad6efd6c59b03d68d5037e5c6394a09491519fab75fad0b835b81d0762c905",
+          "expected_body_html_sha256": "36251b4eaced443ba48bd4edf6b3e057647adaa18cefeb3f7d44eef85502326b"
+        },
+        "editor_snapshot_sha256": "5d80b7cb2d2abd33ce8ec4312e93bd05bda954c891f7add4e8d48f2b1e08ddd2",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
+        "target_review_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:200519604->substack:231162851",
@@ -500,7 +570,42 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/202239246",
+          "public_url": "https://jeanhugues.substack.com/p/referendum-dautonomie-corse-deux",
+          "title": "Référendum d’autonomie corse : deux questions, deux destins",
+          "subtitle": "Neuf mots de différence séparent un chèque en blanc à Paris d’un acte démocratique historique.",
+          "published_at": "2026-06-16T05:54:37.825Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-capacite-institutions-complements.md",
+            "commit": "4e08b7fd1918db222f1cd734604773848ce33a8e",
+            "source_sha256": "0a57d71884a96cf0059bd33387a89eabad6686cf6410fe0850a6bd46fca0b63a"
+          },
+          "addition": {
+            "kind": "section",
+            "href": "https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie",
+            "label": "La Corse selon E. Macron : autopsie d'une manœuvre avortée",
+            "prefix": "",
+            "suffix": "— le bilan d'octobre de la séquence parlementaire envisagée dans ce texte de juin. Les anticipations de juin sont conservées dans leur formulation d'origine.",
+            "heading": "Pour aller plus loin — 28 décembre 2026"
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "78ca47c2888f7c8e5fa08acfba9c5313174a5295986058a74f6c8922c9ffad22",
+          "expected_body_html_sha256": "3c832732390c4e09c6207055b5541e8989954fcfd2a2a83b593362833e9a8e3f"
+        },
+        "editor_snapshot_sha256": "ae6cdd43cb1468a27bf1f8d5ea23de106c613f8d26cb3fbbbc8751cc7ceb4944",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
+        "target_review_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:202385659->substack:230073045",
@@ -811,7 +916,41 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/222323343",
+          "public_url": "https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie",
+          "title": "La Corse selon E. Macron : autopsie d'une manœuvre avortée",
+          "subtitle": "Quand la politique politicienne rencontre le Réel",
+          "published_at": "2026-10-27T11:48:49.965Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-capacite-institutions-complements.md",
+            "commit": "4e08b7fd1918db222f1cd734604773848ce33a8e",
+            "source_sha256": "0a57d71884a96cf0059bd33387a89eabad6686cf6410fe0850a6bd46fca0b63a"
+          },
+          "addition": {
+            "kind": "paragraph",
+            "href": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+            "label": "La Marche du Soleil : de la Corse à toute la République",
+            "prefix": "Suite de cette réflexion (28 décembre 2026) :",
+            "suffix": "— le développement, publié le 21 novembre, d'une proposition constitutionnelle destinée à tous les territoires et de sa mise à l'épreuve."
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
+          "expected_body_html_sha256": "d323a7e1e55e0f8db44ff90b5d729d3045e9195d85ddabece670cf29df9b027b"
+        },
+        "editor_snapshot_sha256": "895e5ee7519a099a3f532fa138c22d719331a3488c4f9675bf30612afb25d32a",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
+        "target_review_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:223144948->substack:225903969",
@@ -826,7 +965,41 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/223144948",
+          "public_url": "https://jeanhugues.substack.com/p/une-candidature-corse-capable-pour",
+          "title": "Une candidature corse Capable pour 2027",
+          "subtitle": "Liberté, Égalité, Fraternité — Chiche ?",
+          "published_at": "2026-11-02T10:22:26.674Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-capacite-institutions-complements.md",
+            "commit": "4e08b7fd1918db222f1cd734604773848ce33a8e",
+            "source_sha256": "0a57d71884a96cf0059bd33387a89eabad6686cf6410fe0850a6bd46fca0b63a"
+          },
+          "addition": {
+            "kind": "paragraph",
+            "href": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+            "label": "La Marche du Soleil : de la Corse à toute la République",
+            "prefix": "Document complémentaire (28 décembre 2026) :",
+            "suffix": "— la présentation détaillée de la démarche annoncée dans ce texte du 2 novembre."
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "5173a6fb07706de400108119276edbbecbf09a91bf54d4ca90ff86f86ccfd779",
+          "expected_body_html_sha256": "e28babbbcb089f74830815bff4dac7429bd17563a9e21e9973054cb70e7c33cd"
+        },
+        "editor_snapshot_sha256": "a421362d5973fde80f0fca5795470c42a9e317deb84cf2307eda7c670e933a8c",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
+        "target_review_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false
+      }
     },
     {
       "id": "substack:230073045->substack:225903969",
@@ -841,7 +1014,46 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": true
+      "review_required": true,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/230073045",
+          "public_url": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
+          "title": "L'Opacité Inexcusable",
+          "subtitle": "De la Traçabilité des Actes au Pouvoir d'Agir Citoyen",
+          "published_at": "2026-12-19T20:20:33.127Z",
+          "source": {
+            "repository": "JeanHuguesRobert/ubikia",
+            "path": "publications/2026-12-28-capacite-institutions-complements.md",
+            "commit": "4e08b7fd1918db222f1cd734604773848ce33a8e",
+            "source_sha256": "0a57d71884a96cf0059bd33387a89eabad6686cf6410fe0850a6bd46fca0b63a"
+          },
+          "addition": {
+            "kind": "list_tail",
+            "href": "https://jeanhugues.substack.com/p/la-marche-du-soleil-de-la-corse-a",
+            "label": "La Marche du Soleil : de la Corse à toute la République",
+            "prefix": "",
+            "suffix": "— la présentation du 21 novembre de l'expérience de coopération mentionnée en conclusion de cet article."
+          },
+          "source_role": "editorial_complement",
+          "expected_previous_sha256": "508d8ba8e8a6c8123fae6604ecba1890ddd995ec07515aeedc3d5a7ae55709e9",
+          "expected_body_html_sha256": "8def5a24be7a5f0c312628242503e6ae36fc28f1590f9e87f69c8e0aca4151d1"
+        },
+        "editor_snapshot_sha256": "ff94266967ab780b74a39f4a15de86f03bae4880c990ee0756e9cbe52179aac0",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_fec24b46-c7a5-414b-9233-df95da98663f",
+        "target_review_sha256": "f0cb0a348ad2ee47a6ae86381eb3a80abfff38f09a54945ff8eca65bb0b93989",
+        "target_review": "destination publique relue ; pertinence du complément confirmée",
+        "replay_changed": false,
+        "requalification": {
+          "previous_source_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
+          "current_source_body_sha256": "508d8ba8e8a6c8123fae6604ecba1890ddd995ec07515aeedc3d5a7ae55709e9",
+          "reason": "La précédente révision ajoutait le lien vers les comportements passifs agressifs ; le passage sur la Marche du Soleil reste présent et le complément conserve sa pertinence."
+        }
+      }
     },
     {
       "id": "substack:230073045->substack:231107094",
