@@ -1,6 +1,6 @@
 {
   "schema": "ubikia.publication-ledger.v0.1",
-  "updated_at": "2026-12-28T05:41:41.751Z",
+  "updated_at": "2026-12-28T11:58:31.883Z",
   "notes": [
     "This ledger is the repository-visible memory of publication appearances.",
     "Detailed media binaries remain local under artifacts/ (gitignored).",
@@ -2229,6 +2229,65 @@
       "notes": "Lecture indépendante du post au permalien extrait du menu Intégrer à un site. URL abrégée dans le texte affiché ; destination exacte de l’ancre vérifiée. Le comparateur automatique strict reste à corriger ; aucune qualification de la prévisualisation ni du fuseau horaire.",
       "published_at_display": "27 décembre 2026 à 20:14 (profil) ; 12:14 (permalien), fuseaux non établis",
       "published_text": "Deux paradoxes, un même mandant.\nNous exigeons, à juste titre, de pouvoir contrôler les intelligences artificielles auxquelles nous déléguons des tâches. Pourquoi cette exigence est-elle si peu effective lorsque nous déléguons une partie de notre pouvoir politique ?\nEt pourquoi empêcher nos robots personnels d'agir, dans les limites de nos droits, alors qu'ils pourraient précisément nous aider à mieux exercer notre vigilance démocratique ?\nLa question centrale n'est pas simplement celle de l'autonomie des mandataires. C'est celle de la souveraineté des mandants.\nDéléguer ne devrait jamais signifier abdiquer.\nhttps://jeanhugues.substack.com/.../le-double-paradoxe-de...\n#IA #DémocratieDirecte #Autonomie #Pouvoir #Transparence"
+    },
+    {
+      "id": "facebook:pfbid0288VRBdPSysXsjnnmeNfQ1e5aBJrxM428rWGi6mjiizFjY2btnJeqCpaK6JNwCy5Cl",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0288VRBdPSysXsjnnmeNfQ1e5aBJrxM428rWGi6mjiizFjY2btnJeqCpaK6JNwCy5Cl",
+      "canonical_url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0288VRBdPSysXsjnnmeNfQ1e5aBJrxM428rWGi6mjiizFjY2btnJeqCpaK6JNwCy5Cl",
+      "platform_id": "pfbid0288VRBdPSysXsjnnmeNfQ1e5aBJrxM428rWGi6mjiizFjY2btnJeqCpaK6JNwCy5Cl",
+      "title": "Corti — annonce du Livre Vivant et de son Atlas historique",
+      "visibility": "public",
+      "status": "published",
+      "published_at": null,
+      "recorded_at": "2026-12-28T11:58:31.871Z",
+      "recorded_by": "Ubikia — observation de la publication du Principal",
+      "evidence": {
+        "type": "authenticated_browser_bound_public_post_direct_book_announcement",
+        "remote_verification": "confirmed",
+        "published_text_sha256": "88f3a215f02605da757cdb82502315017ac16b0867f6f3aae31a64882a3ee0b6",
+        "public_audience": true,
+        "author_url": "https://www.facebook.com/jeanhuguesrobert",
+        "correlation": "principal_confirmation_and_profile_embed_permalink",
+        "normalized_text_matches_prepared": true,
+        "prepared_text_sha256": "627b309aca59b5bb344499d9f98820b54c731bae8a1e1bba04c9c51e9469b478",
+        "body_links": [
+          {
+            "label": "https://corti.acorsica.org/",
+            "url": "https://corti.acorsica.org/"
+          },
+          {
+            "label": "https://corti.acorsica.org/ressources/atlas.html",
+            "url": "https://corti.acorsica.org/ressources/atlas.html"
+          }
+        ],
+        "preview_title": "Corti — premier répertoire de lieux — Corti",
+        "preview_domain": "8zrlbz.com",
+        "preview_destination": null,
+        "preview_destination_verified": false,
+        "composition_request_id": "corti-fb-compose-20261228-v2-atlas"
+      },
+      "authenticity": null,
+      "slug": null,
+      "source": {
+        "repository": "JeanHuguesRobert/barons-Mariani",
+        "path": "projects/corti/atlas/README.md",
+        "commit": "c85e4013519bcf0988565af209f029f4aa52850c",
+        "role": "editorial_reference_at_reconciliation",
+        "book_url": "https://corti.acorsica.org/",
+        "atlas_url": "https://corti.acorsica.org/ressources/atlas.html",
+        "prepared_text_sha256": "627b309aca59b5bb344499d9f98820b54c731bae8a1e1bba04c9c51e9469b478"
+      },
+      "product": {
+        "kind": "living_book_announcement",
+        "form": "social_post",
+        "platform_package": "facebook.plain"
+      },
+      "platform_as_backup": true,
+      "local_artifact_directory": null,
+      "notes": "Texte préparé par ChatGPT, publié par le Principal, relu sur le permalien connecté. La référence Git est documentaire, non un fichier source exact de l’annonce. Date affichée sans fuseau établi ; destination de l’aperçu non confirmée. Aucune émission par l’agent.",
+      "published_at_display": "Lundi 28 décembre 2026 à 03:44",
+      "published_text": "𝗖𝗢𝗥𝗧𝗜 — 𝗛𝗶𝘀𝘁𝗼𝗶𝗿𝗲 𝗱𝗲 𝗖𝗼𝗿𝘁𝗲 𝗲𝘁 𝗱𝗲 𝘀𝗲𝘀 𝗵𝗮𝗯𝗶𝘁𝗮𝗻𝘁𝘀\nJ'ai le plaisir de vous annoncer la naissance d'un nouveau Livre Vivant, consacré à Corte et aux Cortenais, des origines de la ville à nos jours.\nhttps://corti.acorsica.org/\nJe vous invite tout particulièrement à découvrir son 𝗔𝘁𝗹𝗮𝘀 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 𝗶𝗻𝘁𝗲𝗿𝗮𝗰𝘁𝗶𝗳 :\nhttps://corti.acorsica.org/ressources/atlas.html\nConnaissez-vous vraiment Corte ? Retrouvez ses quartiers, ses fontaines, ses édifices, ses anciens sites archéologiques et ses lieux de mémoire. Comparez le Plan Terrier de la fin du XVIIIe siècle, les cartes d'état-major du XIXe siècle, les photographies aériennes anciennes et le cadastre actuel.\nL'Atlas compte déjà 53 notices documentaires et 41 repères cartographiques. Il permet de remonter des lieux aux sources historiques qui les documentent. Certains lieux restent à identifier : peut-être pourrez-vous nous y aider !\nCe livre s'inscrit notamment dans le prolongement des travaux de Jean Suberbielle et de la remarquable initiative Corti d'Eri d'A Rinascita.\nPourquoi un Livre Vivant ?\nParce que ce livre n'a pas vocation à être achevé une fois pour toutes. Il s'enrichira au fil des découvertes, des recherches, des témoignages et des contributions de ses lecteurs, avec l'aide de l'intelligence artificielle.\nPhotographies anciennes, souvenirs de famille, commerces disparus, histoire des maisons, des quartiers, des écoles, des fontaines… Chacun détient peut-être une petite partie d'une histoire qui nous appartient collectivement.\nLe livre est librement accessible dès aujourd'hui, alors même que nous sommes en train de l'écrire. Une première édition papier est en préparation.\nÀ terme, j'aimerais que d'autres communes de Corse, et d'ailleurs, puissent également disposer de leur propre Livre Vivant, dans la mesure des ressources que nous pourrons mobiliser ensemble.\nNous avons tous une histoire à transmettre.\nJean Hugues Noël Robert, baron Mariani"
     }
   ]
 }
