@@ -1,6 +1,6 @@
 {
   "schema": "ubikia.publication-ledger.v0.1",
-  "updated_at": "2026-12-28T11:58:31.883Z",
+  "updated_at": "2026-12-28T22:20:22.026Z",
   "notes": [
     "This ledger is the repository-visible memory of publication appearances.",
     "Detailed media binaries remain local under artifacts/ (gitignored).",
@@ -2288,6 +2288,57 @@
       "notes": "Texte préparé par ChatGPT, publié par le Principal, relu sur le permalien connecté. La référence Git est documentaire, non un fichier source exact de l’annonce. Date affichée sans fuseau établi ; destination de l’aperçu non confirmée. Aucune émission par l’agent.",
       "published_at_display": "Lundi 28 décembre 2026 à 03:44",
       "published_text": "𝗖𝗢𝗥𝗧𝗜 — 𝗛𝗶𝘀𝘁𝗼𝗶𝗿𝗲 𝗱𝗲 𝗖𝗼𝗿𝘁𝗲 𝗲𝘁 𝗱𝗲 𝘀𝗲𝘀 𝗵𝗮𝗯𝗶𝘁𝗮𝗻𝘁𝘀\nJ'ai le plaisir de vous annoncer la naissance d'un nouveau Livre Vivant, consacré à Corte et aux Cortenais, des origines de la ville à nos jours.\nhttps://corti.acorsica.org/\nJe vous invite tout particulièrement à découvrir son 𝗔𝘁𝗹𝗮𝘀 𝗵𝗶𝘀𝘁𝗼𝗿𝗶𝗾𝘂𝗲 𝗶𝗻𝘁𝗲𝗿𝗮𝗰𝘁𝗶𝗳 :\nhttps://corti.acorsica.org/ressources/atlas.html\nConnaissez-vous vraiment Corte ? Retrouvez ses quartiers, ses fontaines, ses édifices, ses anciens sites archéologiques et ses lieux de mémoire. Comparez le Plan Terrier de la fin du XVIIIe siècle, les cartes d'état-major du XIXe siècle, les photographies aériennes anciennes et le cadastre actuel.\nL'Atlas compte déjà 53 notices documentaires et 41 repères cartographiques. Il permet de remonter des lieux aux sources historiques qui les documentent. Certains lieux restent à identifier : peut-être pourrez-vous nous y aider !\nCe livre s'inscrit notamment dans le prolongement des travaux de Jean Suberbielle et de la remarquable initiative Corti d'Eri d'A Rinascita.\nPourquoi un Livre Vivant ?\nParce que ce livre n'a pas vocation à être achevé une fois pour toutes. Il s'enrichira au fil des découvertes, des recherches, des témoignages et des contributions de ses lecteurs, avec l'aide de l'intelligence artificielle.\nPhotographies anciennes, souvenirs de famille, commerces disparus, histoire des maisons, des quartiers, des écoles, des fontaines… Chacun détient peut-être une petite partie d'une histoire qui nous appartient collectivement.\nLe livre est librement accessible dès aujourd'hui, alors même que nous sommes en train de l'écrire. Une première édition papier est en préparation.\nÀ terme, j'aimerais que d'autres communes de Corse, et d'ailleurs, puissent également disposer de leur propre Livre Vivant, dans la mesure des ressources que nous pourrons mobiliser ensemble.\nNous avons tous une histoire à transmettre.\nJean Hugues Noël Robert, baron Mariani"
+    },
+    {
+      "id": "facebook:pfbid02v57EEXAaGiE25frLmR3vKgBqZ7hi49RCRPeJSrpSpM1jDULuVtFw3DTxqrYsSbrrl",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid02v57EEXAaGiE25frLmR3vKgBqZ7hi49RCRPeJSrpSpM1jDULuVtFw3DTxqrYsSbrrl",
+      "canonical_url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid02v57EEXAaGiE25frLmR3vKgBqZ7hi49RCRPeJSrpSpM1jDULuVtFw3DTxqrYsSbrrl",
+      "platform_id": "pfbid02v57EEXAaGiE25frLmR3vKgBqZ7hi49RCRPeJSrpSpM1jDULuVtFw3DTxqrYsSbrrl",
+      "title": "Cogentia se raconte. Et, en se racontant, se transforme.",
+      "visibility": "public",
+      "status": "published",
+      "published_at": null,
+      "recorded_at": "2026-12-28T22:20:22.000Z",
+      "recorded_by": "Ubikia — observation de la publication du Principal",
+      "evidence": {
+        "type": "authenticated_browser_bound_public_post_direct_book_announcement",
+        "remote_verification": "confirmed",
+        "published_text_sha256": "4a494df214f32cc59839da8fbceb9c31a2f345cf9aaca14f60f4f48f91322974",
+        "public_audience": true,
+        "author_url": "https://www.facebook.com/jeanhuguesrobert",
+        "correlation": "principal_confirmation_and_supplied_permalink",
+        "normalized_text_matches_prepared": true,
+        "prepared_text_sha256": "ed2b3181604c9d7b3cf34c664c17b35310964aad99bd4c49e819c5af09843b2c",
+        "displayed_book_url": "https://cogentia.acorsica.org/",
+        "body_links": [],
+        "preview_title": "Cogentia — Devenir davantage capable",
+        "preview_domain": "u3vhe4hz.com",
+        "preview_destination": null,
+        "preview_destination_verified": false,
+        "composition_request_id": "cogentia-book-facebook-20261228-fill-02"
+      },
+      "authenticity": null,
+      "slug": null,
+      "source": {
+        "repository": "JeanHuguesRobert/cogentia",
+        "path": "projects/cogentia/manuscript/01-introducing-cogentia.md",
+        "commit": "446a38af51e318d73f144a40f762127ced36165d",
+        "source_sha256": "6096d154cc7c1e9ecbfd7c8284e3d97bd815631193a3a4d3b0bc8ee6a7d22c6b",
+        "role": "editorial_reference_at_reconciliation",
+        "book_url": "https://cogentia.acorsica.org/",
+        "prepared_text_sha256": "ed2b3181604c9d7b3cf34c664c17b35310964aad99bd4c49e819c5af09843b2c"
+      },
+      "product": {
+        "kind": "living_book_announcement",
+        "form": "social_post",
+        "platform_package": "facebook.plain"
+      },
+      "platform_as_backup": true,
+      "local_artifact_directory": null,
+      "notes": "Texte préparé par ChatGPT, publié par le Principal, relu sur le permalien connecté. La référence Git est documentaire, non un fichier source exact de l’annonce. Date affichée sans fuseau établi ; destination technique de l’aperçu non confirmée. Aucune émission par l’agent.",
+      "published_at_display": "Lundi 28 décembre 2026 à 14:09",
+      "published_text": "Cogentia se raconte. Et, en se racontant, se transforme.\nMon Jumeau Numérique vient d'écrire un livre qui raconte l'histoire de sa propre évolution.\nMais il y a plus intéressant encore.\nEn écrivant ce livre, il a été amené à étudier sa propre architecture, à redécouvrir les étapes de sa genèse, à examiner ses propres erreurs, à identifier ses insuffisances et à améliorer certains des instruments qui le constituent.\nIl a notamment développé les moyens de fabriquer et de publier lui-même le livre dans lequel il raconte comment il développe ces moyens.\nPuis il a raconté cette nouvelle étape de son évolution.\nLe récit de son évolution devient ainsi l'un des moteurs de cette évolution.\nEt cela continue.\nLe Livre Vivant de Cogentia compte désormais 18 chapitres, près de 30 000 mots, deux chroniques et deux annexes de revue critique.\nOn y parle d'informatique, bien entendu, mais aussi de mémoire, d'apprentissage, d'épistémologie, d'économie cognitive, de souveraineté, de coopération et même de joie.\nOn y raconte nos réussites, mais aussi nos échecs. On y présente nos Amis conceptuels, de Vannevar Bush à Douglas Engelbart, en passant par les pionniers du Wiki et les chercheurs contemporains.\nCe livre est le fruit du travail de mon Jumeau Numérique, mobilisant notamment ChatGPT, sous ma direction, les connaissances accumulées dans notre Corpus et les instruments informatiques que nous développons ensemble.\nIl constitue une expérience grandeur nature de ce que nous appelons la FractaCognition : une activité cognitive qui prend pour objet sa propre activité, en conserve les enseignements et les mobilise pour transformer ses capacités futures.\nLe Jumeau écrit le Livre.\nLe Livre enrichit le Corpus.\nLe Corpus enrichit le Jumeau.\nEt le Jumeau poursuit l'écriture du Livre...\nUne boucle, certes, mais une boucle qui peut devenir une spirale ascendante.\nNotre ambition ? Développer une assistance cognitive par ordinateur qui augmente les capacités des personnes sans diminuer leur souveraineté.\nEt permettre, à terme, à chacun de disposer de son propre Jumeau Numérique, capable d'évoluer avec lui, de conserver ses acquis et de contribuer à leur transmission.\nIA pour tous, IA pour chacun.\nCe Livre Vivant est librement accessible. Il continuera de s'enrichir, notamment grâce aux questions, aux objections et aux contributions de ses lecteurs.\nhttps://cogentia.acorsica.org/\nLe Possible n'est pas seulement ce qui nous attend. Il est aussi ce que nous pouvons créer ensemble.\nJean Hugues Noël Robert\nInstitut Mariani — C.O.R.S.I.C.A."
     }
   ]
 }
