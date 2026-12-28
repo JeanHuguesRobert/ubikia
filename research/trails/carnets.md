@@ -6,6 +6,8 @@ visibility: public
 document_role: trail
 document_kind: guide
 lifecycle_state: working
+update_policy: UP-DERIVED-SOURCE-LOCKED
+reviewed_navigation_revision: "61f8279ab84972abce1f3ac32267034785af87b3"
 date: "2026-12-28"
 last_modified_at: "2026-12-28"
 canonical_url: https://github.com/JeanHuguesRobert/ubikia/blob/main/research/trails/carnets.md
@@ -78,3 +80,9 @@ Commencer par les chemins ci-dessus. Pour une exploration déterministe, utilise
 Citer le permalien de l'article et sa date ; lorsqu'un snapshot sert de preuve, préciser son empreinte et la révision Git du registre. Les chemins de lecture sont des choix éditoriaux et non un classement des vérités. Les sources Git proposées ne sont pas toutes identifiées historiquement. Les compléments contemporains ne sont pas les sources des textes anciens. Suivre les liens vers les Livres Vivants et concepts pour les formulations actuelles.
 
 État de départ : 24 articles recensés dans l'archive chargée, 27 liens interarticles observés après les mises à jour du 28 décembre 2026. La couverture n'est pas certifiée exhaustive. Le [chantier documentaire](https://github.com/JeanHuguesRobert/ubikia/blob/main/publications/substack-fonds-documentaire.md) et les registres gouvernent l'entretien, sans reconstruire ce guide à chaque modification.
+
+## Entretien du parcours
+
+Le guide est vivant, mais les articles datés et les éditions historiques restent distincts. Lorsqu'une nouvelle apparition est réconciliée, ou qu'un article public est révisé, examiner son effet sur les parcours existants. Un changement de graphe ou d'empreinte déclenche un examen, non une réécriture automatique. Le champ `reviewed_navigation_revision` identifie le registre de navigation examiné pour cette version du guide ; il avance après examen motivé, même si aucun changement de rédaction n'est utile. Le catalogue dynamique, lui, projette le registre public courant.
+
+Le contrôle en lecture seule `cli/substack-navigation-audit.py --check-guide` compare le guide, le graphe courant et la version examinée. Il ne consulte pas Substack et ne remplace donc pas la réconciliation des nouvelles apparitions ou des révisions externes. Le suivi éditorial reste dans Ubikia #45 ; pas de minuterie indépendante par article.

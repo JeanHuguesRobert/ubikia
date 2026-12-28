@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdtempSync,writeFileSync,rmSync} from 'node:fs';
+import {mkdtempSync,writeFileSync,rmSync,readFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -24,4 +24,20 @@ test('navigation audit retains one directed relation, distinguishes observed fro
  const removed=run(before,'2026-12-28T05:00:00Z',second);assert.equal(removed.relations[0].status,'previously_observed_missing');assert.equal(removed.relations[0].review_required,true);
  write('proposals',[]);const missing=run([before[1]],'2026-12-28T06:00:00Z',second);assert.equal(missing.relations[0].status,'source_unobserved');assert.equal(missing.posts.length,2);
  }finally{rmSync(dir,{recursive:true,force:true});}
+});
+
+test('guide maintenance reports missing coverage and version drift without rewriting',()=>{
+ const dir=mkdtempSync(join(tmpdir(),'substack-guide-'));
+ try{
+ const paths={guide:join(dir,'guide.md'),current:join(dir,'current.json'),reviewed:join(dir,'reviewed.json')};
+ const pa={id:a,url:urlA,title:'A',body_sha256:sha('a'),coverage:'observed_in_latest_scan'},
+ pb={id:b,url:urlB,title:'B',body_sha256:sha('b'),coverage:'observed_in_latest_scan'};
+ const baseline={schema:'ubikia.substack-navigation-audit/v1',archive_url:origin+'/archive',posts:[pa],relations:[]};
+ writeFileSync(paths.guide,'[A]('+urlA+')');
+ writeFileSync(paths.reviewed,JSON.stringify(baseline));
+ const run=graph=>{writeFileSync(paths.current,JSON.stringify(graph));return JSON.parse(execFileSync('python3',['cli/substack-navigation-audit.py','--check-guide',paths.guide,'--navigation',paths.current,'--reviewed-navigation',paths.reviewed],{encoding:'utf8'}))};
+ assert.equal(run(baseline).review_required,false);
+ const modified={...baseline,posts:[{...pa,body_sha256:sha('changed')},pb],relations:[{from:a,to:b,status:'observed_public'}]};
+ const result=run(modified);assert.deepEqual(result.missing_from_guide,[b]);assert.deepEqual(result.newly_registered,[b]);assert.deepEqual(result.changed_since_review,[a]);assert.deepEqual(result.new_observed_relations,[[a,b]]);assert.equal(result.review_required,true);assert.deepEqual(run(modified),result);assert.equal(readFileSync(paths.guide,'utf8'),'[A]('+urlA+')');
+ }finally{rmSync(dir,{recursive:true,force:true})}
 });

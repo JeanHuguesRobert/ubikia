@@ -690,6 +690,12 @@ drift_check:
 
 ---
 
+### 16 bis. Anticipate updates at derivation time (2026-12-28)
+
+Distinguish a dated historical appearance from a living entry point. Prefer a short stable publication pointing to the maintained guide over a duplicated catalogue that needs republishing. Anticipate the maintenance of the guide itself: source identities, last examined graph, relevant change triggers and continuation of editorial review. A dynamic catalogue reads the current admitted graph; an editorial trail needs a judgment when an article or relation changes. The absence of an update can be a justified result, not a missing act.
+
+The Carnets pilot uses the existing navigation audit in a read-only guide-check mode. The guide's reviewed_navigation_revision pins the graph already examined; compare the current registry against that pin. The check returns coverage and changes, not a decision to rewrite or publish. It is run after reconciliation and can later be consumed by the ordinary corpus maintenance loop. No new scheduler or automatic publication authority. See [Cogentia Update Policy Registry](https://github.com/JeanHuguesRobert/cogentia/blob/main/docs/update-policy-registry.md).
+
 ## 17. Current Practical Rule
 
 At the current stage, a practical rule is:

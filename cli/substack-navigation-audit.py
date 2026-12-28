@@ -139,14 +139,79 @@ def build_audit(snapshot, ledger, proposals=(), previous=None):
         result["updated_at"] = stamp
     return result
 
+def check_guide(guide, navigation, reviewed):
+    """Report coverage and changes since the guide's reviewed graph.
+    A changed fingerprint requests judgment, not automatic rewriting.
+    The inputs are registered observations, not a fresh remote scan.
+    """
+    if any(x.get("schema") != SCHEMA for x in (navigation, reviewed)):
+        raise ValueError("navigation_schema_invalid")
+    if navigation["archive_url"] != reviewed["archive_url"]:
+        raise ValueError("navigation_origin_changed")
+    origin = origin_of(navigation["archive_url"])
+    def index(graph):
+        out = {}
+        for post in graph["posts"]:
+            pid = post["id"]
+            if not ID.fullmatch(pid) or pid in out or canonical(post["url"], origin) != post["url"]:
+                raise ValueError("guide_navigation_identity_invalid")
+            out[pid] = post
+        if len({p["url"] for p in out.values()}) != len(out):
+            raise ValueError("guide_navigation_duplicate_url")
+        return out
+    current, old = index(navigation), index(reviewed)
+    # This pilot reads ordinary inline Markdown HTTP links used in the trail,
+    # not a general Markdown AST or a remote link checker.
+    links = {u for href in re.findall(r"\]\((https://[^\s)]+)\)", guide)
+             if (u := canonical(href, origin))}
+    known = {p["url"] for p in current.values()}
+    missing = sorted(pid for pid,p in current.items() if p["url"] not in links)
+    added = sorted(current.keys() - old.keys())
+    absent = sorted(old.keys() - current.keys())
+    changed = sorted(pid for pid in current.keys() & old.keys()
+                     if any(current[pid].get(k) != old[pid].get(k)
+                            for k in ("body_sha256", "url", "title", "published_at")))
+    def edges(graph):
+        return {(r["from"], r["to"]) for r in graph["relations"]
+                if r.get("status") == "observed_public"}
+    new_edges = sorted(edges(navigation) - edges(reviewed))
+    lost_edges = sorted(edges(reviewed) - edges(navigation))
+    unobserved = sorted(pid for pid,p in current.items()
+                        if p.get("coverage") != "observed_in_latest_scan")
+    unknown = sorted(links - known)
+    return {
+        "schema": "ubikia.substack-guide-check/v1",
+        "scope": "registered_observations_only",
+        "article_count": len(current), "linked_count": len(current)-len(missing),
+        "missing_from_guide": missing, "links_outside_registered_inventory": unknown,
+        "newly_registered": added, "absent_from_current_inventory": absent,
+        "changed_since_review": changed, "new_observed_relations": new_edges,
+        "previous_relations_not_currently_observed": lost_edges,
+        "not_observed_in_latest_scan": unobserved,
+        "review_required": bool(missing or unknown or added or absent or changed
+                                or new_edges or lost_edges or unobserved)
+    }
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--observations", required=True)
-    parser.add_argument("--ledger", required=True)
+    parser.add_argument("--observations")
+    parser.add_argument("--check-guide")
+    parser.add_argument("--navigation")
+    parser.add_argument("--reviewed-navigation")
+    parser.add_argument("--ledger")
     parser.add_argument("--proposals")
     parser.add_argument("--previous")
     args = parser.parse_args()
     read = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
+    if args.check_guide:
+        if not args.navigation or not args.reviewed_navigation or args.observations or args.ledger or args.previous or args.proposals:
+            parser.error("--check-guide requires --navigation and --reviewed-navigation only")
+        print(json.dumps(check_guide(Path(args.check_guide).read_text(encoding="utf-8"),
+                                     read(args.navigation), read(args.reviewed_navigation)),
+                         indent=2, ensure_ascii=False))
+        return
+    if not args.observations or not args.ledger or args.navigation or args.reviewed_navigation:
+        parser.error("--observations and --ledger required for archive audit")
     result = build_audit(read(args.observations), read(args.ledger),
                          read(args.proposals) if args.proposals else (),
                          read(args.previous) if args.previous else None)
