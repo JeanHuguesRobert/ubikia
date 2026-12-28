@@ -161,3 +161,23 @@ Ne pas créer un deuxième candidat lorsque l'identité existe déjà.
 Cette étape est explicite dans la procédure de publication du graphe ; le
 raccordement automatique à un événement COP et l'exécution distribuée du
 Judgment restent des incréments ultérieurs (#116/#266).
+
+
+### Restitution du Judgment sur le guide
+
+Si la conséquence est admise, examiner la version du graphe liée au
+candidat et consigner le Judgment motivé dans Ubikia #45. Publier le
+guide après examen, avec le pin `reviewed_navigation_revision` égal à
+la révision examinée du candidat. Un maintien motivé ne modifie que
+ce pin ; une modification éditoriale implique un changement effectif
+du texte. Depuis Cogentia sur Fracta2 :
+
+```sh
+node scripts/ops/resolve-derived-review.mjs --signal <id-candidat> --expected-ubikia-revision <commit-publie-du-guide> --outcome applied --reason "<motif>" --reviewer "<handler>"
+```
+
+Utiliser `maintained` pour un maintien motivé. Le reçu vérifie l'effet
+publié et la couverture, puis clôture une seule fois dans le registre
+des décisions du Sleep Cycle. Il ne publie ni guide ni article. Si le
+graphe a évolué ou si l'effet n'est pas vérifié, reprendre dans le paquet
+propriétaire ; ne pas clôturer ni avancer arbitrairement la frontière.
