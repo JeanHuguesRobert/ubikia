@@ -689,7 +689,37 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": false,
+      "preparation": {
+        "state": "prepared_not_submitted",
+        "plan": {
+          "schema": "ubikia.substack-revision/v1",
+          "draft_url": "https://jeanhugues.substack.com/publish/post/231107094",
+          "public_url": "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui",
+          "title": "Comportements passif agressif qui entravent la traçabilité des actes",
+          "subtitle": "Pour que l’autonomie n’efface jamais la responsabilité",
+          "published_at": "2026-12-27T15:04:47.793Z",
+          "source": {
+            "repository": "JeanHuguesRobert/barons-Mariani",
+            "path": "research/comportements_passifs_agressifs_traceabilite_blogpost.md",
+            "commit": "14b9dd4d9bda7ad8318e443f16666ac5584faf7f",
+            "source_sha256": "671de294a264dbbe0318dbaa48da5dcf7b0ace9cbbca438d69edf87fee9f1333"
+          },
+          "addition": {
+            "kind": "list_tail",
+            "href": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
+            "label": "L'Opacité Inexcusable",
+            "prefix": "",
+            "suffix": "— le fondement de l’obligation de rendre compte et la présomption d’opacité fautive."
+          },
+          "expected_previous_sha256": "c1b42d1efcc2d160935d7d3b7d49ad9d4d638e05925df78e0822fa6890970b0d",
+          "expected_body_html_sha256": "848d2714765b598e86d9d6317ef61d8e083d100a7c7061a7c1a8f9f759481881"
+        },
+        "editor_snapshot_sha256": "8243cbb2492ffd752c24bb38da7261a71ff25b830c788ade0a0f0a1f55776e34",
+        "saved": true,
+        "public_unchanged": true,
+        "trace": "hct_b4b74b51-c9d3-48a0-9800-7b6e2398cbbf"
+      }
     },
     {
       "id": "substack:231107094->substack:231162851",
