@@ -135,3 +135,29 @@ Le fichier `publications/ledger/substack-navigation.json` est un inventaire de n
 `src/publication/substack-archive.js` observe une apparition publique par son URL et son identifiant, indépendamment de la création d'un brouillon. `reconcileArchivedSubstackPost` remplit un snapshot manquant sous verrou, conserve les reçus antérieurs dans `prior_receipt` et ne substitue jamais un nouveau corps à un corps déjà enregistré. Les sources inconnues restent nulles ; les candidats de provenance versionnés dans l'inventaire ne sont pas des preuves d'identité historique. Le premier corpus de 24 articles a été récupéré sans créer de nouvelle apparition sur la plateforme ; le rejeu ne modifie aucun registre. Voir [le plan du fonds documentaire](../publications/substack-fonds-documentaire.md).
 
 Les révisions d'une apparition récupérée rétrospectivement utilisent `source_role: editorial_complement`. L'API confirme le post existant, non un brouillon historique ; le complément possède sa propre source Git, distincte du texte ancien. La preuve `public_substack_api_existing_post_revision` conserve `post_id`, l'empreinte précédente et l'empreinte résultante, sans `draft_id`. L'entrée d'origine, ses reçus et sa provenance éventuelle restent inchangés. Cette distinction permet aussi les révisions successives d'un article ancien. Aucun relâchement du contrat historique pour les articles dont le brouillon est identifié.
+
+
+### Propagation immédiate après réconciliation publiée (28 décembre 2026)
+
+Après vérification publique, réconciliation des apparitions **et** projection
+du registre de navigation, publier les fichiers concernés par la procédure
+Git habituelle et vérifier la révision publique acquise. Depuis le checkout
+canonique de Cogentia sur Fracta2, invoquer :
+
+```sh
+node scripts/run-corpus-sleep-cycle.js --derived-review-only --admit-derived-review --expected-ubikia-revision <commit-publie> --budget-ms 6000 --json --no-cop-evidence
+```
+
+Le contrôle exige la révision publiée indiquée ; il ne valide pas un WIP
+local et ne consulte pas de nouveau Substack. Il réutilise le contrôle du
+guide et la file de revue du Sleep Cycle. Le reçu indique `admitted`,
+`already_present` ou `not_needed` avec l'identité du candidat éventuel.
+Le handler actif peut poursuivre le Judgment dans Ubikia #45. Un résultat
+différé ou partiel laisse la réconciliation publiée acquise ; le Sleep
+Cycle reprend la conséquence non traitée. Aucune réécriture, publication
+Substack ou avance du pin examiné n'est autorisée par le seul signal.
+Ne pas créer un deuxième candidat lorsque l'identité existe déjà.
+
+Cette étape est explicite dans la procédure de publication du graphe ; le
+raccordement automatique à un événement COP et l'exécution distribuée du
+Judgment restent des incréments ultérieurs (#116/#266).
