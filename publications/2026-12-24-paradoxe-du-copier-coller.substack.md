@@ -125,3 +125,4 @@ Corte, le 24 décembre 2026.
 - [Principal Instrumental Freedom](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/principal_instrumental_freedom.md) — la liberté de choisir ses instruments.
 - [PrivAI](https://privai.acorsica.org/) — la souveraineté cognitive individuelle.
 - [Dossier documentaire de l'expérience](https://github.com/JeanHuguesRobert/operium/issues/75#issuecomment-8028407702) — faits, hypothèses et questions encore ouvertes.
+- [Le double paradoxe de la délégation à l'ère de l'intelligence artificielle](https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation) — le rapprochement entre l'empêchement des agents personnels et les difficultés du contrôle démocratique.
