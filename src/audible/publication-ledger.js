@@ -248,7 +248,9 @@ function recoverSubstackSnapshot(prior, next) {
 function appendObservedRevision(prior, next, plan) {
   const previous = plan?.expected_previous_sha256, expected = plan?.expected_body_html_sha256;
   const digest = /^[a-f0-9]{64}$/;
-  if (!prior || !digest.test(previous||"") || !digest.test(expected||"") || previous===expected ||
+  const retrospective = plan?.source_role==="editorial_complement";
+  const latest = latestPublicationSnapshot(prior);
+  if (!prior || (plan?.source_role!==undefined&&!retrospective) || !digest.test(previous||"") || !digest.test(expected||"") || previous===expected ||
       prior.platform!=="substack" || next.platform!=="substack" ||
       prior.id!==next.id || prior.platform_id!==next.platform_id ||
       prior.url!==next.url || prior.canonical_url!==next.canonical_url ||
@@ -256,16 +258,24 @@ function appendObservedRevision(prior, next, plan) {
       next.status!=="published" || next.visibility!=="public" ||
       prior.published_at!==next.published_at || prior.title!==next.title ||
       (prior.subtitle??"")!==(next.subtitle??"") ||
-      prior.source?.repository!==next.source?.repository || prior.source?.path!==next.source?.path ||
+      (retrospective?
+        (!["public_substack_api_retrospective","public_substack_api_existing_post_revision"].includes(latest.evidence?.type) ||
+         latest.evidence.post_id!==prior.platform_id || next.evidence?.type!=="public_substack_api_existing_post_revision" ||
+         next.evidence.post_id!==prior.platform_id || next.evidence.source_role!=="editorial_complement" ||
+         next.evidence.previous_body_html_sha256!==previous || Object.hasOwn(next.evidence,"draft_id")):
+        (prior.source?.repository!==next.source?.repository || prior.source?.path!==next.source?.path ||
+         latest.evidence?.type!=="public_substack_api_and_bound_draft_id" ||
+         next.evidence?.type!=="public_substack_api_and_bound_draft_id")) ||
+      !/^[\w.-]+\/[\w.-]+$/.test(next.source?.repository||"") ||
+      typeof next.source?.path!=="string" || !next.source.path.endsWith(".md") ||
+      next.source.path.split("/").some(s=>!s||s==="."||s==="..") ||
       !/^[a-f0-9]{40}$/.test(next.source?.commit||"") || !digest.test(next.source?.source_sha256||"") ||
-      next.evidence?.type!=="public_substack_api_and_bound_draft_id" ||
       next.evidence?.remote_verification!=="confirmed" ||
       typeof next.published_html!=="string" || sha256(next.published_html)!==expected ||
       next.evidence.body_html_sha256!==expected)
     throw Error("publication_revision_invalid");
   const history=prior.revisions??[];
   if(!Array.isArray(history))throw Error("publication_revision_history_invalid");
-  const latest=latestPublicationSnapshot(prior);
   if(typeof latest.published_html!=="string"||sha256(latest.published_html)!==latest.evidence?.body_html_sha256)
     throw Error("publication_revision_baseline_invalid");
   const last=history.at(-1);

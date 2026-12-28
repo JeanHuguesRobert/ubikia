@@ -22,3 +22,28 @@ test('recover missing public snapshots without replacing earlier receipts or sou
  const changed=await observe({body_html:'<p>Changed</p>'});await assert.rejects(()=>reconcileArchivedSubstackPost(changed,{ledgerPath}),/snapshot_conflict/);assert.equal(await readFile(ledgerPath,'utf8'),bytes);
  }finally{await rm(dir,{recursive:true,force:true})}
 });
+
+test('historical appearance admits separately sourced complements without inventing draft provenance',async()=>{
+ const {observeSubstackRevision,reconcileSubstackRevision}=await import('../src/publication/substack-observer.js');
+ const {latestPublicationSnapshot}=await import('../src/audible/publication-ledger.js');
+ const sha=s=>createHash('sha256').update(s).digest('hex');
+ const dir=await mkdtemp(join(tmpdir(),'substack-archive-revision-')),ledgerPath=join(dir,'ledger.json');
+ try{
+ const initial=await observe();await reconcileArchivedSubstackPost(initial,{ledgerPath});
+ const source={repository:'owner/repo',path:'complement.md',commit:'a'.repeat(40),source_sha256:'b'.repeat(64)};
+ const after=data.body_html+'<p>New complement</p>';
+ const plan={draft_url:'https://demo.substack.com/publish/post/123',public_url:url,title:data.title,subtitle:data.subtitle,published_at:data.post_date,source,source_role:'editorial_complement',expected_previous_sha256:sha(data.body_html),expected_body_html_sha256:sha(after)};
+ const read=async(p,body)=>observeSubstackRevision(p,url,{fetchImpl:async()=>new Response(JSON.stringify({...data,body_html:body})),now:()=> '2026-12-28T05:00:00Z'});
+ assert.equal((await read(plan,data.body_html)).reason,'revision_not_public');
+ assert.equal((await read(plan,'<p>Unplanned</p>')).reason,'revision_unexpected_content');
+ const v=await read(plan,after);assert.equal(v.status,'verified');assert.equal(v.entry.evidence.draft_id,undefined);
+ assert.equal(v.entry.evidence.type,'public_substack_api_existing_post_revision');
+ assert.equal((await reconcileSubstackRevision(v,{ledgerPath})).changed,true);
+ assert.equal((await reconcileSubstackRevision(v,{ledgerPath})).changed,false);
+ const e=JSON.parse(await readFile(ledgerPath,'utf8')).entries[0];assert.equal(e.source,null);assert.deepEqual(e.evidence,initial.entry.evidence);assert.equal(e.published_html,data.body_html);assert.equal(latestPublicationSnapshot(e).published_html,after);
+ const after2=after+'<p>Other complement</p>',next={...plan,source:{...source,path:'other.md'},expected_previous_sha256:sha(after),expected_body_html_sha256:sha(after2)};
+ assert.equal((await reconcileSubstackRevision(await read(next,after2),{ledgerPath})).entry.revisions.length,2);
+ const bad={...next,expected_body_html_sha256:sha(after2+'!')};await assert.rejects(async()=>reconcileSubstackRevision(await read(bad,after2+'!'),{ledgerPath}),/revision_conflict/);
+ const legacy={...next,source_role:undefined};await assert.rejects(async()=>reconcileSubstackRevision(await read(legacy,after2),{ledgerPath}),/revision_invalid/);
+ }finally{await rm(dir,{recursive:true,force:true})}
+});

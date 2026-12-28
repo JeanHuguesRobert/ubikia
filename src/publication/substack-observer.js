@@ -2,6 +2,7 @@
 // publish, access private drafts, or treat a navigation as a publication.
 import {createHash} from 'node:crypto';
 import {upsertPublicationLedgerEntry} from '../audible/publication-ledger.js';
+import {observeArchivedSubstackPost} from './substack-archive.js';
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const hash=/^[a-f0-9]{64}$/;
 export function validateSubstackObservationPlan(plan){
@@ -53,6 +54,16 @@ export async function observeSubstackPublication(plan,candidate,{fetchImpl=fetch
    platform_as_backup:true,notes:'Publication constatée, non émise par le mécanisme de vérification.'
  }};
 }
+// For an existing historical appearance, identify the public post, not a
+// supposedly recovered original draft. Source is the new complement only.
+export async function observeSubstackRevisionBaseline(plan,options={}){
+ const {id}=validateSubstackObservationPlan(plan);
+ if(typeof plan.public_url!=='string'||substackCandidate(plan,plan.public_url)!==plan.public_url||
+    (plan.source_role!==undefined&&plan.source_role!=='editorial_complement'))throw Error('revision_plan_invalid');
+ if(plan.source_role==='editorial_complement')return observeArchivedSubstackPost({id:'substack:'+id,url:plan.public_url},options);
+ return observeSubstackPublication(plan,plan.public_url,options);
+}
+
 // Explicit update of an existing appearance. Observation alone is not
 // permission to replace a prior snapshot or to claim an unplanned edit.
 export async function observeSubstackRevision(plan,candidate,options={}){
@@ -62,20 +73,27 @@ export async function observeSubstackRevision(plan,candidate,options={}){
     substackCandidate(plan,candidate)!==plan.public_url||
     typeof plan.subtitle!=='string'||typeof plan.published_at!=='string'||
     !Number.isFinite(Date.parse(plan.published_at)))throw Error('revision_plan_invalid');
- const observed=await observeSubstackPublication(plan,candidate,options);
+ const observed=await observeSubstackRevisionBaseline(plan,options);
  if(observed.status!=='verified')return observed;
  const e=observed.entry;
  if(e.title!==plan.title||e.subtitle!==plan.subtitle||e.published_at!==plan.published_at)
   return {status:'waiting',reason:'revision_identity_changed'};
  if(e.evidence.body_html_sha256===previous)return {status:'waiting',reason:'revision_not_public'};
  if(e.evidence.body_html_sha256!==expected)return {status:'waiting',reason:'revision_unexpected_content'};
- return {...observed,entry:{...e,source:{...e.source,relation:'source du complément éditorial attendu ; révision publique vérifiée par empreinte exacte'}},revision:{expected_previous_sha256:previous,expected_body_html_sha256:expected}};
+ const retrospective=plan.source_role==='editorial_complement';
+ return {...observed,entry:{...e,
+   source:{...plan.source,relation:'source du complément éditorial attendu ; révision publique vérifiée par empreinte exacte'},
+   ...(retrospective?{evidence:{...e.evidence,type:'public_substack_api_existing_post_revision',
+     previous_body_html_sha256:previous,source_role:'editorial_complement'}}:{})},
+   revision:{expected_previous_sha256:previous,expected_body_html_sha256:expected,
+     ...(retrospective?{source_role:'editorial_complement'}:{})}};
 }
 
 export async function reconcileSubstackRevision(observation,{ledgerPath}={}){
  if(observation?.status!=='verified'||!observation.revision)throw Error('verified_revision_required');
  const e=observation.entry;
- if(e?.platform!=='substack'||e?.evidence?.type!=='public_substack_api_and_bound_draft_id'||
+ if(e?.platform!=='substack'||e?.evidence?.type!==(observation.revision.source_role==='editorial_complement'?
+    'public_substack_api_existing_post_revision':'public_substack_api_and_bound_draft_id')||
     sha(e.published_html)!==e.evidence.body_html_sha256)throw Error('observation_integrity_invalid');
  return upsertPublicationLedgerEntry(e,{...(ledgerPath?{ledgerPath}:{}),reconcileRevision:observation.revision});
 }
