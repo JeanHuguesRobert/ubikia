@@ -11,8 +11,6 @@
       "body_sha256": "a536fd76b869f57c9310bfbcb0e21d1327536ce960bd915bea4d381d5ad599e9",
       "outgoing_urls": [],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
-      "coverage": "observed_in_latest_scan",
       "source_candidates": [
         {
           "repository": "JeanHuguesRobert/barons-Mariani",
@@ -21,7 +19,9 @@
           "status": "candidate_not_historical_source_verified",
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
-      ]
+      ],
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan"
     },
     {
       "id": "substack:200076733",
@@ -31,8 +31,6 @@
       "body_sha256": "a897bf3aaee658574279ee2f01c6effd1cdfc0985665baf834456bfc9c7b839f",
       "outgoing_urls": [],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
-      "coverage": "observed_in_latest_scan",
       "source_candidates": [
         {
           "repository": "JeanHuguesRobert/barons-Mariani",
@@ -41,7 +39,9 @@
           "status": "candidate_not_historical_source_verified",
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
-      ]
+      ],
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan"
     },
     {
       "id": "substack:200502226",
@@ -51,8 +51,6 @@
       "body_sha256": "43ad6efd6c59b03d68d5037e5c6394a09491519fab75fad0b835b81d0762c905",
       "outgoing_urls": [],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
-      "coverage": "observed_in_latest_scan",
       "source_candidates": [
         {
           "repository": "JeanHuguesRobert/barons-Mariani",
@@ -61,7 +59,9 @@
           "status": "candidate_not_historical_source_verified",
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
-      ]
+      ],
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan"
     },
     {
       "id": "substack:200519604",
@@ -115,8 +115,6 @@
       "body_sha256": "61b75be6d5295da86c77effa094f8d2d97b96ef363e00adc6892b2a379f75231",
       "outgoing_urls": [],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
-      "coverage": "observed_in_latest_scan",
       "source_candidates": [
         {
           "repository": "JeanHuguesRobert/barons-Mariani",
@@ -125,7 +123,9 @@
           "status": "candidate_not_historical_source_verified",
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
-      ]
+      ],
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan"
     },
     {
       "id": "substack:202741221",
@@ -146,8 +146,6 @@
       "body_sha256": "905bb7ec82e68c70bb8270c28031547abc56d419bca4968ac98c6d02dcd982e8",
       "outgoing_urls": [],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
-      "coverage": "observed_in_latest_scan",
       "source_candidates": [
         {
           "repository": "JeanHuguesRobert/barons-Mariani",
@@ -156,7 +154,9 @@
           "status": "candidate_not_historical_source_verified",
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
-      ]
+      ],
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan"
     },
     {
       "id": "substack:206586431",
@@ -166,8 +166,6 @@
       "body_sha256": "0fb90f608403de59d6137bbaa956242935938ad55cd9687b349123c3b8c67838",
       "outgoing_urls": [],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
-      "coverage": "observed_in_latest_scan",
       "source_candidates": [
         {
           "repository": "JeanHuguesRobert/barons-Mariani",
@@ -176,7 +174,9 @@
           "status": "candidate_not_historical_source_verified",
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
-      ]
+      ],
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan"
     },
     {
       "id": "substack:207570774",
@@ -186,8 +186,6 @@
       "body_sha256": "6ddd47fa0a00c975949d3ea6917e6470e1650ef8effe70b479bba4d72a7eb09b",
       "outgoing_urls": [],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
-      "coverage": "observed_in_latest_scan",
       "source_candidates": [
         {
           "repository": "JeanHuguesRobert/barons-Mariani",
@@ -196,7 +194,9 @@
           "status": "candidate_not_historical_source_verified",
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
-      ]
+      ],
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan"
     },
     {
       "id": "substack:219294904",
@@ -206,8 +206,6 @@
       "body_sha256": "0cf410383de1b1acff2c00d67d02703a3bff0de122e6458a089aaf5ca5c493c0",
       "outgoing_urls": [],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
-      "coverage": "observed_in_latest_scan",
       "source_candidates": [
         {
           "repository": "JeanHuguesRobert/barons-Mariani",
@@ -216,7 +214,9 @@
           "status": "candidate_not_historical_source_verified",
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
-      ]
+      ],
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan"
     },
     {
       "id": "substack:222027576",
@@ -237,8 +237,6 @@
       "body_sha256": "d5bfc09742dfd837bb570fffb3f131958aeb493bdba135b0278fa901fd8b1c58",
       "outgoing_urls": [],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
-      "coverage": "observed_in_latest_scan",
       "source_candidates": [
         {
           "repository": "JeanHuguesRobert/barons-Mariani",
@@ -247,7 +245,9 @@
           "status": "candidate_not_historical_source_verified",
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
-      ]
+      ],
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan"
     },
     {
       "id": "substack:223144948",
@@ -314,8 +314,6 @@
       "body_sha256": "5e30c840b9bd9f00083202860d0a069fbb466d836512383a6f32e43e88fd87de",
       "outgoing_urls": [],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:52:50.728Z",
-      "coverage": "observed_in_latest_scan",
       "source_candidates": [
         {
           "repository": "JeanHuguesRobert/barons-Mariani",
@@ -324,7 +322,9 @@
           "status": "candidate_not_historical_source_verified",
           "basis": "publication URL or title and editorial metadata; historical identity not asserted"
         }
-      ]
+      ],
+      "observed_at": "2026-12-28T03:52:50.728Z",
+      "coverage": "observed_in_latest_scan"
     },
     {
       "id": "substack:230737206",
@@ -344,12 +344,13 @@
       "url": "https://jeanhugues.substack.com/p/comportements-passif-agressif-qui",
       "title": "Comportements passif agressif qui entravent la traçabilité des actes",
       "published_at": "2026-12-27T15:04:47.793Z",
-      "body_sha256": "c1b42d1efcc2d160935d7d3b7d49ad9d4d638e05925df78e0822fa6890970b0d",
+      "body_sha256": "848d2714765b598e86d9d6317ef61d8e083d100a7c7061a7c1a8f9f759481881",
       "outgoing_urls": [
-        "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation"
+        "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
+        "https://jeanhugues.substack.com/p/lopacite-inexcusable"
       ],
       "custody": "snapshot_registered",
-      "observed_at": "2026-12-28T03:38:04.288Z",
+      "observed_at": "2026-12-28T04:48:46.305Z",
       "coverage": "observed_in_latest_scan"
     },
     {
@@ -622,7 +623,7 @@
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
       "status": "proposed_missing",
-      "review_required": false
+      "review_required": true
     },
     {
       "id": "substack:230264359->substack:200519604",
@@ -688,10 +689,9 @@
         "target_body_sha256": "832d367d6e3bbddb1234599ecbe665c5cd70b4fd67c3037db02c0544df084d32",
         "proposed_at": "2026-12-28T03:38:04.288Z"
       },
-      "status": "proposed_missing",
-      "review_required": false,
+      "status": "observed_public",
       "preparation": {
-        "state": "prepared_not_submitted",
+        "state": "observed_public",
         "plan": {
           "schema": "ubikia.substack-revision/v1",
           "draft_url": "https://jeanhugues.substack.com/publish/post/231107094",
@@ -718,7 +718,17 @@
         "editor_snapshot_sha256": "8243cbb2492ffd752c24bb38da7261a71ff25b830c788ade0a0f0a1f55776e34",
         "saved": true,
         "public_unchanged": true,
-        "trace": "hct_b4b74b51-c9d3-48a0-9800-7b6e2398cbbf"
+        "trace": "hct_b4b74b51-c9d3-48a0-9800-7b6e2398cbbf",
+        "public_observation": {
+          "body_html_sha256": "848d2714765b598e86d9d6317ef61d8e083d100a7c7061a7c1a8f9f759481881",
+          "remote_updated_at": "2026-12-28T04:47:22.133Z",
+          "observed_at": "2026-12-28T04:48:46.305Z"
+        }
+      },
+      "last_present": {
+        "source_body_sha256": "848d2714765b598e86d9d6317ef61d8e083d100a7c7061a7c1a8f9f759481881",
+        "target_url": "https://jeanhugues.substack.com/p/lopacite-inexcusable",
+        "observed_at": "2026-12-28T04:48:46.305Z"
       }
     },
     {
@@ -727,9 +737,9 @@
       "to": "substack:231162851",
       "status": "observed_public",
       "last_present": {
-        "source_body_sha256": "c1b42d1efcc2d160935d7d3b7d49ad9d4d638e05925df78e0822fa6890970b0d",
+        "source_body_sha256": "848d2714765b598e86d9d6317ef61d8e083d100a7c7061a7c1a8f9f759481881",
         "target_url": "https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation",
-        "observed_at": "2026-12-28T03:38:04.288Z"
+        "observed_at": "2026-12-28T04:48:46.305Z"
       }
     },
     {
@@ -781,5 +791,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-28T03:52:50.728Z"
+  "updated_at": "2026-12-28T04:48:46.305Z"
 }
