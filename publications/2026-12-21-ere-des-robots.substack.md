@@ -327,3 +327,5 @@ Pour approfondir : [la Grille des Quatre Discours](https://github.com/JeanHugues
 La date et l'heure du solstice sont indiquées dans la [lettre d'information du LTE, Observatoire de Paris](https://lettre-info-lte.obspm.fr/html/newsletter.html).
 
 **Suite de cette réflexion (28 décembre 2026) :** [Le double paradoxe de la délégation à l'ère de l'intelligence artificielle](https://jeanhugues.substack.com/p/le-double-paradoxe-de-la-delegation) — du robot personnel empêché à la question de la souveraineté des mandants politiques.
+
+**Retour aux fondements (28 décembre 2026) :** [IA, dignité humaine et pouvoir réel](https://jeanhugues.substack.com/p/ia-dignite-humaine-et-pouvoir-reel) — une réflexion du 3 juin sur les moyens concrets de la souveraineté humaine face aux systèmes qui prétendent la servir.
