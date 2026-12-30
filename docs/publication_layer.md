@@ -11,6 +11,7 @@ title: Ubikia Publication Layer
 author: Jean Hugues Noël Robert
 canonical_url: https://github.com/JeanHuguesRobert/ubikia/blob/main/docs/publication_layer.md
 date: '2026-05-23'
+last_modified_at: '2026-12-30'
 status: draft
 related_documents:
   - ubikia/docs/concepts.md
@@ -162,6 +163,12 @@ It may contain:
 - announcement posts;
 - review checklist;
 - publication status.
+
+### Positive transparency of AI assistance
+
+Apply the [Principal's public communication clarification of 30 December 2026](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/derived_products.md#disclosure-positive-public-communication--principal-clarification-2026-12-30). Preserve actual material AI contributions in source frontmatter and reader-facing presentation. In a standalone blog or newsletter article, include the concise role-specific credit in the rendered body, since platform export may strip frontmatter. Social and other short formats may use a context-appropriate credit or linked editorial presentation. Do not downgrade predominant AI drafting to proofreading or generic assistance, invent human review, or create a ritual warning. During the existing review of the publication package, check that the credit survived rendering or adaptation, along with source links. No new publication permission, automated template or separate gate is created.
+
+Verified local example (30 December 2026): the existing Substack renderer preserved the visible drafting credit in the Memento article at [bea88071](https://github.com/JeanHuguesRobert/barons-Mariani/commit/bea88071e3fc82173e8fb92a724b82de54f5947f), HTML SHA-256 `4e9c2044e643ec97b038c12c7b0882a91806af7a723b239dbf55594412ec8605`; result `not_submitted`. This was a render test, not a Substack publication. Material drafting: ChatGPT GPT-6.2.
 
 ### Example
 
