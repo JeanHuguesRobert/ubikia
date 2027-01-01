@@ -1,6 +1,6 @@
 {
   "schema": "ubikia.publication-ledger.v0.1",
-  "updated_at": "2026-12-30T20:10:47.717Z",
+  "updated_at": "2027-01-01T18:57:05.405Z",
   "notes": [
     "This ledger is the repository-visible memory of publication appearances.",
     "Detailed media binaries remain local under artifacts/ (gitignored).",
@@ -2428,6 +2428,60 @@
       "notes": "Post observé dans le navigateur connecté ; date affichée sans fuseau établi ; aucune émission.",
       "published_at_display": "Mercredi 30 décembre 2026 à 12:07",
       "published_text": "Dans Memento, Christopher Nolan nous raconte l'histoire d'un homme qui ne peut plus former de nouveaux souvenirs.\nEt si ce film nous permettait de mieux comprendre les Agents IA auxquels nous confions progressivement notre Mémoire et nos capacités d'action ?\nComment préserver leur fidélité à nos intentions ? Comment bénéficier de leur puissance sans devenir prisonniers des grandes plateformes ? Et pourquoi faudrait-il avoir honte de se faire assister ?\nNous n'avons pas à choisir entre une intelligence artificielle qui nous domine et l'absence d'intelligence artificielle.\nCet article, dont la rédaction finale doit beaucoup à ChatGPT, présente notre démarche Cogentia.\nNe pas dissimuler l'Assistance. Démontrer l'Autonomie qu'elle procure.\nDe l'amnésie des agents à la souveraineté cognitive : ne pas jeter l'IA avec l'eau du bain\nhttps://jeanhugues.substack.com/.../memento-votre...\n#Capable #Suvranu #ia #aisafety #autonomie #cogentia #jumeaunumérique #privai #souveraineté #transparence #éthique"
+    },
+    {
+      "id": "facebook:pfbid0sZeFYjKLUQN9Tu2c7PbeePNEhHNrAK3QY6ooBqH6G2zKdGGrksupzHaZyPQNxkHSl",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0sZeFYjKLUQN9Tu2c7PbeePNEhHNrAK3QY6ooBqH6G2zKdGGrksupzHaZyPQNxkHSl",
+      "canonical_url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0sZeFYjKLUQN9Tu2c7PbeePNEhHNrAK3QY6ooBqH6G2zKdGGrksupzHaZyPQNxkHSl",
+      "platform_id": "pfbid0sZeFYjKLUQN9Tu2c7PbeePNEhHNrAK3QY6ooBqH6G2zKdGGrksupzHaZyPQNxkHSl",
+      "title": "Bonne année 2027, sous le signe de l’Autonomie de Capacité !",
+      "visibility": "public",
+      "status": "published",
+      "published_at": null,
+      "recorded_at": "2027-01-01T18:57:05.381Z",
+      "recorded_by": "Ubikia — observation de la publication du Principal",
+      "evidence": {
+        "type": "authenticated_browser_bound_public_post_direct_book_announcement",
+        "remote_verification": "confirmed",
+        "published_text_sha256": "f703db1e234a70def317dd408d166a75e42b913de23591f8138119d9323a6467",
+        "public_audience": true,
+        "author_url": "https://www.facebook.com/jeanhuguesrobert",
+        "correlation": "principal_confirmation_and_supplied_permalink",
+        "normalized_text_matches_prepared": true,
+        "prepared_text_sha256": "f03061b9bdb5ef3eadf34fcdfaae1360bc28e1a840368ed23fe9f2708a5be949",
+        "displayed_book_url": "https://cogentia.acorsica.org/",
+        "body_links": [],
+        "preview_title": "Cogentia — Devenir davantage capable",
+        "preview_domain": "j3ztqrzu.com",
+        "preview_destination": null,
+        "preview_destination_verified": false,
+        "composition_request_id": "cogentia-n1-voeux-20270101-restore-v1",
+        "composition_receipt_ref": "cop:event:08c05f63-8ac8-437a-88b2-769ac6a1cd08"
+      },
+      "authenticity": null,
+      "slug": null,
+      "source": {
+        "repository": "JeanHuguesRobert/cogentia",
+        "path": "projects/cogentia/manuscript/01-introducing-cogentia.md",
+        "commit": "9e4445f84edacb817d1ac49bf1c653e9249a1bf2",
+        "source_sha256": "6096d154cc7c1e9ecbfd7c8284e3d97bd815631193a3a4d3b0bc8ee6a7d22c6b",
+        "role": "editorial_reference_at_reconciliation",
+        "book_url": "https://cogentia.acorsica.org/",
+        "prepared_text_sha256": "f03061b9bdb5ef3eadf34fcdfaae1360bc28e1a840368ed23fe9f2708a5be949",
+        "edition_code": "38E-WB8-09C",
+        "release_url": "https://github.com/JeanHuguesRobert/cogentia/releases/tag/living-book/cogentia/2027-01-01-v1"
+      },
+      "product": {
+        "kind": "living_book_announcement",
+        "form": "social_post",
+        "platform_package": "facebook.enriched"
+      },
+      "platform_as_backup": true,
+      "local_artifact_directory": null,
+      "notes": "Texte préparé par ChatGPT, validé et publié par le Principal, relu sur le permalien connecté. La référence Git est documentaire, non un fichier source exact de l’annonce. Date affichée sans fuseau établi ; destination technique de l’aperçu non confirmée. Aucune émission par l’agent.",
+      "published_at_display": "Vendredi 1 janvier 2027 à 19:51",
+      "published_text": "𝗕𝗼𝗻𝗻𝗲 𝗮𝗻𝗻𝗲́𝗲 𝟮𝟬𝟮𝟳, 𝘀𝗼𝘂𝘀 𝗹𝗲 𝘀𝗶𝗴𝗻𝗲 𝗱𝗲 𝗹’𝗔𝘂𝘁𝗼𝗻𝗼𝗺𝗶𝗲 𝗱𝗲 𝗖𝗮𝗽𝗮𝗰𝗶𝘁𝗲́ !\nPour commencer cette nouvelle année, j’ai le plaisir de vous offrir la première édition de 𝗖𝗼𝗴𝗲𝗻𝘁𝗶𝗮, un Livre Vivant consacré à l’assistance cognitive par ordinateur.\n87 pages, 18 chapitres, deux chroniques et deux annexes pour comprendre comment l’intelligence artificielle peut augmenter nos capacités d’agir, d’apprendre, de créer, de coopérer et de transmettre.\nCe livre présente une particularité : il raconte l’histoire d’un système qui participe lui-même à son écriture et à sa propre construction.\nCogentia se construit en utilisant Cogentia.\nCette première édition a été élaborée avec l’assistance intensive de ChatGPT, sous ma direction intellectuelle et éditoriale. Elle constitue en elle-même une illustration de ce que je souhaite développer et rendre accessible à chacun.\nLe numéro 1 est désormais gelé. Le numéro 2 est déjà en préparation. Vous pouvez contribuer à son enrichissement.\nLe livre est librement accessible, gratuitement, en PDF, EPUB et HTML, sous licence Creative Commons.\nhttps://cogentia.acorsica.org/\nJe nous souhaite, pour 2027, non seulement davantage de liberté, mais davantage de 𝗰𝗮𝗽𝗮𝗰𝗶𝘁𝗲́ 𝗲𝗳𝗳𝗲𝗰𝘁𝗶𝘃𝗲 𝗮̀ 𝗲𝘅𝗲𝗿𝗰𝗲𝗿 𝗰𝗲𝘁𝘁𝗲 𝗹𝗶𝗯𝗲𝗿𝘁𝗲́.\nPace è Salute !"
     }
   ]
 }
