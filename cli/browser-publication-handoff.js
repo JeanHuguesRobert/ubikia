@@ -10,7 +10,10 @@ try{
   artifactDirectory:path.resolve(dir),expectedUrl:one("--expected-url"),
   browserInstanceId:one("--browser-instance")||"fracta2-hosted",
   ledgerPath:path.resolve(one("--ledger")||"publications/ledger/publications.json"),
-  source:{repository:one("--source-repo"),path:one("--source-path"),commit:one("--source-commit")}
+  source:one("--source-url")!==undefined
+   ? {kind:"facebook_snapshot",url:one("--source-url"),
+      repository:one("--source-repo"),path:one("--source-path"),commit:one("--source-commit")}
+   : {repository:one("--source-repo"),path:one("--source-path"),commit:one("--source-commit")}
  });
  console.log(JSON.stringify(result,null,2));
 }catch(e){console.error("UBIKIA_HANDOFF_REJECTED "+e.message);process.exitCode=2}

@@ -2,6 +2,7 @@ import path from "node:path";
 import {createHash} from "node:crypto";
 import {createReadStream} from "node:fs";
 import {readFile,realpath,stat} from "node:fs/promises";
+import {facebookCandidate} from "./facebook-observer.js";
 
 /** Read-only handoff from Ubikia's existing reviewed YouTube package.
  * A handoff is NOT a permission to upload, change visibility or publish.
@@ -55,11 +56,21 @@ export async function prepareBrowserPublicationHandoff({
  artifactDirectory,expectedUrl,source,ledgerPath=null,browserInstanceId="fracta2-hosted"
 }={}){
  const target=validYouTubeTarget(expectedUrl);
+ const isFacebook=source?.kind==="facebook_snapshot";
  const {repository,path:sourcePath,commit}=source||{};
+ if(isFacebook){
+  let url;try{url=new URL(source.url)}catch{throw Error("INVALID_FACEBOOK_SOURCE_PERMALINK")}
+  const author=url.pathname.split("/")[1];
+  if(!/^[A-Za-z0-9.]+$/.test(author||"")||
+    facebookCandidate({author_url:"https://www.facebook.com/"+author},source.url)!==source.url||
+    repository!==undefined||sourcePath!==undefined||commit!==undefined)
+   throw Error("INVALID_FACEBOOK_SOURCE_PERMALINK");
+ }else{
  if(typeof repository!=="string"||!/^[-\w]+\/[-\w.]+$/.test(repository)||
    typeof sourcePath!=="string"||!sourcePath||path.isAbsolute(sourcePath)||
    sourcePath.includes("..")||sourcePath.includes("\\")||
    !sha40.test(commit||""))throw Error("PINNED_SOURCE_IDENTITY_REQUIRED");
+ }
  if(!/^[\w.-]+$/.test(browserInstanceId))throw Error("INVALID_BROWSER_INSTANCE_ID");
  const root=await realpath(artifactDirectory);
  const [pkg,manifest,review,ledger]=await Promise.all([
@@ -92,6 +103,17 @@ export async function prepareBrowserPublicationHandoff({
  if(!sha256.test(manifest.source_sha256||"")||
    pkg.provenance?.source_sha256!==manifest.source_sha256)
    throw Error("SOURCE_HASH_PROVENANCE_MISMATCH");
+ let sourceIdentity={repository,path:sourcePath,commit,sha256:manifest.source_sha256,git_object_verified:false};
+ if(isFacebook){
+  if(pkg.source_url!==source.url)throw Error("FACEBOOK_SOURCE_URL_MISMATCH");
+  const snapshot=await verifiedAsset(root,"source.md");
+  if(snapshot.sha256!==manifest.source_sha256||snapshot.sha256!==review.source_sha256)
+   throw Error("SOURCE_SNAPSHOT_HASH_MISMATCH");
+  if(manifest.spoken_text_sha256!==spoken.sha256||pkg.provenance.spoken_text_sha256!==spoken.sha256)
+   throw Error("RENDERED_TRANSCRIPT_HASH_MISMATCH");
+  sourceIdentity={kind:"facebook_snapshot",url:source.url,snapshot_file:"source.md",
+   sha256:snapshot.sha256,snapshot_hash_verified:true,remote_source_verified:false};
+ }
  if(typeof pkg.title!=="string"||!pkg.title.trim()||
    typeof pkg.description!=="string"||!pkg.description.trim())
    throw Error("REVIEWED_METADATA_REQUIRED");
@@ -108,7 +130,7 @@ export async function prepareBrowserPublicationHandoff({
   publication_performed:false,remote_draft_created:false,
   target:{platform:"youtube",expected_url:target,browser_instance_id:browserInstanceId,
    required_origin:"https://studio.youtube.com"},
-  source:{repository,path:sourcePath,commit,sha256:manifest.source_sha256,git_object_verified:false},
+  source:sourceIdentity,
   reviewed:{reviewer:review.reviewer,transcript_sha256:spoken.sha256,
    transcript_file:"spoken.reviewed.md"},
   media:{path:media.file,sha256:media.sha256,bytes:media.bytes,mime_type:"video/mp4",path_scope:"planner_host_only"},

@@ -106,3 +106,38 @@ test("replays real Marche du Soleil ledger evidence without contacting YouTube o
  assert.equal(entry.source?.commit,"ffb00c3275f344af18084c5b7d0c192fd86e7e70");
  assert.equal(await readFile(sourcePath,"utf8"),before);
 });
+
+test("Facebook-origin handoff verifies snapshot, permalink and rendered narration without inventing a Git commit",async t=>{
+ const f=await fixture(t);
+ const url="https://www.facebook.com/author/posts/pfbidExample123";
+ const source={kind:"facebook_snapshot",url};
+ const args={artifactDirectory:f.root,expectedUrl:studio,source,ledgerPath:f.ledgerPath};
+ const speechHash=sha(await readFile(path.join(f.root,"spoken.reviewed.md")));
+ await writeFile(path.join(f.root,"source.md"),"example source");
+ const manifest={...f.manifest,spoken_text_sha256:speechHash};
+ const pkg={...f.pkg,source_url:url,provenance:{...f.pkg.provenance,spoken_text_sha256:speechHash}};
+ await json(path.join(f.root,"manifest.json"),manifest);
+ await json(path.join(f.root,"youtube-package.json"),pkg);
+ const plan=await prepareBrowserPublicationHandoff(args);
+ assert.equal(plan.source.kind,"facebook_snapshot");
+ assert.equal(plan.source.url,url);
+ assert.equal(plan.source.sha256,f.manifest.source_sha256);
+ assert.equal(plan.source.snapshot_hash_verified,true);
+ assert.equal(plan.source.remote_source_verified,false);
+ assert.equal(plan.source.commit,undefined);
+ assert.equal(plan.publication_performed,false);
+ const cli=spawnSync(process.execPath,["cli/browser-publication-handoff.js",
+  "--artifact",f.root,"--expected-url",studio,"--source-url",url,"--ledger",f.ledgerPath],
+  {cwd:path.resolve(import.meta.dirname,".."),encoding:"utf8",timeout:11000});
+ assert.equal(cli.status,0,cli.stderr);
+ assert.equal(JSON.parse(cli.stdout).source.snapshot_hash_verified,true);
+ await assert.rejects(prepareBrowserPublicationHandoff({...args,source:{...source,url:url+"?utm_source=x"}}),/INVALID_FACEBOOK_SOURCE_PERMALINK/);
+ await assert.rejects(prepareBrowserPublicationHandoff({...args,source:{...source,url:"https://example.org/author/posts/pfbidExample123"}}),/INVALID_FACEBOOK_SOURCE_PERMALINK/);
+ await assert.rejects(prepareBrowserPublicationHandoff({...args,source:{...source,commit:"0".repeat(40)}}),/INVALID_FACEBOOK_SOURCE_PERMALINK/);
+ await assert.rejects(prepareBrowserPublicationHandoff({...args,source:{...source,url:url+"2"}}),/FACEBOOK_SOURCE_URL_MISMATCH/);
+ await writeFile(path.join(f.root,"source.md"),"modified source");
+ await assert.rejects(prepareBrowserPublicationHandoff(args),/SOURCE_SNAPSHOT_HASH_MISMATCH/);
+ await writeFile(path.join(f.root,"source.md"),"example source");
+ await json(path.join(f.root,"manifest.json"),{...manifest,spoken_text_sha256:"0".repeat(64)});
+ await assert.rejects(prepareBrowserPublicationHandoff(args),/RENDERED_TRANSCRIPT_HASH_MISMATCH/);
+});
