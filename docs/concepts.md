@@ -468,7 +468,47 @@ Ubikia derives. It does not betray.
 
 ---
 
-## 17. Ubikia
+## 18. General Capability Principle
+
+A **general capability** is an executable capacity that can serve multiple tasks through composition rather than a single platform-specific or chore-specific interface.
+
+The preferred design order is:
+
+```text
+general capability
+  ↓
+composition
+  ↓
+specialized adapter or convenience capability
+```
+
+A specialized capability should be introduced only when it provides a concrete guarantee, simplicity, observability, performance, or boundary that composition of existing general capabilities does not provide sufficiently.
+
+### Rule
+
+Prefer general, composable, observable capabilities before creating or depending on specialized ones. Treat adapters and connectors as projections or conveniences over capabilities, not automatically as the system's fundamental primitives.
+
+### Agent decision test
+
+Before creating or selecting a specialized tool, ask:
+
+> Is there already a more general capability that can perform this operation, possibly by composition?
+
+If yes, use or improve the general path unless the specialized path provides a demonstrated material advantage.
+
+### Reality Evidence
+
+The Substack publication Reality Test of 2 January 2027 (`JeanHuguesRobert/ubikia#50`) and its generalization in `#42` provide a concrete case.
+
+For GitHub, the standard connector exposed a narrower contract that did not cover the required Issue-comment operation as used in the test. The general Fracta2 execution capability combined with the native `gh` CLI did cover it, with immediate post-write verification through `gh api`. The general path therefore proved more usable for this operation without creating a new GitHub-specific capability.
+
+For Substack, the same test showed a different layer of the principle: the browser's general authenticated interaction and file-upload capabilities were sufficient to produce a native video Note. The remaining defect was not absence of a specialized “publish Note” primitive, but insufficient persistence and recoverability of the composed publication state.
+
+The lesson is therefore not “build better connectors” by default. It is “identify and strengthen the general primitives, their composition, and the durable state between them.”
+
+---
+
+## 19. Ubikia
 
 **Ubikia** is the publication layer.
 
@@ -483,37 +523,37 @@ Ubikia serves the corpus. It must not capture it.
 
 ---
 
-## 19. Capture Risks
+## 20. Capture Risks
 
-### 18.1 Form Capture
+### 20.1 Form Capture
 
 A form becomes dominant and reshapes the source.
 
 Example: the academic paper becomes treated as the source.
 
-### 18.2 Platform Capture
+### 20.2 Platform Capture
 
 A platform rewards a style that distorts the source.
 
 Example: a Facebook post becomes more polarizing than the source.
 
-### 18.3 Persona Capture
+### 20.3 Persona Capture
 
 A persona dominates all scenes.
 
 Example: the campaign persona contaminates academic writing.
 
-### 18.4 Manual Drift
+### 20.4 Manual Drift
 
 Multiple manually edited platform versions become inconsistent.
 
-### 18.5 Agentic Drift
+### 20.5 Agentic Drift
 
 A publication layer optimizes for reach, engagement, or convenience instead of fidelity.
 
 ---
 
-## 20. Minimal Workflow Vocabulary
+## 21. Minimal Workflow Vocabulary
 
 ```text
 select_source
@@ -534,7 +574,7 @@ These verbs may later become CLI commands or internal function names.
 
 ---
 
-## 21. Closing Formula
+## 22. Closing Formula
 
 The corpus carries the substance.
 
