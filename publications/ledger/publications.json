@@ -1,6 +1,6 @@
 {
   "schema": "ubikia.publication-ledger.v0.1",
-  "updated_at": "2027-01-01T18:57:05.405Z",
+  "updated_at": "2027-01-02T13:12:59.278Z",
   "notes": [
     "This ledger is the repository-visible memory of publication appearances.",
     "Detailed media binaries remain local under artifacts/ (gitignored).",
@@ -2482,6 +2482,54 @@
       "notes": "Texte préparé par ChatGPT, validé et publié par le Principal, relu sur le permalien connecté. La référence Git est documentaire, non un fichier source exact de l’annonce. Date affichée sans fuseau établi ; destination technique de l’aperçu non confirmée. Aucune émission par l’agent.",
       "published_at_display": "Vendredi 1 janvier 2027 à 19:51",
       "published_text": "𝗕𝗼𝗻𝗻𝗲 𝗮𝗻𝗻𝗲́𝗲 𝟮𝟬𝟮𝟳, 𝘀𝗼𝘂𝘀 𝗹𝗲 𝘀𝗶𝗴𝗻𝗲 𝗱𝗲 𝗹’𝗔𝘂𝘁𝗼𝗻𝗼𝗺𝗶𝗲 𝗱𝗲 𝗖𝗮𝗽𝗮𝗰𝗶𝘁𝗲́ !\nPour commencer cette nouvelle année, j’ai le plaisir de vous offrir la première édition de 𝗖𝗼𝗴𝗲𝗻𝘁𝗶𝗮, un Livre Vivant consacré à l’assistance cognitive par ordinateur.\n87 pages, 18 chapitres, deux chroniques et deux annexes pour comprendre comment l’intelligence artificielle peut augmenter nos capacités d’agir, d’apprendre, de créer, de coopérer et de transmettre.\nCe livre présente une particularité : il raconte l’histoire d’un système qui participe lui-même à son écriture et à sa propre construction.\nCogentia se construit en utilisant Cogentia.\nCette première édition a été élaborée avec l’assistance intensive de ChatGPT, sous ma direction intellectuelle et éditoriale. Elle constitue en elle-même une illustration de ce que je souhaite développer et rendre accessible à chacun.\nLe numéro 1 est désormais gelé. Le numéro 2 est déjà en préparation. Vous pouvez contribuer à son enrichissement.\nLe livre est librement accessible, gratuitement, en PDF, EPUB et HTML, sous licence Creative Commons.\nhttps://cogentia.acorsica.org/\nJe nous souhaite, pour 2027, non seulement davantage de liberté, mais davantage de 𝗰𝗮𝗽𝗮𝗰𝗶𝘁𝗲́ 𝗲𝗳𝗳𝗲𝗰𝘁𝗶𝘃𝗲 𝗮̀ 𝗲𝘅𝗲𝗿𝗰𝗲𝗿 𝗰𝗲𝘁𝘁𝗲 𝗹𝗶𝗯𝗲𝗿𝘁𝗲́.\nPace è Salute !"
+    },
+    {
+      "id": "youtube:SzmCx220tCc",
+      "platform": "youtube",
+      "url": "https://youtu.be/SzmCx220tCc",
+      "canonical_url": "https://www.youtube.com/watch?v=SzmCx220tCc",
+      "platform_id": "SzmCx220tCc",
+      "title": "YanUg — Cogentia et le tsunami de l’intelligence artificielle",
+      "visibility": "public",
+      "status": "published",
+      "published_at": "2027-01-02T13:11:07.000Z",
+      "recorded_at": "2027-01-02T13:12:59.256Z",
+      "recorded_by": "Agent ChatGPT / Ubikia pour Jean Hugues Noël Robert",
+      "evidence": {
+        "type": "principal_supplied_url_and_public_oembed_atom",
+        "remote_verification": "confirmed",
+        "channel_id": "UCkKakpGogpj5MvFjwbm8zEw",
+        "video_id": "SzmCx220tCc",
+        "youtube_handle": "@JeanHuguesRobert",
+        "public_atom_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkKakpGogpj5MvFjwbm8zEw",
+        "public_atom_published_at": "2027-01-02T13:11:07.000Z",
+        "public_oembed_http": 200,
+        "observed_at": "2027-01-02T13:12:59.258Z",
+        "video_sha256": "237d2b56f9a43e3e5e9de501481ba048390111206b807d30f70cfc47e71f60cc",
+        "remote_media_hash_verified": false,
+        "prepublication_draft_binding_observed": false,
+        "publication_gesture": "manual_by_principal"
+      },
+      "authenticity": {
+        "authenticity_risk": "unknown",
+        "disclosure_required": null,
+        "disclosure_text": null,
+        "human_editorial_review": "pending",
+        "responsible_publisher": null
+      },
+      "slug": "yanug-2027-01-01",
+      "source": {
+        "article_url": "https://www.facebook.com/jeanhuguesrobert/posts/pfbid0WphBxLupUxfxpFrU6mjpmiPR6mhkVMT4YB1Nj8esmtYNGnccgWSjVxHba6dAKk4Pl",
+        "source_sha256": "3e05982373c13ebcafb96b83b8044068e045fdebb5e8ba56535caf335229ffd6"
+      },
+      "product": {
+        "kind": "audiovisual_essay",
+        "form": "spoken_essay_script",
+        "platform_package": "youtube"
+      },
+      "platform_as_backup": true,
+      "local_artifact_directory": null,
+      "notes": "Publication manuelle par le Principal, URL communiquée après téléversement. Titre et description observés dans le flux public. Voix synthétique et contribution ChatGPT déclarées dans la description. Pas de liaison Studio avant le geste ; empreinte locale vérifiée, pas les octets transcodés."
     }
   ]
 }
