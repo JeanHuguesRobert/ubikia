@@ -1,6 +1,6 @@
 {
   "schema": "ubikia.publication-ledger.v0.1",
-  "updated_at": "2027-01-02T17:17:18.556Z",
+  "updated_at": "2027-01-02T20:28:20.604Z",
   "notes": [
     "This ledger is the repository-visible memory of publication appearances.",
     "Detailed media binaries remain local under artifacts/ (gitignored).",
@@ -2590,6 +2590,58 @@
       "local_artifact_directory": null,
       "notes": "Public Note observed independently; no publication performed by observer.",
       "published_text": "YanUg — Cogentia et le tsunami de l’intelligence artificielle\n\nVingt ans après la création du YanUg, les IA en proposent désormais des variations thématiques.\n\nLe YanUg Cogentia symbolise le Jumeau Numérique Personnel et l’augmentation des capacités humaines. Une réflexion sur 2027 et le tsunami cognitif.\n\nDécouvrir Cogentia : https://cogentia.fractavolta.com/\n\nTexte original : Jean Hugues Noël Robert. Adaptation orale et illustration : ChatGPT, sous la direction éditoriale de l’auteur. Narration en voix synthétique. Production audiovisuelle : Ubikia Audible."
+    },
+    {
+      "id": "facebook:pfbid0gPUuUNF8H9sYgdgAUhmR7Bppi9YuXeqNggeJJeeFydgxcsMcT7HC4vLa7XoBNACRl",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/institutmariani/posts/pfbid0gPUuUNF8H9sYgdgAUhmR7Bppi9YuXeqNggeJJeeFydgxcsMcT7HC4vLa7XoBNACRl",
+      "canonical_url": "https://www.facebook.com/institutmariani/posts/pfbid0gPUuUNF8H9sYgdgAUhmR7Bppi9YuXeqNggeJJeeFydgxcsMcT7HC4vLa7XoBNACRl",
+      "platform_id": "pfbid0gPUuUNF8H9sYgdgAUhmR7Bppi9YuXeqNggeJJeeFydgxcsMcT7HC4vLa7XoBNACRl",
+      "title": "Faire connaître C.O.R.S.I.C.A. pour 5 centimes ?",
+      "visibility": "public",
+      "status": "published",
+      "published_at": null,
+      "recorded_at": "2027-01-02T20:28:20.592Z",
+      "recorded_by": "Ubikia — observation de publication du Principal",
+      "evidence": {
+        "type": "authenticated_browser_native_page_post",
+        "remote_verification": "confirmed",
+        "published_text_sha256": "bec31bf9b351e1eb1eeec0dee89a4d9c22407102a64560aa7c6d8097d7bddf6d",
+        "author_url": "https://www.facebook.com/institutmariani",
+        "public_audience": true,
+        "correlation": "principal_reported_permalink_independently_observed",
+        "pdf_destination": "https://acorsica.org/assets/yanug-autocollants-a4.pdf",
+        "illustration_observed": {
+          "width": 509,
+          "height": 720,
+          "exact_file_hash_verified": false
+        },
+        "principal_attestation": {
+          "publication_gesture": true,
+          "added_call_button": true,
+          "call_button_independently_observed": false
+        }
+      },
+      "authenticity": null,
+      "slug": null,
+      "source": null,
+      "product": {
+        "kind": "social_post",
+        "form": "native_page_post",
+        "platform_package": "facebook",
+        "media_source": {
+          "repository": "acorsica/acorsica.org",
+          "path": "assets/yanug-autocollants-a4.pdf",
+          "commit": "f6c65e0063cb0bfac5a20cd69072b5dab75552fd",
+          "sha256": "dd70f95e34583dd8b23264454703da53bafe4157c7ede4d4be74664dead7db00",
+          "url": "https://acorsica.org/assets/yanug-autocollants-a4.pdf",
+          "role": "printable_source_of_illustration"
+        }
+      },
+      "platform_as_backup": true,
+      "local_artifact_directory": null,
+      "notes": "Assistance Graduée : préparation du texte et du média par agent, ajout manuel du média et publication par le Principal ; bouton téléphonique déclaré par le Principal, non retrouvé dans la vue observée. Pas de date de publication exacte déduite. Texte observé conservé avec hashtags. Source textuelle initiale non versionnée ; PDF référencé comme source de l’illustration, non du texte.",
+      "published_text": "Faire connaître C.O.R.S.I.C.A. pour 5 centimes ?\nDapoi 1995, notre association expérimente de nouvelles façons de réunir des compétences et de les faire coopérer.\nAujourd'hui, nous avons imaginé un petit objet qui relie le monde physique au monde numérique : un autocollant permettant d'accéder directement à https://acorsica.org/\nNous avons intégré notre YanUg dans un QR Code, en noir et blanc. Un petit visage apparaît dans ce qui ressemble, à première vue, à du bruit informatique. Le résultat a quelque chose d'artisanal. Et c'est honnête : nous sommes des artisans !\nPuis nous avons joué avec la Fractalité : une seule planche A4, 20 autocollants, quatre tailles, depuis la porte ou la boîte aux lettres jusqu'au format d'un timbre-poste. Même identité, même fonction, à toutes les échelles.\nCoût prévu : 1 euro la planche, soit 5 centimes par autocollant en moyenne.\nLes 20 QR Codes ont été décodés avec succès lors de nos essais numériques. Il reste à les éprouver dans le monde réel : impression, photocopies, usure, intempéries…\nUn petit exemple de ce que nous cherchons à faire à l'Institut Mariani : mettre la technologie au service de l'Autonomie de Capacité, avec le moins de moyens possible.\nEt si vous deveniez, à votre tour, un petit foyer de diffusion ? Téléchargez librement la planche A4 (20 autocollants pour environ 1 euro), imprimez-la et partagez les autocollants autour de vous !\nhttps://acorsica.org/assets/yanug-autocollants-a4.pdf\nConception, expérimentation et rédaction menées avec l'assistance intensive de ChatGPT, sous la direction de Jean Hugues Noël Robert.\n#Capable #Suvranu"
     }
   ]
 }
