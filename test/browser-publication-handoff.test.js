@@ -42,7 +42,7 @@ test("prepare-only handoff hashes media, preserves author review and separates b
  const before=await readFile(path.join(f.root,"youtube-package.json"));
  const plan=await prepareBrowserPublicationHandoff({artifactDirectory:f.root,expectedUrl:studio,
   source,ledgerPath:f.ledgerPath});
- assert.equal(plan.status,"prepared_for_dom_binding_and_act_specific_approval");
+ assert.equal(plan.status,"prepared_for_dom_binding_and_admission");
  assert.equal(plan.publication_performed,false);
  assert.equal(plan.remote_draft_created,false);
  assert.equal(plan.media.sha256,f.mediaHash);
@@ -50,7 +50,10 @@ test("prepare-only handoff hashes media, preserves author review and separates b
  assert.equal(plan.metadata.visibility_intent,"public");
  assert.equal(plan.metadata.initial_visibility,"private");
  assert.equal(plan.navigation.upload_file_index,null);
- assert.equal(plan.authority.publication,"separate_act_specific_approval_required");
+ assert.equal(plan.authority.external_upload,"effective_mandate_admission_required");
+ assert.equal(plan.authority.publication,"principal_gesture_by_default");
+ assert.equal(plan.authority.exceptional_agent_publication,"effective_specific_delegation_required");
+ assert.equal(plan.authority.implicit_publish,false);
  assert.deepEqual(await readFile(path.join(f.root,"youtube-package.json")),before);
  const cli=spawnSync(process.execPath,["cli/browser-publication-handoff.js",
    "--artifact",f.root,"--expected-url",studio,"--source-repo",source.repository,

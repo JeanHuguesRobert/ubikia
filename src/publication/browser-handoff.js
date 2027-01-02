@@ -6,7 +6,7 @@ import {facebookCandidate} from "./facebook-observer.js";
 
 /** Read-only handoff from Ubikia's existing reviewed YouTube package.
  * A handoff is NOT a permission to upload, change visibility or publish.
- * The browser's tab/DOM mapping and a specific external action grant are
+ * The browser's tab/DOM mapping and effective mandate admission are
  * intentionally resolved later, at the actual site.
  */
 const youtubeHost = new Set(["studio.youtube.com"]);
@@ -126,7 +126,7 @@ export async function prepareBrowserPublicationHandoff({
  }
  return {
   schema:"ubikia.browser-publication-handoff.v1",
-  status:"prepared_for_dom_binding_and_act_specific_approval",
+  status:"prepared_for_dom_binding_and_admission",
   publication_performed:false,remote_draft_created:false,
   target:{platform:"youtube",expected_url:target,browser_instance_id:browserInstanceId,
    required_origin:"https://studio.youtube.com"},
@@ -146,11 +146,12 @@ export async function prepareBrowserPublicationHandoff({
    account_identity_required:true,target_url_recheck_required:true,
    same_host_file_access_required:true
   },
-  authority:{external_upload:"act_specific_approval_required",
-   publication:"separate_act_specific_approval_required",
+  authority:{external_upload:"effective_mandate_admission_required",
+   publication:"principal_gesture_by_default",
+   exceptional_agent_publication:"effective_specific_delegation_required",
    implicit_publish:false},
   expected_receipts:["COP effect receipt","browser FileList bytes and read proof",
-   "platform provider status / stable video id","explicit visibility and author confirmation",
+   "platform provider status / stable video id","observed publication gesture and independently verified visibility",
    "verified-ledger upsert via existing Ubikia record command"],
   ledger:{already_published:false,registration_performed:false}
  };

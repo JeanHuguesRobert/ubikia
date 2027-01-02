@@ -24,7 +24,7 @@ Finish the existing Ubikia steps: finalize spoken review, render audio, create v
 - manifest.json, youtube-package.json, review.json, spoken.reviewed.md;
 - the actual .mp4 referenced by both manifest and package;
 - nonempty title and description;
-- a pinned source repository/path/40-digit commit supplied by the responsible project;
+- a pinned source repository/path/40-digit commit, or an exact Facebook permalink and verified local source snapshot;
 - an existing upload account session on the correct hosted browser.
 
 An incomplete, unreviewed, missing or altered package is refused. The CLI hashes the actual MP4 and reviewed transcript; checks their hashes against recorded manifests; and checks the publication ledger for a matching previously published video hash. The review source commit is recorded but not independently fetched or cryptographically verified by the CLI. A separate Git source preflight establishes that provenance if needed.
@@ -52,14 +52,14 @@ The file path in the handoff is the **planner host** path. If the prepared MP4 l
 1. Verify the authenticated account/channel, tab identity and exact current URL using the Navigation Assistant. If the URL changes, return to the handoff source and review it.
 2. Inspect the actual DOM and bind the title, description, file input and any other required platform controls. There are deliberately **no stored field indexes**, because platform forms change.
 3. Apply browser.form.fill only under its existing COP form mandate, with contenteditable where appropriate.
-4. For browser.form.upload, independently request the standing COP selection authority on the exact file path, URL and tab. A successful FileList read proves selection and access; it is **not proof that the platform uploaded or published** the file.
-5. Collect the platform-specific processing state and immutable video ID/URL. A separate, explicit, specific publishing decision is still needed before changing public visibility or submitting anything that engages the publisher.
+4. For browser.form.upload, verify the existing effective COP selection mandate and admit the exact file path, URL and tab under it. A covered upload does not require another human approval. A successful FileList read proves selection and access; it is **not proof that the platform uploaded or published** the file.
+5. Collect the platform-specific processing state and immutable video ID/URL. Prepare the complete interface for the Principal’s final publication gesture. Keep preparatory navigation and editing separate from public dissemination. The ordinary workflow reserves the publication gesture to the Principal; an exceptional agent publication requires an effective specific delegation covering it, not just a review of the media. Do not ask the Principal to repeat a publishing decision already made.
 
 The prepare-only plan never confers authority or calls John. The browser agent binds the proposed operations to live, verified page fields at execution time and produces its own COP receipts.
 
 ## After an observed publication
 
-Only after independent platform evidence and human confirmation, use the **existing** Ubikia recording path:
+After the Principal’s publication gesture, observe the resulting appearance and independently verify the platform evidence; use the **existing** Ubikia recording path. Do not require a second human confirmation merely to observe or reconcile a verified publication:
 
     npm run audible:record:youtube -- \
       artifacts/audible/your-reviewed-episode \
@@ -80,4 +80,18 @@ A fresh handoff of that existing package must fail with PACKAGE_NOT_PREPUBLICATI
 
     npm test
 
-The suite verifies hash mismatch rejection, prior-publication detection, review enforcement, exact Studio origin binding, refusal of unsafe file paths, the CLI prepare-only boundary, Windows-style absolute cover paths and read-only ledger replay. The first live publication through this new handoff awaits a separately authorized **specific content and destination**, not another infrastructure feature.
+The suite verifies hash mismatch rejection, prior-publication detection, review enforcement, exact Studio origin binding, refusal of unsafe file paths, the CLI prepare-only boundary, Windows-style absolute cover paths and read-only ledger replay. The ordinary acceptance target is fully prepared content and interface, one Principal publication gesture, then automatic observation and reconciliation. The YanUg Reality Test has qualified control recognition but not yet admitted all preparatory clicks; see the linked #45 checkpoint and Cogentia #285. Exceptional agent publication is a separate authority question, not a prerequisite to this workflow.
+
+## Principal clarification — 2 January 2027
+
+The Principal explicitly prefers the ordinary manual final publication
+gesture, provided the preparation and post-publication processing are
+largely automated. This confirms the 20 December extension of #45:
+prepare / compose / Principal gesture / observe / reconcile. The actual
+John v15 standing scope permits governed file selection, excludes public
+publication, and its document-consultation navigation purpose does not
+yet cover the preparatory clicks. The latter is the concrete capability
+and admission gap to resolve with Cogentia #285, not a reason to require
+agent authority to publish. A specifically commissioned exceptional
+publication must be independently admitted under an effective delegation;
+no live exceptional YouTube publication route is established by this note.
