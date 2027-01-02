@@ -105,3 +105,41 @@ export async function reconcileSubstackObservation(observation,{ledgerPath}={}){
     sha(e.published_html)!==e.evidence.body_html_sha256)throw Error('observation_integrity_invalid');
  return upsertPublicationLedgerEntry(e,{...(ledgerPath?{ledgerPath}:{}),reconcileObserved:true});
 }
+
+// Notes are public social appearances, not newsletter articles or drafts.
+// Correlate the public structured metadata with the exact feed comment.
+export async function observeSubstackNote({url,account_id},{fetchImpl=fetch,now=()=>new Date().toISOString()}={}){
+ const u=new URL(url),m=u.pathname.match(/^\/(?:profile\/(\d+)-[a-z0-9-]+|@[a-zA-Z0-9_-]+)\/note\/(c-[1-9][0-9]*)$/);
+ const account=String(account_id??'');
+ if(u.origin!=='https://substack.com'||u.username||u.password||u.search||u.hash||!m||!/^\d+$/.test(account)||(m[1]&&m[1]!==account))throw Error('note_locator_invalid');
+ const id=m[2],numeric=id.slice(2);
+ const r=await fetchImpl(u.href,{method:'GET',redirect:'error',headers:{Accept:'text/html'},signal:AbortSignal.timeout(10000)});
+ if(!r.ok)return {status:'waiting',reason:'note_http_'+r.status};
+ const raw=await r.text();if(raw.length>2_000_000)throw Error('note_response_too_large');
+ const structured=raw.match(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/);
+ const preload=raw.match(/<script\b[^>]*id="preloads-json"[^>]*>([\s\S]*?)<\/script>/);
+ if(!structured||!preload)return {status:'waiting',reason:'note_public_identity_unverified'};
+ const ld=JSON.parse(structured[1]),feed=JSON.parse(preload[1]).feedData?.feedItem,c=feed?.comment;
+ const canonical='https://substack.com/@'+ld.author?.alternateName+'/note/'+id;
+ if(ld['@type']!=='SocialMediaPosting'||ld.identifier!==id||ld.url!==canonical||String(ld.author?.identifier)!==account||
+    String(c?.id)!==numeric||String(c?.user_id)!==account||c.handle!==ld.author.alternateName||c.type!=='feed'||c.post_id!==null||c.ancestor_path!==''||
+    typeof c.body!=='string'||!c.body.trim()||ld.text!==c.body||!Number.isFinite(Date.parse(c.date))||
+    Math.floor(Date.parse(c.date)/1000)!==Math.floor(Date.parse(ld.datePublished)/1000))return {status:'waiting',reason:'note_public_identity_unverified'};
+ const media=(c.attachments??[]).filter(a=>a.type==='video'&&String(a.comment_id)===numeric&&String(a.user_id)===account&&a.mediaUpload?.id===a.media_upload_id&&String(a.mediaUpload?.user_id)===account).map(a=>({
+  attachment_id:a.id,media_upload_id:a.media_upload_id,filename:a.mediaUpload.name,state:a.mediaUpload.state,
+  primary_file_size:a.mediaUpload.primary_file_size,width:a.mediaUpload.width,height:a.mediaUpload.height,duration_seconds:a.mediaUpload.duration
+ }));
+ return {status:'verified',entry:{id:'substack:'+id,platform:'substack',platform_id:id,url:u.href,canonical_url:canonical,
+  title:c.body.split('\n')[0],visibility:'public',status:'published',published_at:new Date(c.date).toISOString(),recorded_at:now(),
+  recorded_by:'Ubikia — public Note observation',source:null,product:{kind:'social_post',form:'substack_note',platform_package:'substack-note'},
+  published_text:c.body,evidence:{type:'public_substack_note_structured_page',remote_verification:'confirmed',published_text_sha256:sha(c.body),
+    account_id:account,author_handle:c.handle,author_name:ld.author.name,note_id:id,observed_url:u.href,native_video:media,observed_at:now()},
+  platform_as_backup:true,notes:'Public Note observed independently; no publication performed by observer.'}};
+}
+export function reconcileSubstackNote(observation,{ledgerPath}={}){
+ const e=observation?.entry;
+ if(observation?.status!=='verified'||e?.platform!=='substack'||!/^substack:c-[1-9][0-9]*$/.test(e.id)||e.id!=='substack:'+e.platform_id||
+    e.product?.form!=='substack_note'||e.evidence?.type!=='public_substack_note_structured_page'||e.evidence.note_id!==e.platform_id||
+    typeof e.published_text!=='string'||sha(e.published_text)!==e.evidence.published_text_sha256)throw Error('verified_note_observation_required');
+ return upsertPublicationLedgerEntry(e,{...(ledgerPath?{ledgerPath}:{}),reconcileObserved:true});
+}

@@ -484,6 +484,14 @@ publication does not create a ledger entry. When a platform offers no stable
 URL for the appearance, `retrieval_locator` retains the parent URL plus the
 observed author, timestamp, and other non-secret locating facts.
 
+Substack articles and Notes share `platform: substack` but not an appearance
+identity: articles use `substack:<numeric post ID>` and `product.form: substack_article`;
+Notes use `substack:c-<comment ID>` and `product.form: substack_note`, with
+`platform_package: substack-note`. The existing article IDs and source/product
+links are preserved. A Note may carry native video; the public observer records
+its attachment and provider metadata, not a purported hash of the transcoded
+remote bytes. A public Note is not a newsletter draft or article.
+
 The ledger should support later queries:
 
 - Where has this source appeared?

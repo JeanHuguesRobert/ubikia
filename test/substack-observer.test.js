@@ -101,3 +101,17 @@ test('explicit revisions append to the same appearance, preserve the original, a
   assert.equal(JSON.parse(await readFile(ledgerPath,'utf8')).entries[0].revisions.length,2);
  }finally{await rm(dir,{recursive:true,force:true})}
 });
+
+test('public Notes use a distinct identifier and exact text, native media and account binding',async()=>{
+ const {observeSubstackNote,reconcileSubstackNote}=await import('../src/publication/substack-observer.js');
+ const url='https://substack.com/profile/42-demo/note/c-123',canonical='https://substack.com/@demo/note/c-123';
+ const body='A native video Note\n\nFull text',date='2027-01-02T16:42:46.599Z';
+ const ld={'@type':'SocialMediaPosting',identifier:'c-123',url:canonical,datePublished:'2027-01-02T16:42:46Z',author:{identifier:'42',alternateName:'demo',name:'Demo'},text:body};
+ const comment={id:123,user_id:42,handle:'demo',type:'feed',post_id:null,ancestor_path:'',body,date,attachments:[{id:'a',type:'video',comment_id:123,user_id:42,media_upload_id:'m',mediaUpload:{id:'m',user_id:42,name:'v.mp4',state:'transcoded',primary_file_size:123,width:1280,height:720,duration:120}}]};
+ const get=async (patch={})=>observeSubstackNote({url,account_id:'42'},{fetchImpl:async(target,opts)=>{assert.equal(target,url);assert.equal(opts.method,'GET');return new Response('<script type="application/ld+json">'+JSON.stringify(ld)+'</script><script type="application/json" id="preloads-json">'+JSON.stringify({feedData:{feedItem:{comment:{...comment,...patch}}}})+'</script>')},now:()=>date});
+ const o=await get();assert.equal(o.status,'verified');assert.equal(o.entry.id,'substack:c-123');assert.equal(o.entry.product.form,'substack_note');assert.equal(o.entry.canonical_url,canonical);assert.equal(o.entry.evidence.native_video[0].primary_file_size,123);assert.equal(o.entry.published_text,body);
+ assert.equal((await get({user_id:43})).status,'waiting');assert.equal((await get({body:'different'})).status,'waiting');
+ const dir=await mkdtemp(join(tmpdir(),'ubikia-note-')),ledgerPath=join(dir,'ledger.json');
+ try{await upsertPublicationLedgerEntry({id:'substack:123',platform:'substack',url:'https://demo.substack.com/p/essay',platform_id:'123',product:{form:'substack_article'}},{ledgerPath});assert.equal((await reconcileSubstackNote(o,{ledgerPath})).changed,true);assert.equal((await reconcileSubstackNote(o,{ledgerPath})).changed,false);assert.equal(JSON.parse(await readFile(ledgerPath,'utf8')).entries.length,2);}
+ finally{await rm(dir,{recursive:true,force:true})}
+});
