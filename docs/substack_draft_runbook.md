@@ -70,6 +70,39 @@ Le paquet dérivé conserve le dépôt et chemin source, le commit et la version
 - L'auteur a ensuite révisé manuellement le brouillon et publié l'article : https://jeanhugues.substack.com/p/la-corse-selon-e-macron-autopsie . La version source `0.2` rétro-intègre les ajouts de fond ; la fiche dérivée conserve le commit de création (source `0.1`) et consigne le texte après rétro-intégration (`0.2`).
 - Le succès d'un appel de création prouve seulement la création du brouillon. Le statut `published` de cet exemple repose sur la page publique consultée, pas sur le CLI.
 
+## Reality Test YanUg #50 — leçon d’architecture (2 janvier 2027)
+
+Le Reality Test de publication vidéo YanUg a confirmé deux faits distincts.
+
+1. Le composeur Web Substack accepte bien une vidéo locale et la traite comme média natif dans une Note.
+2. Pour la partie texte et brouillon, Ubikia possédait déjà avant ce test une primitive HTTP directe (`POST /api/v1/drafts`) via `cli/publish.js --target=substack`.
+
+La reprise manuelle effectuée pendant le test a donc emprunté une voie plus étroite que nécessaire pour la préparation textuelle. Cette constatation complète le **General Capability Principle** de `docs/concepts.md` : avant d'orchestrer une capacité de navigateur ou un connecteur spécialisé, rechercher la primitive générale déjà présente et composable.
+
+La stratégie recommandée devient :
+
+```text
+source canonique
+  ↓
+publication package durable
+  ↓
+primitive HTTP générale : créer/réutiliser le brouillon
+  ↓
+primitive média nécessaire : joindre/traiter la vidéo native
+  ↓
+observation de l’état courant
+  ↓
+validation humaine
+  ↓
+geste final de publication
+  ↓
+observation publique + ledger
+```
+
+La primitive HTTP actuelle ne couvre pas encore, à elle seule, toutes les opérations média des Notes. Il ne faut donc pas prétendre avoir résolu ce point par simple abstraction : il constitue le prochain Reality Probe. Mais cela ne justifie pas de réimplémenter le texte par navigateur.
+
+Le défaut de continuité observé dans #50 doit être traité au niveau du **publication package** : l'état préparé doit rester durable, identifiable et récupérable entre les primitives, de sorte qu'une interruption n'oblige pas le Principal à reconstruire manuellement le travail déjà effectué.
+
 ## Fiabilisation / anomalies à tester
 
 1. **Corrigé le 24 décembre 2026 :** les deux voies HTTP et navigateur utilisent le même analyseur YAML existant et la même normalisation du titre, du sous-titre (prioritaire sur description) et du H1 redondant. Tests : apostrophes YAML, deux-points, sous-titre replié, CRLF et corps vide. Le rendu HTML historique et la sérialisation HTML sûre du navigateur restent distincts ; leur convergence n'est pas revendiquée.
