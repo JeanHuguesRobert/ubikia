@@ -1,5 +1,8 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { readFile, writeFile, realpath, stat } from "node:fs/promises";
+import { createReadStream } from "node:fs";
 import path from "node:path";
+import { observeYouTubePublication } from "../publication/youtube-observer.js";
 
 import {
   publicationEntryFromYouTubeRecord,
@@ -17,6 +20,8 @@ export async function recordYouTubePublication({
   slug = null,
   source = null,
   notes = null,
+  publicObservationPlan = null,
+  observationOptions = {},
 } = {}) {
   if (!outputDirectory) throw new Error("outputDirectory is required");
   if (!url) throw new Error("url is required");
@@ -53,13 +58,49 @@ export async function recordYouTubePublication({
     );
   }
 
-  const now = new Date().toISOString();
+  let observation = null;
+  let priorVerifiedRecord = null;
+  if (publicObservationPlan) {
+    const plan = publicObservationPlan;
+    if (plan.video_id !== videoId || plan.title !== publicationPackage.title ||
+        plan.video_sha256 !== publicationPackage.video.sha256 ||
+        plan.video_sha256 !== manifest.publication_assets?.youtube_video?.sha256 ||
+        visibility !== "public") throw Error("youtube_observation_package_mismatch");
+    const filename = publicationPackage.video.filename;
+    if (path.basename(filename)!==filename || filename.includes("\\") || !filename.endsWith(".mp4"))
+      throw Error("youtube_observation_media_path_invalid");
+    const root = await realpath(absoluteDirectory);
+    const mediaPath = await realpath(path.join(root, filename));
+    const info = await stat(mediaPath);
+    if (!mediaPath.startsWith(root+path.sep) || !info.isFile() || info.size<1 || info.size>300*1024*1024)
+      throw Error("youtube_observation_media_path_invalid");
+    const digest = createHash("sha256");
+    for await (const chunk of createReadStream(mediaPath)) digest.update(chunk);
+    if (digest.digest("hex") !== plan.video_sha256)
+      throw Error("youtube_observation_media_hash_mismatch");
+    observation = await observeYouTubePublication(plan, observationOptions);
+    if (observation.status !== "verified") return observation;
+    if (publishedAt !== null && normalizeDate(publishedAt,"publishedAt") !== observation.published_at)
+      throw Error("youtube_observation_date_conflict");
+    publishedAt = observation.published_at;
+    // Do not replace historical verified evidence, including authorship, on replay.
+    if (existingPublication?.evidence?.remote_verification === "confirmed") {
+      if (existingPublication.video_id !== videoId ||
+          existingPublication.visibility !== visibility ||
+          existingPublication.video?.sha256 !== plan.video_sha256 ||
+          normalizeDate(existingPublication.published_at,"publishedAt") !== publishedAt)
+        throw Error("youtube_observation_existing_conflict");
+      priorVerifiedRecord = existingPublication;
+    }
+  }
+
+  const now = priorVerifiedRecord?.recorded_at ?? new Date().toISOString();
   const effectivePublishedAt = normalizeDate(
     publishedAt ?? existingPublication?.published_at ?? now,
     "publishedAt",
   );
 
-  const publication = {
+  const publication = priorVerifiedRecord ?? {
     schema: "ubikia.youtube-publication-result.v0.1",
     platform: "youtube",
     status: "published",
@@ -70,7 +111,7 @@ export async function recordYouTubePublication({
     published_at: effectivePublishedAt,
     recorded_at: now,
     recorded_by: recordedBy,
-    evidence: {
+    evidence: observation?.evidence ?? {
       type: "human_confirmation",
       remote_verification: "not_performed",
     },
@@ -94,7 +135,7 @@ export async function recordYouTubePublication({
       video_id: videoId,
       published_at: effectivePublishedAt,
       recorded_at: now,
-      recorded_by: recordedBy,
+      recorded_by: publication.recorded_by,
       authenticity: publication.authenticity,
     },
   };
@@ -118,12 +159,16 @@ export async function recordYouTubePublication({
     },
   };
 
-  await Promise.all([
-    writeJson(publicationPath, publication),
-    writeJson(packagePath, updatedPackage),
-    writeJson(manifestPath, updatedManifest),
-  ]);
-
+  const writeArtifacts = async () => {
+    // A replay of a verified record can repair incomplete projections without
+    // changing the original evidence or the recorded date.
+    await Promise.all([
+      writeJson(publicationPath, publication),
+      writeJson(packagePath, updatedPackage),
+      writeJson(manifestPath, updatedManifest),
+    ]);
+  };
+  if (!observation) await writeArtifacts();
   let ledger = null;
   if (updateLedger !== false) {
     const inferredSlug = slug
@@ -134,10 +179,17 @@ export async function recordYouTubePublication({
         source,
         notes,
       }),
-      ledgerPath ? { ledgerPath } : {},
+      {...(ledgerPath ? { ledgerPath } : {}), ...(observation?{preserveExistingYouTube:true}:{})},
     );
   }
 
+  // For automatic observation, refuse registry conflicts before changing
+  // artifact state. The same verified observation can recover a partial write.
+  if (observation && (!priorVerifiedRecord ||
+      publicationPackage.publication_result?.video_id !== videoId ||
+      publicationPackage.status !== "published" ||
+      manifest.publication_assets?.youtube_publication?.video_id !== videoId ||
+      manifest.publication_status !== "published")) await writeArtifacts();
   return {
     ...publication,
     ledger,

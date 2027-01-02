@@ -95,3 +95,29 @@ and admission gap to resolve with Cogentia #285, not a reason to require
 agent authority to publish. A specifically commissioned exceptional
 publication must be independently admitted under an effective delegation;
 no live exceptional YouTube publication route is established by this note.
+
+## Automatic public readback — YouTube
+
+After the initial file selection and before the Principal's publication
+gesture, retain the exact Studio video ID, channel ID, reviewed title,
+local video SHA-256, intended public visibility and actual binding time
+(`video_id`, `channel_id`, `title`, `video_sha256`, `visibility`,
+`bound_at`) in the private work artifact. Do not select a video by title
+alone or invent a draft binding. The existing recording command accepts
+`--observe-plan <bound-video.json>` in addition to its ordinary arguments.
+The library entrypoint `recordYouTubePublication` accepts
+`publicObservationPlan` for the same operation. The plan is not a
+publication instruction or a new ledger.
+
+The observer performs bounded public GETs to the channel's Atom feed
+and YouTube oEmbed, matching the bound ID, channel, title and publication
+time. If the video is absent, unlisted, still processing or the public
+evidence does not match, it returns waiting without recording a publication.
+It verifies the local file hash against the package and manifest, but
+does not claim to verify the remotely transcoded video bytes. A confirmed
+result uses the existing locked ledger upsert and publication artifacts;
+replays preserve verified historical evidence and conflicting identifiers
+are refused. This is a callable observation/reconciliation operation,
+not yet an installed event continuation or an automatic browser draft
+binding. The feed covers recent public videos only; other visibility
+modes are outside this first adapter.

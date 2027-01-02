@@ -23,6 +23,7 @@ export async function upsertPublicationLedgerEntry(entry, {
   reconcileObserved = false,
   reconcileRevision = null,
   recoverPublicSnapshot = false,
+  preserveExistingYouTube = false,
 } = {}) {
   if (!entry || typeof entry !== "object") {
     throw new TypeError("ledger entry must be an object");
@@ -51,6 +52,22 @@ export async function upsertPublicationLedgerEntry(entry, {
     const entries = [...ledger.entries];
     const index = entries.findIndex(candidate => candidate.id === normalized.id);
     const prior = index >= 0 ? entries[index] : null;
+    if (preserveExistingYouTube) {
+      if (normalized.platform !== "youtube" || normalized.evidence?.remote_verification !== "confirmed")
+        throw Error("youtube_verified_observation_required");
+      if (entries.some(e=>e.id!==normalized.id && e.platform==="youtube" &&
+         (e.platform_id===normalized.platform_id || e.evidence?.video_sha256===normalized.evidence.video_sha256)))
+        throw Error("youtube_publication_locator_conflict");
+      if (prior) {
+        if (prior.platform!==normalized.platform || prior.canonical_url!==normalized.canonical_url ||
+            prior.visibility!==normalized.visibility || prior.title!==normalized.title ||
+            Date.parse(prior.published_at)!==Date.parse(normalized.published_at) ||
+            prior.evidence?.video_sha256!==normalized.evidence.video_sha256 ||
+            prior.evidence?.remote_verification!=="confirmed")
+          throw Error("youtube_publication_observation_conflict");
+        return {ledgerPath:absoluteLedger,entry:prior,entry_count:entries.length,changed:false};
+      }
+    }
     if (recoverPublicSnapshot) {
       if (reconcileObserved || reconcileRevision !== null) throw Error("publication_recovery_mode_conflict");
       if (entries.some(e => e.id!==normalized.id &&
